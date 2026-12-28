@@ -1,0 +1,179 @@
+1|ing|Interpretação em inglês|1|O texto fala em aprender com os amigos e confiar no que eles ensinam. Isso é valorizar a sabedoria deles.
+2|ing|Interpretação em inglês|2|O eu lírico entra no livro, vive aventuras e volta diferente, com “um livro dentro de si”. A leitura transforma.
+3|ing|Interpretação em inglês|2|Repetir “one” mostra que somos todos uma só família. A dor de uma pessoa é de todas: empatia.
+4|ing|Interpretação em inglês|2|O poema junta Caribe, Porto Rico, judaísmo, inglês e espanhol: uma identidade formada por várias culturas.
+5|ing|Interpretação em inglês|1|A autora mostra que não votar também tem consequência e indica onde se informar. O objetivo é incentivar o voto.
+6|por|Arte e linguagem visual|1|A foto mostra dançarinos com corpos diferentes, incluindo uma cadeirante. A dança contemporânea abre espaço para essa diversidade.
+7|por|Arte e linguagem visual|1|As cartelas de remédio perdem a função original e viram suporte de arte.
+8|por|Variação linguística|1|As línguas pensam tempo, espaço e números de formas diferentes. A pesquisa valoriza essa diversidade.
+9|por|Interpretação de texto|2|No trecho, as mulheres sofrem com doença, muitos filhos e ordens dos homens. É a sujeição pelo gênero.
+10|por|Modernismo|2|O romance de 30 denuncia a realidade social. Aqui, os moradores obedecem ao dono do engenho.
+11|por|Variação linguística|1|“Cabra safado” é uma expressão típica do Nordeste.
+12|por|Classes e verbos|1|O pretérito imperfeito mostra ações habituais no passado. Dá ao texto o tom de lembrança.
+13|por|Interpretação de texto|2|A escolha estética está em reproduzir a fala do povo do engenho.
+14|por|Interpretação de texto|1|O texto diz que quem investe decide como se joga. O futebol é regido pelo dinheiro.
+15|por|Gêneros textuais|1|O texto termina com “assine a petição!”. O objetivo é conseguir adesão à campanha.
+16|por|Gêneros textuais|1|Os números do infográfico mostram o alcance e os benefícios da Lei Rouanet.
+17|por|Educação física|1|Segundo o texto, a motivação depende do ambiente, do corpo e da mente ao mesmo tempo.
+18|por|Gêneros textuais|2|“Com humor ferino” é uma opinião sobre a obra. Esse tipo de avaliação caracteriza a resenha.
+19|por|Gêneros textuais|2|O poema imita uma lei para falar, com ironia, da obrigação de ler autores de Brasília nas escolas.
+20|por|Interpretação de texto|3|Clarice deseja um tipo de leitor, e o segundo texto mostra um leitor que viveu essa experiência. O processo se concretizou.
+21|por|Variação linguística|1|Ao usar palavras e expressões do Pará, Dona Onete valoriza a identidade da região.
+22|por|Funções da linguagem|1|A lei informa e define princípios de modo objetivo. É a função referencial.
+23|por|Gêneros textuais|1|A quarta capa apresenta o livro e destaca seus pontos principais para atrair o leitor.
+24|por|Arte e linguagem visual|3|Renina Katz não seguiu os movimentos concretistas. Criou uma abstração própria, com camadas de cor.
+25|por|Interpretação de texto|2|A narradora descreve de perto cogumelos, folhas e insetos. É um olhar poético sobre o pequeno mundo da floresta.
+26|por|Educação física|2|Para correr mais rápido em pouco tempo, a atleta precisa gerar mais potência, que depende de força.
+27|por|Arte e linguagem visual|1|Uma obra de artistas indígenas na fachada da Bienal dá visibilidade a eles em um espaço dominado pela Europa.
+28|por|Interpretação de texto|2|A voz do poema escolhe o próprio rumo e se escreve. Ela conquista o comando da própria vida.
+29|por|Interpretação de texto|3|O eu lírico diz que a mão executa a violência enquanto o coração tenta se manter sereno. Fala bonito para esconder a repressão, uma crítica à ditadura dos anos 1970.
+30|por|Figuras de linguagem|2|Na emergência do avião, as máscaras caem. Aqui não caem: não se sabe o que a vida conectada vai causar.
+31|por|Interpretação de texto|1|O texto reúne dados sobre a população negra para mostrar que a desigualdade é estrutural.
+32|por|Variação linguística|2|A norma-padrão usa o masculino para o grupo misto. O feminino no nome do evento contraria essa regra e causa estranhamento.
+33|por|Interpretação de texto|1|O uso diário da internet gasta energia e água. O texto alerta para esse custo ambiental.
+34|por|Interpretação de texto|1|O aplicativo ajuda a família a acompanhar a pessoa com Alzheimer.
+35|por|Interpretação de texto|1|A pesquisa mostra que o efeito depende do tipo de uso. A defesa é de um uso equilibrado.
+36|por|Gêneros textuais|1|A postagem mostra expressões que ofendem pessoas com deficiência e alerta para não usá-las.
+37|por|Arte e linguagem visual|1|As duas telas mostram crianças brincando ao ar livre, com simplicidade e liberdade.
+38|por|Interpretação de texto|2|A sequência de perguntas faz o leitor pensar e mostra que não há uma única resposta.
+39|por|Gêneros textuais|1|O cartaz junta imagem e texto para conscientizar sobre o limite de velocidade.
+40|por|Interpretação de texto|1|Os detectores procuram padrões típicos dos textos gerados por IA.
+41|por|Interpretação de texto|2|A televisão pode deixar de ser só uma janela e passar a ser usada para influenciar quem assiste.
+42|por|Educação física|1|As mulheres foram barradas pelas ideias da época sobre o papel delas. É uma barreira sócio-histórica.
+43|por|Variação linguística|2|Os dois textos usam uma palavra própria do português de Angola.
+44|por|Interpretação de texto|2|A autora apoia a tese em uma meta da ONU, uma fonte reconhecida.
+45|por|Interpretação de texto|1|O robô responde com desconfiança sobre o uso dos dados dele, uma preocupação que deveria ser das pessoas.
+46|his|Imperialismo|2|Os territórios tropicais têm grande biodiversidade. Por isso forneceram tantas peças para os museus.
+47|his|Imperialismo|1|Os viajantes coletavam na colônia e enviavam aos museus europeus. Havia redes internacionais de circulação.
+48|hum|Filosofia antiga|2|Os pré-socráticos foram os primeiros a investigar a natureza de forma racional.
+49|hum|Cultura e identidade|3|Os museus não só guardam: eles dão novo sentido aos registros do passado.
+50|hum|Cultura e identidade|2|Os museus organizavam os povos em uma escala que tinha o europeu no topo. É a visão evolucionista e etnocêntrica.
+51|hum|Filosofia política|2|Hobbes e Rousseau explicam por que o poder é legítimo: ele nasce de um acordo entre as pessoas.
+52|his|Revolução Industrial|1|A luta dos trabalhadores fez a greve deixar de ser crime. Foi uma conquista social.
+53|geo|Fontes de energia|1|A energia solar é vista como limpa, mas as placas descartadas viram um problema ambiental.
+54|hum|Ética|2|Ridicularizar o tirano tira dele a aura de grandeza e aumenta a reprovação da sociedade.
+55|his|Povos indígenas da América|1|A terra é chamada de mãe e aparece ligada aos antepassados. O argumento é a ancestralidade.
+56|geo|Impactos ambientais|1|No capitalismo, a natureza vira meio de produção. O objetivo é aumentar o lucro.
+57|geo|Impactos ambientais|1|As florestas cuidadas por povos nativos têm menos desmatamento. A biodiversidade é conservada.
+58|his|Brasil Colônia|2|Antonil mostra que os sacramentos eram negados ou mal ensinados aos escravizados. O cristianismo servia a uma ordem de dominação.
+59|hum|Filosofia antiga|2|Epicteto ensina a lidar com a perda no dia a dia. O estoicismo é uma filosofia prática.
+60|his|Brasil República|2|A mulher aparece na rua, no espaço público, e também como dona de casa, no espaço privado.
+61|geo|Agropecuária|2|A tecnologia social é criada com a comunidade e para ela. O objetivo é dar autonomia.
+62|his|Idade Média|2|Os pregadores apresentavam a mulher como origem do pecado e da desordem moral.
+63|hum|Cidadania e movimentos sociais|1|Incluir os ciganos pede políticas que garantam os direitos e respeitem a identidade do grupo.
+64|geo|Geopolítica|2|O navio paquistanês mudou a rota seguindo instruções do Irã. Isso envolve acordo entre países com interesses diferentes.
+65|his|Ditadura militar|1|“A volta do irmão do Henfil” e “eu tô voltando” falam dos exilados pela ditadura. As canções são de 1979, o ano da Anistia.
+66|his|Povos indígenas da América|2|Nos dois casos, os povos retomam seus rituais como resposta ao domínio dos brancos.
+67|hum|Cidadania e movimentos sociais|1|Entrar na universidade não basta. As políticas de permanência ainda não atendem às necessidades dos indígenas.
+68|his|Brasil Império|2|O autor compara as duas instituições para mostrar que elas tinham objetivos diferentes.
+69|hum|Ética|3|Suspender o tempo obriga o criminoso a encarar o que fez. Só assim se abre caminho para reconstruir.
+70|geo|Relevo e solos|2|A erosão costeira é natural, mas a ação humana na bacia e no litoral a torna mais intensa.
+71|hum|Ética|3|Os conflitos morais vêm de uma ideia comum: a natureza humana não está definida e pode ser alterada.
+72|hum|Trabalho e desigualdade|1|O pescador aprende observando o rio e o mar. O saber nasce da interação com a natureza.
+73|his|Iluminismo|1|Os iluministas divulgaram suas ideias em livros científicos e em panfletos.
+74|geo|Impactos ambientais|1|O aterro sanitário tem impermeabilização e trata chorume e gases. É isso que o diferencia do lixão.
+75|hum|Política e Estado|1|No patrimonialismo, o governante trata o bem público como se fosse dele. O interesse coletivo perde.
+76|geo|Agropecuária|2|Os cursos formam assentados para produzir de outra forma e mudar a realidade no campo.
+77|hum|Ética|1|Para Aristóteles, agir bem ou mal depende de nós. Logo, somos responsáveis pelo que escolhemos.
+78|his|Idade Média|2|Dentro do mosteiro, nobres e pobres eram tratados de forma diferente, como fora dele.
+79|his|Brasil República|1|O tombamento reconhece a história de resistência da comunidade fundada por Tia Eva.
+80|geo|Agropecuária|1|Quem produz comida para o mercado interno é a agricultura familiar. Crédito para ela reduz a fome.
+81|his|Brasil República|2|A ferrovia e a colonização modernizaram a região e expulsaram posseiros. Daí veio o Contestado.
+82|his|Ditadura militar|1|O “milagre” foi financiado com empréstimos. Quando os juros subiram, a dívida externa trouxe a recessão.
+83|geo|Urbanização|2|Celular, internet e transporte aproximaram o campo da cidade e misturaram seus modos de vida.
+84|his|Brasil República|1|Votar e ocupar cargos é participar das decisões do país.
+85|geo|Urbanização|2|As “caixas superpostas” são os apartamentos, um uso racional e padronizado do espaço da cidade.
+86|geo|Geopolítica|2|Vários países emergentes têm reservas de terras-raras. Isso lhes dá mais poder de negociação.
+87|his|América Colonial|2|Nas reduções, os guaranis viraram força de trabalho que abastecia a economia da região.
+88|geo|Relevo e solos|1|Em clima seco, água demais evapora e deixa sais na superfície. O gotejamento evita a salinização.
+89|geo|Urbanização|2|A feira mistura tempos, pessoas e tradições. Ela resiste à cidade padronizada.
+90|geo|Cartografia|1|Cores, linhas retas e ângulos fixos formam uma linguagem padronizada, copiada por outros metrôs.
+91|fis|Eletrostática|2|Na espiral, a distância diminui cada vez mais rápido. Como F depende de 1/r², a força cresce em curva para cima.
+92|fis|Calorimetria|1|Soma: 1.000 + 3.000 + 1.000 + 4.000 = 9.000 W. Dividindo por 0,3, dá 30.000 Btu/h.
+93|mat|Razão e proporção|1|45% de 196 mil t são 88,2 milhões de kg. Dividindo por 20 kg e multiplicando por 1,2: ≈ 5,3 × 10⁶ kWh.
+94|fis|Impulso e colisões|3|Momentos iguais: a energia é inversa à massa. O nêutron tem 1/4 da massa da alfa e fica com 4/5 da energia: 16 MeV.
+95|fis|Circuitos elétricos|2|A 800 K, R = 20 × 2 = 40 Ω. O ponto A fica em 6 V. O ponto B, entre 40 e 20 Ω, fica em 4 V. A diferença é 2 V.
+96|fis|Cinemática|1|A onda vai e volta: 150 km. t = 150/300.000 = 5,0 × 10⁻⁴ s.
+97|bio|Ecologia|1|As bactérias dos nódulos fixam o N₂ do ar e o transformam em compostos que a planta usa.
+98|qui|Propriedades e misturas|1|A água quente retira o princípio ativo (extração), o algodão filtra e a rotação centrifuga.
+99|fis|Circuitos elétricos|2|A e B estão em paralelo, e o conjunto está em série com C e D. Sem B, só há um caminho: a corrente é a mesma em todo o circuito.
+100|bio|Zoologia|1|A pele grossa com queratina perde pouca água e protege do ressecamento.
+101|qui|Propriedades e misturas|2|O HCN é volátil e se dissolve em água. Ferver e trocar a água retira o veneno.
+102|qui|Propriedades e misturas|1|Só a oxidação forma novas substâncias. Evaporar, espalhar, dispersar e sedimentar são processos físicos.
+103|bio|Ecologia|2|O sururu filtra a água e acumula os metais no corpo. Por isso serve de indicador.
+104|qui|Propriedades e misturas|1|A linha cruza a curva entre sólido e gás, abaixo do ponto triplo. É a sublimação.
+105|bio|Evolução|1|A seleção age sobre a variação que já existe entre os indivíduos.
+106|qui|Eletroquímica|2|Ligado ao hidrogênio, o nitrogênio tem nox –3, o menor possível: NH₃ no ar e NH₄⁺ no solo.
+107|qui|Soluções|1|1 L de água tem 1.000 g. 1.000/18 ≈ 56 mol/L.
+108|qui|Ligações intermoleculares|3|As longas cadeias de carbono da região I são apolares e se atraem por forças de van der Waals.
+109|bio|Ecologia|1|O CO₂ liberado na queima do etanol é reabsorvido pela cana no crescimento.
+110|qui|Ligações intermoleculares|2|A água leva os compostos polares: etanol, glicerol e sabão. Fica o biodiesel (V), um éster de cadeia longa.
+111|fis|Transformação de energia|1|O urânio é finito, então não é renovável, e a usina nuclear não depende do clima.
+112|bio|Biotecnologia|1|O milho Bt mata a lagarta que o ataca. A lavoura perde menos e produz mais.
+113|fis|Ondulatória|2|Frequência e comprimento são inversos: f = 660 × 60/45 = 880 Hz, nota Lá.
+114|fis|Transformação de energia|2|1 kWh em 10 km são 360 J/m. Com quatro pessoas, 90 J/m para cada. Só o velomóvel (18) e a bicicleta (60) gastam menos.
+115|bio|Genética|2|Para ter pigmento, precisa de um A. Para parar no rosa, precisa ser bb. Logo, Aabb.
+116|qui|Radioatividade e resíduos|1|Pilhas e baterias têm metais pesados, que penetram no solo e chegam ao lençol freático.
+117|qui|Estequiometria|2|5,2 g são 0,1 mol de Cr, que formam 0,05 mol de Cr₂O₃: 7,6 g. Com 90% de rendimento, 6,8 g.
+118|fis|Hidrostática|3|A altura de B não muda, pois ninguém pôs mais B. E h_{A} depende só de h_{B}: d_{A}h_{A} = d_{B}h_{B}. As duas ficam iguais.
+119|bio|Biotecnologia|2|O algodão faz fotossíntese e tira carbono do ar. A bactéria precisa receber carboidratos prontos.
+120|bio|Botânica|2|A gema apical produz auxina e inibe as laterais. Sem ela, brotam os ramos dos lados.
+121|fis|Ondulatória|3|I = 6/(4 × 3 × 1²) = 0,5 W/m². Na folha: 0,5 × 4·10⁻⁴ = 2·10⁻⁴ W. A absorção em 650 nm é de 60%: 1,2·10⁻⁴ J.
+122|bio|Biotecnologia|1|O núcleo do clone vem da ovelha B. É dela que vêm os alelos.
+123|qui|Soluções|2|A água deixa o leite menos denso. O amido, dissolvido, aumenta a densidade e esconde a fraude.
+124|bio|Ecologia|1|A pesca continua, mas com limites e respeito à reprodução. É extrativismo sustentável.
+125|bio|Ecologia|1|É preciso saber quais espécies vivem ali para acompanhar o que muda depois da usina.
+126|bio|Saúde e parasitoses|1|A larva do Aedes aegypti se desenvolve em água parada, como a das bromélias.
+127|bio|Imunologia|1|A célula que libera anticorpos é o plasmócito, formado a partir do linfócito B.
+128|fis|Óptica|1|As gotas da neblina espalham a luz do farol em todas as direções.
+129|qui|Funções orgânicas|1|CHO é aldeído, O entre dois carbonos é éter, e OH ligado ao anel benzênico é fenol.
+130|fis|Hidrostática|1|A vazão é a mesma. Se a área de saída diminui, a velocidade aumenta e o jato vai mais longe.
+131|qui|Eletroquímica|1|Entram H₂ e O₂ e sai água: 2 H₂ + O₂ → 2 H₂O.
+132|bio|Reprodução|1|São dois embriões de fecundações diferentes: gêmeos dizigóticos, que podem ou não ter o mesmo sexo.
+133|fis|Transformação de energia|1|Em uso: 158 × 4 = 632 Wh. Em espera: 20 Wh. 20/652 ≈ 3,0%.
+134|bio|Fotossíntese e respiração|2|Mais respiração aeróbica significa menos fermentação. O lactato no sangue cai.
+135|qui|Termoquímica|2|Divida a energia pelos mols de carbono: etanol 684, metano 890, metanol 726, acetileno 650 e carvão 355. O metano ganha.
+136|mat|Razão e proporção|1|3/4 = 0,75. Então 22 3/4 = 22,75.
+137|mat|Porcentagem|2|Com F = 100, M = 150: custo 250. No ano atual: 105 + 145 = 250. O custo não mudou, então o lucro também não muda.
+138|mat|Porcentagem|1|5% de 6 + 20% de 5 + 25% de 16 = 0,30 + 1,00 + 4,00 = R$ 5,30.
+139|mat|Análise combinatória|3|Suave = forte = s. Sobram 12 – 2s para tradicional (≥ 2) e extraforte (≥ 1). Para s = 1, 2, 3 e 4 há 8, 6, 4 e 2 casos: 20.
+140|mat|Probabilidade|2|AB⁺: 30% × 60% = 0,18. O⁻: 20% × 40% = 0,08. A soma é 0,26.
+141|mat|Razão e proporção|1|Mb mede volume de dados e s mede tempo. A taxa é volume dividido por tempo.
+142|mat|Geometria espacial|2|Pirâmide com 10 arestas tem base de 5 lados. São 5 faces laterais, mais 5 do prisma e 1 base: 11.
+143|mat|Geometria analítica|3|O círculo é circunscrito: seu centro é o centro do quadrado, (4, 4), e o raio é √10. (x – 4)² + (y – 4)² = 10.
+144|mat|Estatística|1|Em ordem: 44, 44, 48, 52, 56, 62. A mediana é (48 + 52)/2 = 50.
+145|mat|Porcentagem|1|A altura é a mesma, então 35% de 200 cm = 70 cm. O aumento é 70 – 5 = 65 cm.
+146|mat|Estatística|1|É leitura de gráfico: procure o ponto mais alto da linha de máxima e o mais baixo da linha de mínima.
+147|mat|Razão e proporção|1|7,5 dL = 0,75 L. 0,75 × 30 × 1,98 = R$ 44,55.
+148|mat|Probabilidade|3|O centro precisa cair a até 10 – r do centro de um círculo. 12(10 – r)²/1.300 < 0,6 dá (10 – r)² < 65. O menor r inteiro é 2.
+149|mat|Razão e proporção|2|I: 500 + 1.125 = 1.625 MJ. II: 600 + 1.000 = 1.600 MJ. O II gasta menos.
+150|mat|Razão e proporção|1|I: 100/50 = 2 h. II: 120/80 = 1,5 h, ou 90 minutos.
+151|mat|Razão e proporção|2|Pesos: 5 × 6 = 30, 4 × 18 = 72 e 6 × 18 = 108. Quem saiu recebe 21.000 × 30/210 = R$ 3.000.
+152|mat|Função quadrática|3|Vértice (10, 24): D₁ = √676 = 26. Em x = 15, y = 18: D₂ = √549 ≈ 23,4. É o nível 4.
+154|mat|Juros|2|À vista sobram 1.000, que rendem 1% duas vezes: 1.020,10. Parcelado, sobrariam 906. O melhor é 1.020,10.
+155|mat|Função exponencial|1|80.000 menos 10% são 72.000. Perder 12% ao ano é multiplicar por 0,88: V = 72.000 · 0,88ᵗ.
+156|mat|Potências e notação científica|1|1 µm = 10⁻³ mm. Então 0,75 µm = 0,75 × 10⁻³ = 7,5 × 10⁻⁴ mm.
+157|mat|Potências e notação científica|1|Trilhão é 10¹². São 12 zeros.
+158|mat|Matrizes e sistemas|2|Siga a ordem: D₁ fica com C₃, D₂ com C₁, D₃ com C₅ e D₄ com C₂. Sobra C₄ para D₅.
+159|mat|Função afim|3|Blusas: 10x. Cada vestido rende em média 30/3 + 27 × 2/3 = 28. Total: 10x + 28(1.800 – x) = 50.400 – 18x.
+160|mat|Geometria plana|2|O triângulo tem lados 10, 8 e 6. A razão entre os lados dos canteiros é 0,8. II: 8 × 6,4 = 51,2. III: 6 × 4,8 = 28,8. Diferença: 22,4.
+161|mat|Estatística|1|A menor média vem da menor soma: 25, 25, 26, 24 e 26. É a criança IV.
+162|mat|Função quadrática|2|Com f(0) = 30, f(1) = 31,5 e f(2) = 32, f(t) = –0,5t² + 2t + 30. f(5) = 27,5.
+163|mat|Matrizes e sistemas|2|6c + 15f = 780 e 5c + 8f = 470 dão c = 30 e f = 40. José: 520 – 120 = 400, 10 de frango. Total: 14.
+164|mat|Geometria plana|3|Desconte o raio: o centro da bola se move em um quadrado de 200 cm. Desdobrando as reflexões, são 400 na horizontal e 340 na vertical. Em 100, ela desce 85: 140 – 85 + 3 = 58 cm.
+165|mat|Geometria espacial|2|Volumes: I = 3 × 100 × (121 – 100) = 6.300 cm³, R$ 163,80. II = 3 × 100 × (144 – 100) = 13.200 cm³, R$ 158,40. II é R$ 5,40 mais barato.
+166|mat|Escala e medidas|2|Cada quadradinho tem 10 cm, ou 8 m reais. O refeitório ocupa 2: 128 m². Menos 25%: 96 m².
+167|mat|Probabilidade|1|Só coincide quando dia e mês são iguais (01/01, 02/02...): 12 datas em 365.
+168|mat|Geometria espacial|2|Na projeção ortogonal, cada face paralela ao plano aparece em tamanho real, na mesma posição.
+169|mat|Estatística|3|Quem tirou 5 acertou e quem tirou 0 errou: a resposta é a alternativa D. No N4, D = 60%. Média ponderada: 1,5 + 3 + 7,5 + 6 + 10 = 28%.
+170|mat|Estatística|2|O maior desvio padrão tem as notas mais longe da média. É o usuário 2, com metade em –1 e metade em 1.
+171|mat|Geometria plana|3|O centro do triângulo fica a 1,2 × 1,7/3 = 0,68 m dos vértices. Mais 0,20 m: raio 0,88 e diâmetro 1,76 m.
+172|mat|Razão e proporção|2|Hoje: 510/30 = 17. Para sobrar 25% de 480 (120) e a reserva, gastam-se 360: 360/30 = 12. A redução é 5.
+173|mat|Geometria espacial|2|Paredes: 2 × 2,8 × (3 + c). Teto: 3c. Porta e janelas: 5,2. 16,8 + 8,6c – 5,2 = 41,7, então c = 3,5 m.
+174|mat|Logaritmos|2|E(11) = 3.658 e E(12) = 3.728: média 3.693. No gráfico, janeiro e fevereiro têm média 2.500. A diferença é 1.193.
+175|mat|Trigonometria|3|No início, OT é muito grande. Ele cai rápido e depois devagar até 2 m. É uma curva, e não uma reta.
+176|mat|Geometria plana|3|A cozinha precisa ser 3,5 × 3,5. O quarto, para continuar retangular, fica 4 × 2,5 = 10 m². A sala fica com o restante: 19,75 m².
+177|mat|Escala e medidas|2|85 × 73 = 6.205 cm². 6.205/62,05 = 100 na área, então 10 no comprimento: 1 : 10.
+178|mat|Razão e proporção|1|Traseira: 3.600/(3 × 0,6) = 2.000 giros. Dianteira: 3.600/(3 × 0,8) = 1.500. Diferença: 500.
+179|mat|Análise combinatória|2|Há 3 estradas de P a Q e 2 de S a T. O produto das que faltam é 30/(3 × 2) = 5. Como 5 é primo e QR é maior, QR = 5.
+180|mat|Estatística|1|Na tabela, cruze a linha de 71 a 80 kg com a coluna de 1,71 a 1,80 m e pegue a opção em negrito: D-30.

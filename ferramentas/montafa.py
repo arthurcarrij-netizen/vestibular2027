@@ -3,17 +3,21 @@ import json,re,sys,shutil,os,collections
 pre,banca,ano,arq,pasta,cl,di,n5=sys.argv[1:9];S='/home/claude/vestibular2027/';d=json.load(open(arq))
 Q=[x for x in json.load(open(S+'questoes.json')) if not x['id'].startswith(pre+'-')]
 os.makedirs(S+'provas/'+pre,exist_ok=True)
-def lim(x):return re.sub(r'\s+',' ',re.split(r'\n\s*(?:\(A\)|a\))',re.sub(r'\(cid:\d+\)','',x))[0]).strip()[:420]
+def lim(x):
+    if banca=='ENEM':x=re.split(r'\n\W?A (?=(?:(?!\n\W?A ).)*\Z)',x,flags=re.S)[0]
+    return re.sub(r'\s+',' ',re.split(r'\n\s*(?:\(A\)|a\))',re.sub(r'\(cid:\d+\)','',x))[0]).strip()[:420]
 def cp(nome):
     n2=re.sub(r'^[a-z]+-\d+[a-z]?-',pre+'-',nome);shutil.copy(f'{pasta}/{nome}.webp',f'{S}provas/{pre}/{n2}.webp');return f'provas/{pre}/{n2}.webp'
 src=os.path.basename(arq)[:-5]
 if cl!='-':
-    g=d.get('g') or json.load(open(f'gab{ano}.json'));C={int(l.split('|')[0]):l.rstrip('\n').split('|',4)[1:] for l in open(cl) if l.strip()}
+    g=d.get('g') or json.load(open(f'gab{ano}.json'));Z=3 if banca=='ENEM' else 2;g={k:v for k,v in g.items() if 'e' not in k};C={int(l.split('|')[0]):l.rstrip('\n').split('|',4)[1:] for l in open(cl) if l.strip()}
+    if len(sys.argv)>9:
+        for x in sys.argv[9].split(';'):n,m,a=x.split(',');C[int(n)]=[m,a,'2','']
     assert set(C)==set(map(int,g)),set(C)^set(map(int,g))
     for n in sorted(C):
         m,a,v,r=C[n];q=d['q'][str(n)];im=[]
         if str(n) in d['t']:t=d['t'][str(n)];im.append([cp(t[0]),*t[2]])
-        im.append([cp(f'{src}-{n:02d}'),*q['sz']]);o={'id':f'{pre}-{n:02d}','banca':banca,'ano':int(ano),'num':n,'mat':m,'assunto':a,'nivel':int(v),'texto':lim(q['t']),'imgs':im,'n':int(n5),'c':'ABCDE'.find(g[str(n)]),'res':r}
+        im.append([cp(f'{src}-{n:0{Z}d}'),*q['sz']]);o={'id':f'{pre}-{n:0{Z}d}','banca':banca,'ano':int(ano),'num':n,'mat':m,'assunto':a,'nivel':int(v),'texto':lim(q['t']),'imgs':im,'n':int(n5),'c':'ABCDE'.find(g[str(n)]),'res':r}
         if g[str(n)]=='*':o['anulada']=True
         Q.append(o)
 if di!='-':
