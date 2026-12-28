@@ -1,1 +1,1297 @@
-[]
+[
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "por",
+"assunto": "Interpretação de texto",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "por",
+"assunto": "Figuras de linguagem",
+"n": 3
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "por",
+"assunto": "Barroco e Arcadismo",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "por",
+"assunto": "Conectivos",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "por",
+"assunto": "Sintaxe",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "por",
+"assunto": "Morfologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "ing",
+"assunto": "Interpretação em inglês",
+"n": 6
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "ing",
+"assunto": "Vocabulário",
+"n": 4
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "his",
+"assunto": "Antiguidade",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "his",
+"assunto": "Idade Média",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "his",
+"assunto": "Brasil Colônia",
+"n": 3
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "his",
+"assunto": "Brasil Império",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "his",
+"assunto": "Primeira República",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "his",
+"assunto": "Ditadura militar",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "his",
+"assunto": "América no século XX",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "his",
+"assunto": "Guerra Fria",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Impactos ambientais",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Setores da economia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Migrações",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Agropecuária",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Biomas brasileiros",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Relevo e solos",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Energia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Mudanças climáticas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "geo",
+"assunto": "Geopolítica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "bio",
+"assunto": "Bioquímica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "bio",
+"assunto": "Fotossíntese e respiração",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "bio",
+"assunto": "Evolução",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "bio",
+"assunto": "Circulação",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "bio",
+"assunto": "Saúde e parasitoses",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "bio",
+"assunto": "Sistema nervoso",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "bio",
+"assunto": "Genética",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "bio",
+"assunto": "Citologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Atomística",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Ligações intermoleculares",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Gases",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Estequiometria",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Cinética química",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Soluções",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Química ambiental",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Propriedades e misturas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "qui",
+"assunto": "Funções orgânicas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Cinemática",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Dinâmica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Gravitação",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Hidrostática",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Termometria e dilatação",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Termodinâmica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Óptica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Energia elétrica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Magnetismo",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "fis",
+"assunto": "Física moderna",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Porcentagem",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Razão e proporção",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Análise combinatória",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Geometria plana",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Geometria analítica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Função exponencial",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Geometria espacial",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Logaritmos",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2025,
+"mat": "mat",
+"assunto": "Função quadrática",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "por",
+"assunto": "Conectivos",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "por",
+"assunto": "Interpretação de texto",
+"n": 6
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "por",
+"assunto": "Figuras de linguagem",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "por",
+"assunto": "Gêneros textuais",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "por",
+"assunto": "Morfologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "ing",
+"assunto": "Interpretação em inglês",
+"n": 8
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "ing",
+"assunto": "Vocabulário",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Antiguidade",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Idade Média",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Época Moderna",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Brasil Colônia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Revolução Industrial",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Brasil Império",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Primeira República",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Guerras Mundiais",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Brasil contemporâneo",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "his",
+"assunto": "Guerra Fria",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "geo",
+"assunto": "Setores da economia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "geo",
+"assunto": "Agropecuária",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "geo",
+"assunto": "Transportes",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "geo",
+"assunto": "Demografia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "geo",
+"assunto": "Climatologia",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "geo",
+"assunto": "Impactos ambientais",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "geo",
+"assunto": "Energia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "geo",
+"assunto": "Cartografia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Microbiologia",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Sistema endócrino",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Imunidade",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Histologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Zoologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Ecologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Evolução",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Divisão celular",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "bio",
+"assunto": "Genética",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Tabela periódica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Soluções",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Ligações químicas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Estequiometria",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Propriedades coligativas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "pH e pOH",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Termoquímica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Eletroquímica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Radioatividade",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "qui",
+"assunto": "Reações orgânicas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Cinemática",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Dinâmica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Impulso e colisões",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Gravitação",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Hidrostática",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Calorimetria",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Óptica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Ondulatória",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Eletrostática",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "fis",
+"assunto": "Circuitos elétricos",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "mat",
+"assunto": "Progressões",
+"n": 3
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "mat",
+"assunto": "Geometria espacial",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "mat",
+"assunto": "Geometria analítica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "mat",
+"assunto": "Análise combinatória",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "mat",
+"assunto": "Matrizes e sistemas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "mat",
+"assunto": "Porcentagem",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "mat",
+"assunto": "Geometria plana",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2020,
+"mat": "mat",
+"assunto": "Trigonometria",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "por",
+"assunto": "Sintaxe",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "por",
+"assunto": "Semântica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "por",
+"assunto": "Morfologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "por",
+"assunto": "Interpretação de texto",
+"n": 3
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "por",
+"assunto": "Conectivos",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "por",
+"assunto": "Gêneros textuais",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "por",
+"assunto": "Modernismo",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "ing",
+"assunto": "Interpretação em inglês",
+"n": 8
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "ing",
+"assunto": "Vocabulário",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "Antiguidade",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "Idade Média",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "Época Moderna",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "Brasil Colônia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "América Colonial",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "América Independente",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "Primeira República",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "Brasil contemporâneo",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "his",
+"assunto": "Guerra Fria",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "geo",
+"assunto": "Climatologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "geo",
+"assunto": "Cartografia",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "geo",
+"assunto": "Migrações",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "geo",
+"assunto": "Urbanização",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "geo",
+"assunto": "Geopolítica",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "geo",
+"assunto": "Biomas brasileiros",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "geo",
+"assunto": "Setores da economia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "geo",
+"assunto": "Impactos ambientais",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Ecologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Biotecnologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Circulação",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Reprodução",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Botânica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Saúde e parasitoses",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Zoologia",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Respiração",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Biologia molecular",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Genética",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "qui",
+"assunto": "Propriedades e misturas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "qui",
+"assunto": "Estequiometria",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "qui",
+"assunto": "Ligações intermoleculares",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "qui",
+"assunto": "Funções inorgânicas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "qui",
+"assunto": "Ligações químicas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "qui",
+"assunto": "Equilíbrio químico",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "qui",
+"assunto": "Cinética química",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "bio",
+"assunto": "Bioquímica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "qui",
+"assunto": "Funções orgânicas",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "fis",
+"assunto": "Cinemática",
+"n": 3
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "fis",
+"assunto": "Gravitação",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "fis",
+"assunto": "Hidrostática",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "fis",
+"assunto": "Termometria e dilatação",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "fis",
+"assunto": "Óptica",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "fis",
+"assunto": "Ondulatória",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "fis",
+"assunto": "Circuitos elétricos",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "fis",
+"assunto": "Magnetismo",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Porcentagem",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Estatística",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Geometria plana",
+"n": 2
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Função afim",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Geometria espacial",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Probabilidade",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Trigonometria",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Logaritmos",
+"n": 1
+},
+{
+"banca": "Famerp",
+"ano": 2019,
+"mat": "mat",
+"assunto": "Matrizes e sistemas",
+"n": 1
+}
+]

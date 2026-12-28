@@ -1,7 +1,7 @@
 # junta recortes, gabarito e classificação no banco. uso: montafa.py PREFIXO BANCA ANO ARQ_JSON PASTA [CLASSIF] [DISCURSIVAS] ; gabarito vem do json
 import json,re,sys,shutil,os,collections
 pre,banca,ano,arq,pasta,cl,di,n5=sys.argv[1:9];S='/home/claude/vestibular2027/';d=json.load(open(arq))
-Q=[x for x in json.load(open(S+'questoes.json')) if not x['id'].startswith(pre+'-')]
+Q=[x for x in json.load(open(S+'questoes.json')) if not(x['id'].startswith(pre+'-') and (cl!='-' and not x.get('disc') or di!='-' and x.get('disc')))]
 os.makedirs(S+'provas/'+pre,exist_ok=True)
 def lim(x):
     if banca=='ENEM':x=re.split(r'\n\W?A (?=(?:(?!\n\W?A ).)*\Z)',x,flags=re.S)[0]
@@ -17,7 +17,7 @@ if cl!='-':
     for n in sorted(C):
         m,a,v,r=C[n];q=d['q'][str(n)];im=[]
         if str(n) in d['t']:t=d['t'][str(n)];im.append([cp(t[0]),*t[2]])
-        im.append([cp(f'{src}-{n:0{Z}d}'),*q['sz']]);o={'id':f'{pre}-{n:0{Z}d}','banca':banca,'ano':int(ano),'num':n,'mat':m,'assunto':a,'nivel':int(v),'texto':lim(q['t']),'imgs':im,'n':int(n5),'c':'ABCDE'.find(g[str(n)]),'res':r}
+        im.append([cp(f'{src}-{n:0{Z}d}'),*q['sz']]);o={'id':f'{pre}-{n:0{Z}d}','banca':banca,'ano':int(ano),'num':n,'mat':m,'assunto':a,**({'nivel':int(v)} if int(v)>0 else {}),'texto':lim(q['t']),'imgs':im,'n':int(n5),'c':'ABCDE'.find(g[str(n)]),**({'res':r} if r else {})}
         if g[str(n)]=='*':o['anulada']=True
         Q.append(o)
 if di!='-':
