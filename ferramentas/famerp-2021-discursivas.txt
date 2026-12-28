@@ -1,0 +1,20 @@
+1|bio|Hormônios|2|a) Cálcio. Os anticorpos (imunoglobulinas).\nb) A sucção estimula a hipófise. A prolactina aumenta a produção de leite, e a ocitocina contrai as glândulas e libera o leite.
+2|bio|Circulação|1|a) Hemácias. Respiração celular aeróbia.\nb) Menor. Em La Paz o ar é rarefeito, com menor pressão de oxigênio, e o corpo ainda não produziu mais hemácias.
+3|bio|Ecologia|2|a) Predadores, parasitas e competidores (basta citar dois).\nb) O lagarto, por ser ectotérmico: seu corpo fica com temperatura próxima à do ambiente. A fosseta loreal percebe diferenças de calor, e quase não haveria diferença.
+4|bio|Biologia molecular|1|a) Temperatura e pH (a concentração de substrato também).\nb) A ribozima é um RNA e só precisa da transcrição. A enzima precisa da transcrição e, depois, da tradução.
+5|bio|Citologia|1|a) A solução 3, em que as hemácias murcharam. Osmose.\nb) As bactérias têm parede celular, que resiste à entrada de água e impede o rompimento.
+6|bio|Saúde e parasitoses|2|a) Malária. Picada da fêmea do mosquito Anopheles infectada.\nb) No momento 2. As hemácias se rompem, liberam os parasitas e seus resíduos, e a febre sobe logo em seguida.
+7|bio|Genética|3|a) Da mãe, de quem o menino recebe o X. O crossing-over juntou os alelos a e M no mesmo cromossomo.\nb) Com 26% de recombinantes, sobram 74% parentais, metade am: **37%**. Os genes estão no mesmo cromossomo (ligação gênica), e a Segunda Lei vale para cromossomos diferentes.
+8|bio|Botânica|2|a) Proteger e dispersar as sementes. O embrião origina a nova planta.\nb) No cipó-chumbo, que retira seiva elaborada da árvore. Ele não faz fotossíntese e depende desses açúcares para obter energia.
+9|qui|Estequiometria|2|a) Fe₂O₃ é óxido e FeCl₃ é sal.\nb) Fe₂O₃ + 6 HCl → 2 FeCl₃ + 3 H₂O, com soma **12**. 0,65/162,5 = 0,004 mol de FeCl₃, que exige 3 × 0,004 = **0,012 mol** de HCl.
+10|qui|Gases|2|a) Uma fase, pois gases sempre formam mistura homogênea. O H₂, que é o menos denso.\nb) Volume total: 5,0 L. P(CO₂) = 3 × 1,5/5 = **0,9 atm**. Pelo produto PV: H₂ (0,8) < Ar (3,1) < CO₂ (4,5).
+11|qui|Equilíbrio químico|2|a) Chuva ácida. 2,4·10⁻³ × 82 ≈ **0,20 g**.\nb) K = [SO₂·H₂O]/p(SO₂). p = 2,4·10⁻³/1,2·10⁻⁵ = 200 Pa: qualidade **moderada**.
+12|qui|Eletroquímica|2|a) Ânodo. Fe → Fe²⁺ + 2 e⁻.\nb) Fe²⁺ + 2 H₂O → Fe(OH)₂ + 2 H⁺. A solução fica ácida.
+13|qui|pH e pOH|2|a) NaOH. O CaO é um óxido básico: com água, forma Ca(OH)₂, que libera OH⁻.\nb) pOH = 2, então [OH⁻] = 10⁻² mol/L. Em 200 L há 2 mol, que pedem 2 mol de CO₂: 2 × 25 = **50 L**.
+14|qui|Reações orgânicas|2|a) Álcool. O isômero de posição é o 2-metilpropan-1-ol: (CH₃)₂CH–CH₂OH.\nb) CH₃–CO–CH₃, a propanona (acetona).
+15|fis|Cinemática|3|a) 200 × 24 = **4.800 h**. v = 4,80·10⁸/4.800 = **1,0·10⁵ km/h**.\nb) A Terra precisa ganhar uma volta: 1/T = 1/1 – 1/1,9. T ≈ 2,1 anos, cerca de **25 meses**.
+16|fis|Gravitação|2|a) 144 km/h = 40 m/s. E = 2.500 × 40²/2 = **2,0·10⁶ J**.\nb) g de Marte = 10 × 0,1/0,5² = 4 m/s². E = 1,8 × 4 × 5 = **36 J**.
+17|fis|Termometria e dilatação|2|a) T = 250 K. V = 8,3 × 250/500 = **4,15 m³**.\nb) ΔA = 104 × (2 × 2,2·10⁻⁵) × 50 ≈ **0,23 cm²**.
+18|fis|Impulso e colisões|2|a) F = 0,80 × 2 = **1,6 N**. μ = a/g = **0,2**.\nb) No eixo x: 8 – 6 × 0,8 = **3,2 kg·m/s**. No eixo y o total é zero: C tem 6 × 0,6 = **3,6 kg·m/s**, para cima.
+19|fis|Óptica|2|a) O raio 1, paralelo ao eixo, reflete passando pelo foco F. O raio 2 passa pelo centro C, incide de frente e volta sobre si mesmo.\nb) 1/30 = 1/90 + 1/p', então p' = **45 cm**. A imagem tem 6 × 45/90 = **3,0 cm** e é invertida.
+20|fis|Circuitos elétricos|1|a) 12/4 = **3 V** cada. Em série, a corrente é a mesma: **1,5 A**.\nb) R = 12/1,5 = **8 Ω**. ρ = RA/L = 8 × 1,2·10⁻⁷/2 = **4,8·10⁻⁷ Ω·m**.

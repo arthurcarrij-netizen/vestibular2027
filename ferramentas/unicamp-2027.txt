@@ -1,0 +1,72 @@
+1|his|Antiguidade|2|Igreja e Estado romano se ajudaram e saíram fortalecidos. É uma relação simbiótica.
+2|his|Povos indígenas da América|2|Para muitos povos indígenas, a separação importante era entre quem faz e quem não faz parte do convívio, e não entre humano e animal.
+3|his|Brasil Império|1|A Constituição de 1824 exigia renda mínima para votar. Isso é voto censitário.
+4|his|Mundo contemporâneo|2|As variedades “de elite” não serviam para todas as regiões. A resistência levou o regime a criar alternativas adaptadas.
+5|his|África|2|A bolsa misturava elementos africanos, europeus e americanos e servia de proteção. É um exemplo de sincretismo.
+6|his|Ditadura militar|1|Estradas e colonização vinham primeiro. A permanência dos povos indígenas ficou subordinada aos interesses do Estado.
+7|his|Mundo contemporâneo|2|O videogame transformou a televisão em uma tela interativa e mudou o convívio, o consumo e a memória.
+8|qui|Funções inorgânicas|3|O CO₂ reage com a água e forma ácido carbônico, que libera íons. A condutividade sobe, e a pressão cai conforme o gás se dissolve. O He não faz isso.
+9|qui|Eletroquímica|2|Só um íon com potencial maior que o da prata a oxida: Au³⁺ (+0,93 V). A prata sai do cubo e deixa buracos.
+10|qui|Equilíbrio químico|2|K cai com a temperatura, então a reação é exotérmica e o calor atrapalha. Mais pressão favorece o lado com menos mols de gás, o da amônia.
+11|qui|Ligações intermoleculares|2|Para prender água, quanto mais grupos polares, melhor. A tem SO₃H e COOH, B tem só COOH e C é o menos polar.
+12|qui|pH e pOH|2|O metanol vira ácido no corpo. Há muito metanol, pouco bicarbonato e pH baixo: acidose metabólica.
+13|qui|Eletroquímica|2|A eletrólise da salmoura libera H₂ e Cl₂. O cloro reage com a água e forma HClO, H⁺ e Cl⁻.
+14|mat|Função afim|3|A concentração sobe rápido e cai devagar: a absorção é mais rápida. No gráfico, são cerca de 35 mg por dia. A dose mínima é 120 × 50 = 6.000 mg, e 6.000/35 ≈ 170 dias.
+15|mat|Matrizes e sistemas|1|c + b = 205 e 45c + 40b = 8.750. Se todas fossem de 45, seriam 9.225. A diferença, 475, dividida por 5 dá 95.
+16|mat|Geometria analítica|2|Compare as distâncias até a origem. A melhor azul está a √3,25 ≈ 1,8. As vermelhas a 0,54 e a 1,41 estão mais perto: 2 pontos.
+17|mat|Polinômios e complexos|2|O determinante é um polinômio de grau 3 com coeficiente –1 em x³. O gráfico vem de cima, à esquerda, e termina embaixo, à direita.
+18|mat|Polinômios e complexos|3|O produto das raízes é –8, e b é o oposto da soma. A menor soma é a de –8, –1 e –1: b = 10.
+19|mat|Trigonometria|2|O mínimo ocorre quando o seno vale –1: (π/12)(2t + 3) = 3π/2. Então t = 7,5 h, e repete 12 h depois.
+20|mat|Progressões|1|As áreas são 1, 1/3, 1/9... Soma da PG infinita: 1/(1 – 1/3) = 3/2.
+21|mat|Progressões|3|Com a, a + r, a + 2r, a + 3r, o determinante é –2r² = –8, então r = –2. Do traço, 2a + 3r = –4 e a = 1.
+22|mat|Geometria analítica|2|O quadrado fica acima de y = |x| e abaixo de y = 2 – |x|.
+23|mat|Função quadrática|2|Para ter inversa, a parábola não pode passar pelo vértice dentro do intervalo. O vértice é x = 1/2, e só [1, 2] fica de um lado só.
+24|mat|Probabilidade|2|O MDC só é par se os dois forem pares: (50 × 49)/(100 × 99) = 49/198. O resto é 149/198.
+25|mat|Funções|3|f(1/2) fica entre 1/8 e 1/4, então QR fica entre 1/4 e 3/8. Área = QR × (1/2)/2, entre 1/16 e 3/32.
+26|mat|Geometria plana|3|Os triângulos isósceles dão o ângulo AOP = 45°. Pela lei dos cossenos, AP² = 2 – 2cos 45°, e AP = √(2 – √2).
+27|por|Interpretação de texto|2|“Fantasia” é tratada como algo que se veste. Aqui, ele “vestiu” uma mensagem que é um dever moral.
+28|por|Interpretação de texto|1|A festa acaba na quarta-feira e a realidade volta. É esse retorno que traz o desengano.
+29|por|Classes e verbos|2|O presente do subjuntivo (viva, possa, saiba) expressa desejo e expectativa pelo que ainda não aconteceu.
+30|por|Interpretação de texto|2|O “louvor-prisão” parece elogio, mas prende a pessoa a um estereótipo. É preconceito disfarçado.
+31|por|Interpretação de texto|1|Os dois textos usam dados estatísticos para defender o que afirmam.
+32|por|Interpretação de texto|2|Quando se consideram outros fatores, a diferença deixa de ser significativa. A conclusão do texto 1 se inverte.
+33|por|Obras obrigatórias|2|Prudêncio é tratado como cavalo por Brás Cubas ainda criança. A cena expõe o poder dos senhores sobre os escravizados.
+34|por|Obras obrigatórias|3|A advertência é fictícia: faz parte do romance e cria a ideia de um autor inventado, Augusto Machado.
+35|por|Obras obrigatórias|2|A bengala vira o cajado do pastor. Quem anda com ela conduz os próprios passos.
+36|por|Obras obrigatórias|2|Conceição Evaristo transforma em literatura a dor que sente diante da infância e da maternidade em situações difíceis.
+37|por|Obras obrigatórias|2|Ao trocar Grace por Afamefuna, nome dado pela avó, ela recupera a tradição anterior à colonização.
+38|por|Obras obrigatórias|3|A viúva acredita na bondade do marido, e o leitor sabe que ele lucrava com a violência. É ironia.
+39|hum|Cultura e identidade|3|As formas de classificar raça mudam com as ideologias e as políticas públicas. As pessoas passam a se perceber de outro jeito.
+40|hum|Cidadania e movimentos sociais|1|Para Przeworski, a democracia não elimina os conflitos: ela permite resolvê-los em paz.
+41|hum|Trabalho e tecnologia|2|Os negacionistas imitam a linguagem e os títulos da ciência para inventar controvérsias e gerar dúvida.
+42|bio|Biologia molecular|1|O DNA serve de molde para o RNAm, no núcleo. É a transcrição.
+43|bio|Evolução|2|A cópia do gene surgiu por mutação. Como ajudou a sobreviver e a reproduzir, ficou mais comum: seleção natural.
+44|bio|Sistema nervoso|2|A rede difusa é dos cnidários, e o cordão com gânglio anterior surge nos platelmintos. Na membrana, entra sódio e depois sai potássio.
+45|bio|Botânica|2|A auxina se acumula no lado com menos luz. As células desse lado crescem mais, e o caule se curva para a luz.
+46|bio|Ecologia|3|A pirâmide de energia nunca se inverte. A figura é de biomassa e mostra a base afetada, com a teia ainda se reorganizando.
+47|bio|Saúde e parasitoses|1|HIV é o vírus, e a AIDS é o estágio avançado da infecção. O tratamento controla o vírus e evita esse estágio.
+48|bio|Sistema nervoso|2|Na medula, a substância branca fica por fora e reúne os axônios. A cinzenta fica no centro, com os corpos celulares.
+49|geo|Globalização|2|Milton Santos fala em três dimensões que convivem: a globalização como fábula, como perversidade e como possibilidade.
+50|geo|Geopolítica|2|EUA e China dominam a infraestrutura de IA, dependem um do outro e competem em um mundo multipolar.
+51|geo|Fontes de energia|2|A usina “flex” processa cana e milho. Assim, produz etanol também na entressafra da cana.
+52|geo|Urbanização|2|Agronegócio, mineração, petróleo e turismo levam emprego ao interior, e a população se espalha para além das metrópoles.
+53|geo|Biomas do mundo|2|É leitura de mapa: os desertos ficam quase todos na zona natural (A), e as savanas aparecem nas três zonas.
+54|geo|Climatologia|3|Em São Paulo chove mais do que evapora na média, mas a chuva é concentrada em uma estação e o consumo é alto. É preciso monitorar.
+55|geo|Cartografia|1|O logotipo lembra o desenho do campus, mas é um símbolo. Não tem escala nem a função de um mapa.
+56|ing|Interpretação em inglês|2|É leitura de gráfico: quem apoia deportar só em alguns casos aceita melhor a permanência de quem tem família no país.
+57|ing|Interpretação em inglês|3|Os dois veem a arte como transgressora. Só Morrison cita quem ataca os artistas: ditadores e pessoas no poder.
+58|ing|Interpretação em inglês|1|“Red dye”, cápsulas com pelos e sementes usadas na pintura corporal: é o urucum.
+59|ing|Interpretação em inglês|2|Para o linguista, a gíria cria comunidade e identidade em grupos marginalizados, até ser adotada por outros.
+60|ing|Interpretação em inglês|1|“Commodify intimacy” significa transformar a intimidade em mercadoria.
+61|ing|Interpretação em inglês|2|Passado e particípio (“stripped”, “buried”) mostram os traumas. O presente (“breathes”, “rise”) mostra a resistência.
+62|ing|Interpretação em inglês|2|O texto cita os dois interesses: não sofrer e não morrer.
+63|fis|Cinemática|1|d = 3·10⁸ × 1,3·10⁹ × 3,2·10⁷ ≈ 1,2·10²⁵ m.
+64|fis|Gravitação|1|g = GM/R². A massa m do corpo se cancela.
+65|fis|Dinâmica|2|Repare que F puxa o centro da polia móvel, que é sustentada por dois fios com tração T. Para levantar a massa, T = 120 N. Então F = 2T = 240 N.
+66|fis|Dinâmica|1|O disco está se movendo, então o atrito é cinético: 0,02 × 200 = 4,0 N.
+67|fis|Calorimetria|2|A temperatura fica parada em 30 °C durante a fusão. Depois, ΔT = Q/(mc) = 80/(10 × 0,4) = 20 °C: o gráfico precisa terminar em 50 °C aos 230 s.
+68|fis|Circuitos elétricos|1|i = P/U = 3/12 = 0,25 A.
+69|fis|Circuitos elétricos|1|Com a chave fechada, são quatro resistores iguais em paralelo: 1.200/4 = 300 Ω. i = 9/300 = 30 mA.
+70|hum|Ética|2|A justiça protege os direitos de cada um, e a solidariedade protege as relações entre as pessoas. As duas andam juntas.
+71|hum|Ética|2|Para Weil, a força desumaniza os dois lados: quem sofre e quem usa.
+72|hum|Filosofia moderna|2|Para Dussel, o “eu” moderno nasce também do “eu conquisto”, da colonização do Outro em 1492.

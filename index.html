@@ -118,8 +118,8 @@ let Q=[],AN=[],NU=[],byId=new Map(),falha=false,real=null;
 const R={prog:{},cfg:{meta:20},sims:{},lists:{},...ls.get('v27',{})};
 let S=R,run=ls.get('v27-run',null);
 let dirty=new Set(ls.get('v27-dirty',[]));
-const B0=()=>({nome:'',ban:[],mat:[],ass:[],de:'',ate:'',niv:'',sit:'',ord:'mist',n:20});
-const F0=()=>({mat:'',ass:'',niv:'',ban:'',ano:'',sit:'',bus:''});
+const B0=()=>({nome:'',ban:[],mat:[],ass:[],de:'',ate:'',niv:'',tip:'',sit:'',ord:'mist',n:20});
+const F0=()=>({mat:'',ass:'',niv:'',ban:'',ano:'',tip:'',sit:'',bus:''});
 let U={f:F0(),b:B0(),rm:'',gm:'',fila:[],volta:'exercicios',sel:null,cut:[],feito:false,sq:0,mats:[],n:20,min:60,nov:true,lim:40};
 let col=null,simCol=null,lisCol=null,pronto=false,busy=false;
 const p=id=>S.prog[id]||{h:[]};
@@ -167,7 +167,7 @@ const noErro=id=>{const n=seguidos(id);return n>=0&&n<2};
 const vence=id=>ago(0)>=day(ult(id)[0]+(seguidos(id)?7:2)*DIA);
 const dot=id=>{const u=ult(id);return u?`<span class="dot ${u[1]?'ok':'no'}" aria-label="${u[1]?'Acertou':'Errou'}">${u[1]?'✓':'×'}</span>`:'<span class="dot" aria-label="Não feita"></span>'};
 const nomeA=q=>`${MAT[q.mat]?.[0]||q.mat}, ${q.assunto}`;
-const tag=q=>[[q.banca,q.ano].filter(Boolean).join(' '),nomeA(q),NIV[q.nivel]].filter(Boolean).map(esc).join(' · ');
+const tag=q=>[[q.banca,q.ano].filter(Boolean).join(' '),nomeA(q),q.red?'':q.disc?'Discursiva':'',NIV[q.nivel]].filter(Boolean).map(esc).join(' · ');
 const linha=q=>`<a class="qrow" href="#q-${esc(q.id)}" data-fila>${dot(q.id)}<div><p>${plain(q.texto||q.comando)}</p><small>${tag(q)}</small></div></a>`;
 const pcEl=(c,t,d,x='')=>`<section class="t ${c}"><h2>${t}</h2><div><p class="mid">${d}</p></div>${x}</section>`;
 const demoBtn='<button class="btn" data-a="exemplo">Ver com dados de exemplo</button>';
@@ -179,23 +179,24 @@ const porAssunto=()=>{const m={};for(const x of tent()){const q=byId.get(x.id);i
 const assRow=x=>`<button class="mrow" data-ir="${x.mat}|${esc(x.ass)}"><span><strong>${esc(x.ass)}</strong><br><small class="mut">${MAT[x.mat]?.[0]||''}</small></span><span class="bar"><i class="g" style="width:${pc(x.ok,x.n)}%"></i></span><span>${pc(x.ok,x.n)}% de ${x.n}</span></button>`;
 const ring=v=>{const c=2*Math.PI*62;return`<svg class="ring" viewBox="0 0 150 150" role="img" aria-label="${v==null?'Sem respostas':v+'% de acerto'}"><circle cx="75" cy="75" r="62" fill="none" stroke="var(--line)" stroke-width="16"/>${v?`<circle cx="75" cy="75" r="62" fill="none" stroke="var(--ink)" stroke-width="16" stroke-linecap="round" stroke-dasharray="${c*v/100} ${c}" transform="rotate(-90 75 75)"/>`:''}<text x="75" y="85" text-anchor="middle" font-size="30" font-weight="700" fill="var(--ink)">${v==null?'–':v+'%'}</text></svg>`};
 // Raio-X: junta provas do banco e provas só classificadas
-const provasDe=b=>new Set([...AN,...Q].filter(x=>x.banca===b&&x.ano).map(x=>x.ano));
+const provasDe=(b,ds)=>new Set([...AN,...Q].filter(x=>x.banca===b&&x.ano&&(ds==null||!!x.disc===!!ds)).map(x=>x.ano));
+const temDisc=b=>Q.some(q=>q.disc&&q.banca===b);
 const bancas=()=>{const m={};for(const x of[...AN,...Q])if(x.banca)m[x.banca]=(m[x.banca]||0)+(x.n||1);return Object.keys(m).sort((a,b)=>m[b]-m[a])};
 const foco=()=>{const b=bancas();return b.includes(S.cfg.ban)?S.cfg.ban:b[0]};
-function raio(ban,mat){
-  const so=new Set(AN.filter(x=>x.banca===ban).map(x=>x.ano)),m={},anos=[...provasDe(ban)].sort((a,b)=>a-b);let total=0;
+function raio(ban,mat,ds){
+  const so=new Set(AN.filter(x=>x.banca===ban&&!!x.disc===!!ds).map(x=>x.ano)),m={},anos=[...provasDe(ban,!!ds)].sort((a,b)=>a-b);let total=0;
   const soma=(x,n)=>{if(!MAT[x.mat]||mat&&x.mat!==mat)return;const k=x.mat+'|'+x.assunto,r=m[k]??={k,mat:x.mat,ass:x.assunto,n:0,a:{}};r.n+=n;r.a[x.ano]=(r.a[x.ano]||0)+n;total+=n};
-  for(const x of AN)if(x.banca===ban)soma(x,+x.n||1);
-  for(const x of[...Q,...NU])if(x.banca===ban&&!so.has(x.ano))soma(x,1);
+  for(const x of AN)if(x.banca===ban&&!!x.disc===!!ds)soma(x,+x.n||1);
+  for(const x of[...Q,...NU])if(x.banca===ban&&!!x.disc===!!ds&&!so.has(x.ano))soma(x,1);
   const R=Object.values(m).sort((a,b)=>b.n-a.n||a.ass.localeCompare(b.ass)),h=anos.length>>1;
   if(anos.length>3)for(const r of R){const s=A=>A.reduce((t,y)=>t+(r.a[y]||0),0)/h;r.d=s(anos.slice(-h))-s(anos.slice(0,h))}
   return{R,anos,total};
 }
 const acertos=()=>Object.fromEntries(porAssunto().map(x=>[x.k,x]));
-function prioridade(ban,mat){const{R,total}=raio(ban,mat),A=acertos();return R.map(r=>{const a=A[r.k];return{...r,ac:a?pc(a.ok,a.n):null,s:r.n/total*(1-(a?a.ok/a.n:.5))}}).sort((a,b)=>b.s-a.s)}
+function prioridade(ban,mat,ds){const{R,total}=raio(ban,mat,ds),A=acertos();return R.map(r=>{const a=A[r.k];return{...r,ac:a?pc(a.ok,a.n):null,s:r.n/total*(1-(a?a.ok/a.n:.5))}}).sort((a,b)=>b.s-a.s)}
 const listaFeitas=l=>l.ids.filter(i=>byId.has(i)&&ult(i)&&ult(i)[0]>=l.t).length;
 const listasOrd=()=>Object.entries(S.lists).sort((a,b)=>b[1].t-a[1].t);
-const provasNoBanco=()=>{const m={};for(const q of Q)if(q.banca&&q.ano)(m[q.banca+'|'+q.ano]??=[]).push(q.id);return Object.entries(m).sort()};
+const provasNoBanco=()=>{const m={};for(const q of Q)if(q.banca&&q.ano&&!q.disc)(m[q.banca+'|'+q.ano]??=[]).push(q.id);return Object.entries(m).sort()};
 
 // ---- páginas
 const V={
@@ -215,11 +216,11 @@ inicio(){
   <section class="t w2"><div class="row sp"><h2>Últimos 7 dias</h2><span class="mut">${pl(tot,'questão','questões')}</span></div>${colunas(W,d=>new Date(d.t).toLocaleDateString('pt-BR',{weekday:'short'}).slice(0,3))}</section>
   <a class="t sl w2" href="#simulados"><h2>Simulados</h2><div><p class="mid">${Object.keys(S.sims).length?`Último: ${(s=>`${s.ok} de ${s.n}`)(Object.values(S.sims).sort((a,b)=>b.t-a.t)[0])}`:'Prova inteira, com cronômetro'}</p><p class="mut" style="margin-top:6px">A correção só aparece quando você entregar.</p></div></a></div>`},
 raiox(){const bs=bancas();if(!bs.length)return cab('Raio-X das provas','O que cada vestibular mais cobra, ano a ano.')+`<div class="mo"><section class="t graf w3 h2"><h2>Mapa dos conteúdos</h2><div class="hm" aria-hidden="true" style="grid-template-columns:repeat(8,minmax(0,1fr))">${Array.from({length:40},(_,i)=>`<i style="background:${['var(--trk)','#68727c','#8f9aa4','#c3ced6','var(--yel)'][[0,1,0,2,1,3,2,4,1,0,2,0,1,2,1,3][(i*i*3+i*5+(i>>3)*7)%16]]}"></i>`).join('')}</div><div class="row sp"><p style="max-width:380px">Cada linha será um conteúdo e cada coluna, uma prova. Quanto mais claro, mais caiu.</p>${demoBtn}</div></section>${pcEl('yel','Mais cobrado','Aparece com a primeira prova')}${pcEl('grn','Em alta','A partir de 4 provas')}</div>`;
-  const ban=foco(),{R,anos,total}=raio(ban,U.rm),A=acertos(),mx=Math.max(1,...R.flatMap(r=>Object.values(r.a))),Y=anos.slice(-8),top=R.slice(0,9);
-  const alta=R.filter(r=>r.d>0).sort((a,b)=>b.d-a.d)[0],queda=R.filter(r=>r.d<0).sort((a,b)=>a.d-b.d)[0],P=prioridade(ban,U.rm)[0],T3=R.slice(0,5).reduce((s,r)=>s+r.n,0);
+  const ban=foco(),ds=temDisc(ban)&&(U.ds||!provasDe(ban,false).size),{R,anos,total}=raio(ban,U.rm,ds),A=acertos(),mx=Math.max(1,...R.flatMap(r=>Object.values(r.a))),Y=anos.slice(-8),top=R.slice(0,9);
+  const alta=R.filter(r=>r.d>0).sort((a,b)=>b.d-a.d)[0],queda=R.filter(r=>r.d<0).sort((a,b)=>a.d-b.d)[0],P=prioridade(ban,U.rm,ds)[0],T3=R.slice(0,5).reduce((s,r)=>s+r.n,0);
   const cor=v=>!v?['var(--trk)','var(--gelo)']:v===mx&&mx>1?['var(--yel)','var(--esc)']:v/mx>.6?['#d5dfe5','var(--esc)']:v/mx>.3?['#a3afb9','var(--esc)']:['#6a747e','#fff'];
-  const M=Object.keys(MAT).map(k=>[k,raio(ban,k).total]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]),tm=M.reduce((s,x)=>s+x[1],0);
-  return cab('Raio-X das provas',`${pl(total,'questão','questões')} de ${pl(anos.length,'prova','provas')} ${ban==='ENEM'?'do':'da'} ${esc(ban)}.`,`<div class="chips">${bs.map(b=>`<button class="ch" data-ban="${esc(b)}" aria-pressed="${b===ban}">${esc(b)}</button>`).join('')}</div>`)+`
+  const M=Object.keys(MAT).map(k=>[k,raio(ban,k,ds).total]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]),tm=M.reduce((s,x)=>s+x[1],0);
+  return cab('Raio-X das provas',`${pl(total,'questão','questões')} ${temDisc(ban)?ds?'discursivas ':'objetivas ':''}de ${pl(anos.length,'prova','provas')} ${ban==='ENEM'?'do':'da'} ${esc(ban)}.`,`<div class="chips">${bs.map(b=>`<button class="ch" data-ban="${esc(b)}" aria-pressed="${b===ban}">${esc(b)}</button>`).join('')}</div>`)+(temDisc(ban)&&provasDe(ban,false).size?`<div class="chips" style="margin:0 0 16px" role="group" aria-label="Tipo de prova"><button class="ch" data-ds="0" aria-pressed="${!ds}">Objetivas</button><button class="ch" data-ds="1" aria-pressed="${ds}">Discursivas</button></div>`:'')+`
   <div class="mo"><section class="t graf w3 h2"><div class="row sp"><h2>Mapa dos conteúdos</h2><label for="rm" style="width:min(240px,100%)"><span style="position:absolute;clip-path:inset(50%)">Matéria</span><select id="rm">${[['','Todas as matérias'],...Object.entries(MAT).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<option value="${k}"${k===U.rm?' selected':''}>${n}</option>`).join('')}</select></label></div>
   ${top.length?`<div class="hm" style="grid-template-columns:minmax(84px,1.9fr) repeat(${Y.length},minmax(0,1fr))"><b></b>${Y.map(y=>`<b>${esc(y)}</b>`).join('')}${top.map(r=>`<button data-ir="${r.mat}|${esc(r.ass)}|${esc(ban)}">${esc(r.ass)}</button>${Y.map(y=>{const v=r.a[y]||0,c=cor(v);return`<i style="background:${c[0]};color:${c[1]}">${v}</i>`}).join('')}`).join('')}</div><p class="mut">Questões por prova. Quanto mais claro, mais caiu; o amarelo marca o maior número.</p>`:'<p class="mid">Nenhuma questão dessa matéria nas provas analisadas</p>'}</section>
   <section class="t yel"><h2>Mais cobrado</h2>${R[0]?`<div><p class="mid">${esc(R[0].ass)}</p><p>${pl(R[0].n,'questão','questões')}, ${pc(R[0].n,total)}% do total</p></div>`:'<p class="mid">–</p>'}</section>
@@ -229,27 +230,29 @@ raiox(){const bs=bancas();if(!bs.length)return cab('Raio-X das provas','O que ca
   <section class="t sl w2"><h2>Sua prioridade</h2>${P?`<div><p class="mid">${esc(P.ass)}</p><p>Cai bastante e ${P.ac==null?'você ainda não treinou':`seu acerto está em ${P.ac}%`}.</p></div>${treino(P,ban)}`:''}</section>
   <section class="t w4"><h2>Peso de cada matéria</h2><div class="list">${M.map(([k,n])=>`<button class="mrow" data-rm="${k}"><strong>${MAT[k][0]}</strong><span class="bar"><i style="width:${n/M[0][1]*100}%"></i></span><span>${pc(n,tm)}%</span></button>`).join('')}</div></section>
   <section class="t w4"><h2>Ranking completo${U.rm?' de '+MAT[U.rm][0]:''}</h2><div class="list">${R.slice(0,U.rk?999:15).map((r,i)=>{const a=A[r.k];return`<button class="rk" data-ir="${r.mat}|${esc(r.ass)}|${esc(ban)}"><span class="mut">${i+1}</span><strong>${esc(r.ass)}</strong><span class="bar"><i class="${i<3?'g':''}" style="width:${r.n/R[0].n*100}%"></i></span><span>${pl(r.n,'questão','questões')}</span><span class="mut">${a?`acerto ${pc(a.ok,a.n)}%`:'não treinado'}</span></button>`}).join('')}</div>${R.length>15&&!U.rk?`<button class="btn alt" data-a="todos">Ver os ${R.length} conteúdos</button>`:''}</section></div>`},
-geral(){const bs=bancas();if(!bs.length)return cab('Análise geral','O que mais cai somando todos os vestibulares.')+semBanco();
+geral(){const bs=bancas().filter(b=>provasDe(b,false).size);if(!bs.length)return cab('Análise geral','O que mais cai somando todos os vestibulares.')+semBanco();
   const D=bs.map(b=>({b,...raio(b,U.gm)})),m={};
   for(const d of D)for(const r of d.R){const x=m[r.k]??={k:r.k,mat:r.mat,ass:r.ass,n:0,p:{},s:0};x.n+=r.n;x.p[d.b]=r.n/d.total*100}
   const com=D.filter(d=>d.total),R=Object.values(m);for(const x of R){x.s=com.reduce((t,d)=>t+(x.p[d.b]||0),0)/com.length;x.q=Object.keys(x.p).length}
-  R.sort((a,b)=>b.s-a.s||b.n-a.n);const A=acertos(),f1=v=>v.toLocaleString('pt-BR',{maximumFractionDigits:1})+'%',T=R.slice(0,12),mx=Math.max(...T.flatMap(x=>Object.values(x.p)),1),todos=R.filter(x=>x.q===com.length),np=bs.reduce((t,b)=>t+provasDe(b).size,0),nq=D.reduce((t,d)=>t+d.total,0);
+  R.sort((a,b)=>b.s-a.s||b.n-a.n);const A=acertos(),f1=v=>v.toLocaleString('pt-BR',{maximumFractionDigits:1})+'%',T=R.slice(0,12),mx=Math.max(...T.flatMap(x=>Object.values(x.p)),1),todos=R.filter(x=>x.q===com.length),np=bs.reduce((t,b)=>t+provasDe(b,false).size,0),nq=D.reduce((t,d)=>t+d.total,0);
   const cor=v=>!v?['var(--trk)','var(--gelo)']:v===mx?['var(--yel)','var(--esc)']:v/mx>.6?['#d5dfe5','var(--esc)']:v/mx>.3?['#a3afb9','var(--esc)']:['#6a747e','#fff'];
   const P=R.map(x=>{const a=A[x.k];return{...x,ac:a?pc(a.ok,a.n):null,z:x.s*(1-(a?a.ok/a.n:.5))}}).sort((a,b)=>b.z-a.z)[0];
+  const dv=bs.filter(temDisc),DD=(()=>{const m={};let t=0;for(const b of dv){const x=raio(b,U.gm,true);t+=x.total;for(const r of x.R)(m[r.k]??={...r,n:0}).n+=r.n}return{t,R:Object.values(m).filter(x=>x.ass!=='Redação').sort((a,b)=>b.n-a.n).slice(0,10)}})();
   const M=Object.keys(MAT).map(k=>{const v=bs.map(b=>{const t=raio(b).total;return t?raio(b,k).total/t*100:0});return[k,v.reduce((a,b)=>a+b,0)/bs.length]}).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
-  return cab('Análise geral',`${pl(nq,'questão','questões')} de ${pl(np,'prova','provas')}: ${bs.map(esc).join(', ')}. Cada vestibular tem o mesmo peso.`,`<label for="gm" style="width:min(240px,100%)"><span style="position:absolute;clip-path:inset(50%)">Matéria</span><select id="gm">${[['','Todas as matérias'],...Object.entries(MAT).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<option value="${k}"${k===U.gm?' selected':''}>${n}</option>`).join('')}</select></label>`)+(R.length?`
+  return cab('Análise geral',`${pl(nq,'questão objetiva','questões objetivas')} de ${pl(np,'prova','provas')}: ${bs.map(esc).join(', ')}. Cada vestibular tem o mesmo peso.`,`<label for="gm" style="width:min(240px,100%)"><span style="position:absolute;clip-path:inset(50%)">Matéria</span><select id="gm">${[['','Todas as matérias'],...Object.entries(MAT).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<option value="${k}"${k===U.gm?' selected':''}>${n}</option>`).join('')}</select></label>`)+(R.length?`
   <div class="mo"><section class="t graf w3 h2"><h2>O que mais cai em cada vestibular</h2><div class="hm" style="grid-template-columns:minmax(96px,1.7fr) repeat(${com.length},minmax(0,1fr))"><b></b>${com.map(d=>`<b>${esc(d.b)}</b>`).join('')}${T.map(x=>`<button data-ir="${x.mat}|${esc(x.ass)}">${esc(x.ass)}</button>${com.map(d=>{const v=x.p[d.b]||0,c=cor(v);return`<i style="background:${c[0]};color:${c[1]}">${v?f1(v):'–'}</i>`}).join('')}`).join('')}</div><p class="mut">Porcentagem das questões de cada vestibular. O amarelo marca o maior valor.</p></section>
   <section class="t yel"><h2>Mais cobrado no geral</h2><div><p class="mid">${esc(R[0].ass)}</p><p>${f1(R[0].s)} em média, ${pl(R[0].n,'questão','questões')}</p></div></section>
   <section class="t grn"><h2>Cai em todos</h2><div><p class="big">${com.length>1?todos.length:'–'}</p><p style="margin-top:6px">${com.length>1?'conteúdos aparecem em todos os vestibulares analisados':'aparece com o segundo vestibular'}</p></div></section>
   <section class="t sl w4"><h2>Sua prioridade no geral</h2><div class="row sp"><div><p class="mid">${esc(P.ass)}</p><p>${f1(P.s)} das questões em média e ${P.ac==null?'você ainda não treinou':`seu acerto está em ${P.ac}%`}.</p></div>${treino(P)}</div></section>
   ${U.gm?'':`<section class="t w4"><h2>Peso médio de cada matéria</h2><div class="list">${M.map(([k,v])=>`<button class="mrow" data-gm="${k}"><strong>${MAT[k][0]}</strong><span class="bar"><i style="width:${v/M[0][1]*100}%"></i></span><span>${f1(v)}</span></button>`).join('')}</div></section>`}
+  ${DD.R.length?`<section class="t w4"><div class="row sp"><h2>O que mais cai nas discursivas</h2><span class="mut">${pl(DD.t,'questão','questões')}: ${dv.map(esc).join(', ')}</span></div><div class="list">${DD.R.map((x,i)=>`<button class="mrow" data-ir="${x.mat}|${esc(x.ass)}||disc"><span><strong>${esc(x.ass)}</strong><br><small class="mut">${MAT[x.mat][0]}</small></span><span class="bar"><i class="${i<3?'g':''}" style="width:${x.n/DD.R[0].n*100}%"></i></span><span>${pl(x.n,'questão','questões')}</span></button>`).join('')}</div></section>`:''}
   <section class="t w4"><h2>Ranking geral${U.gm?' de '+MAT[U.gm][0]:''}</h2><div class="list">${R.slice(0,U.gk?999:20).map((x,i)=>{const a=A[x.k];return`<button class="rk" data-ir="${x.mat}|${esc(x.ass)}"><span class="mut">${i+1}</span><strong>${esc(x.ass)}</strong><span class="bar"><i class="${i<3?'g':''}" style="width:${x.s/R[0].s*100}%"></i></span><span>${f1(x.s)}</span><span class="mut">${a?`acerto ${pc(a.ok,a.n)}%`:'não treinado'}</span></button>`}).join('')}</div>${R.length>20&&!U.gk?`<button class="btn alt" data-a="todosg">Ver os ${R.length} conteúdos</button>`:''}</section></div>`:pcEl('ice','Resultado','Nenhuma questão dessa matéria ainda'))},
 exercicios(){const f=U.f,op=(v,a)=>a.map(([x,y])=>`<option value="${esc(x)}"${String(x)===String(v)?' selected':''}>${esc(y)}</option>`).join('');
   const as=f.mat?[...new Set([...MAT[f.mat][1],...Q.filter(q=>q.mat===f.mat).map(q=>q.assunto)])]:[];
   const sel=(k,l,a)=>`<label for="f-${k}">${l}<select id="f-${k}" data-f="${k}"${k==='ass'&&!f.mat?' disabled':''}>${op(f[k],a)}</select></label>`;
   const anos=[...new Set(Q.filter(q=>!f.ban||q.banca===f.ban).map(q=>q.ano).filter(Boolean))].sort((a,b)=>b-a);
   return cab('Exercícios',Q.length?`${pl(Q.length,'questão','questões')} no banco.`:'Todas as questões, separadas por prova, matéria e conteúdo.','<a class="btn" href="#listas">Montar lista</a>')+`<section class="t" style="display:block"><div class="filt"><label class="w" for="f-bus">Buscar<input type="search" id="f-bus" data-f="bus" value="${esc(f.bus)}" placeholder="Palavra do enunciado"></label>
-  ${sel('ban','Prova',[['','Todas'],...[...new Set(Q.map(q=>q.banca).filter(Boolean))].sort().map(x=>[x,x])])}${sel('ano','Ano',[['','Todos'],...anos.map(x=>[x,x])])}${sel('mat','Matéria',[['','Todas'],...Object.entries(MAT).map(([k,v])=>[k,v[0]])])}${sel('ass','Conteúdo',[['',f.mat?'Todos':'Escolha a matéria'],...as.map(x=>[x,x])])}${sel('niv','Dificuldade',[['','Todas'],['1','Fácil'],['2','Média'],['3','Difícil']])}${sel('sit','Situação',[['','Todas'],['nova','Não feitas'],['certa','Acertei'],['errada','Errei'],['fav','Favoritas'],['nota','Com anotação']])}</div></section><div id="lista">${lista()}</div>`},
+  ${sel('ban','Prova',[['','Todas'],...[...new Set(Q.map(q=>q.banca).filter(Boolean))].sort().map(x=>[x,x])])}${sel('ano','Ano',[['','Todos'],...anos.map(x=>[x,x])])}${sel('mat','Matéria',[['','Todas'],...Object.entries(MAT).map(([k,v])=>[k,v[0]])])}${sel('ass','Conteúdo',[['',f.mat?'Todos':'Escolha a matéria'],...as.map(x=>[x,x])])}${sel('niv','Dificuldade',[['','Todas'],['1','Fácil'],['2','Média'],['3','Difícil']])}${sel('tip','Tipo',[['','Todos'],['obj','Objetiva'],['disc','Discursiva']])}${sel('sit','Situação',[['','Todas'],['nova','Não feitas'],['certa','Acertei'],['errada','Errei'],['fav','Favoritas'],['nota','Com anotação']])}</div></section><div id="lista">${lista()}</div>`},
 listas(){const b=U.b,O=(k,a)=>a.map(([x,y])=>`<option value="${esc(x)}"${String(x)===String(b[k])?' selected':''}>${esc(y)}</option>`).join('');
   const ch=(k,a)=>a.map(([v,n],i)=>`<label class="ch" for="b-${k}-${i}"><input type="checkbox" id="b-${k}-${i}" data-b="${k}" value="${esc(v)}"${b[k].includes(v)?' checked':''}>${esc(n)}</label>`).join('');
   const bs=[...new Set(Q.map(q=>q.banca).filter(Boolean))].sort(),an=[...new Set(Q.map(q=>q.ano).filter(Boolean))].sort((x,y)=>x-y).map(x=>[x,x]);
@@ -262,7 +265,7 @@ listas(){const b=U.b,O=(k,a)=>a.map(([x,y])=>`<option value="${esc(x)}"${String(
   ${as.length?`<fieldset class="chips"><legend>Conteúdos</legend>${ch('ass',as)}</fieldset>`:b.mat.length?'<p class="mut">Ainda não há questões dessas matérias no banco.</p>':''}
   <div class="f4"><label class="fld" for="b-de">Do ano<select id="b-de" data-b="de"><option value="">Qualquer</option>${O('de',an)}</select></label><label class="fld" for="b-ate">Até o ano<select id="b-ate" data-b="ate"><option value="">Qualquer</option>${O('ate',an)}</select></label>
   <label class="fld" for="b-niv">Dificuldade<select id="b-niv" data-b="niv">${O('niv',[['','Todas'],[1,'Fácil'],[2,'Média'],[3,'Difícil']])}</select></label><label class="fld" for="b-sit">Quais questões<select id="b-sit" data-b="sit">${O('sit',[['','Todas'],['nova','Só não feitas'],['errada','Só as que errei'],['fav','Só favoritas']])}</select></label>
-  <label class="fld" for="b-ord">Ordem<select id="b-ord" data-b="ord">${O('ord',[['mist','Misturada'],['cai','Mais cobrados primeiro'],['mat','Por matéria']])}</select></label><label class="fld" for="b-n">Quantidade<input type="number" id="b-n" data-b="n" min="1" max="200" value="${esc(b.n)}"></label><label class="fld" for="b-nome" style="grid-column:span 2">Nome da lista<input type="text" id="b-nome" data-b="nome" maxlength="60" value="${esc(b.nome)}" placeholder="${esc(nomeLista())}"></label></div>
+  <label class="fld" for="b-tip">Tipo<select id="b-tip" data-b="tip">${O('tip',[['','Todos'],['obj','Objetivas'],['disc','Discursivas']])}</select></label><label class="fld" for="b-ord">Ordem<select id="b-ord" data-b="ord">${O('ord',[['mist','Misturada'],['cai','Mais cobrados primeiro'],['mat','Por matéria']])}</select></label><label class="fld" for="b-n">Quantidade<input type="number" id="b-n" data-b="n" min="1" max="200" value="${esc(b.n)}"></label><label class="fld" for="b-nome">Nome da lista<input type="text" id="b-nome" data-b="nome" maxlength="60" value="${esc(b.nome)}" placeholder="${esc(nomeLista())}"></label></div>
   <div class="row"><button class="btn" data-a="criar" id="bgo"${poolB().length?'':' disabled'}>Criar lista</button><button class="btn alt" data-a="zerab">Limpar</button><span id="binfo">${infoB()}</span></div></section>`:semBanco()}`},
 lista(k){const l=S.lists[k];if(!l)return V.listas();const f=listaFeitas(l),I=l.ids.filter(i=>byId.has(i)),ok=I.filter(i=>ult(i)&&ult(i)[0]>=l.t&&ult(i)[1]).length;
   return cab(esc(l.nome),`${f} de ${pl(I.length,'questão feita','questões feitas')}${f?`, ${pc(ok,f)}% de acerto`:''}.`,`<div class="row"><button class="btn" data-cont="${esc(k)}">${f===I.length?'Rever':f?'Continuar':'Começar'}</button><button class="btn alt" data-apaga="${esc(k)}">Apagar</button></div>`)+`<section class="t" style="display:block"><div class="list">${I.map(i=>linha(byId.get(i))).join('')}</div></section>`},
@@ -292,9 +295,9 @@ desempenho(){const T=tent(),ok=T.filter(x=>x.ok).length;if(!T.length)return cab(
 q(id){const q=byId.get(id);if(!q)return Q.length?cab('Questão não encontrada','Ela pode ter saído do banco.','<a class="btn" href="#exercicios">Ver exercícios</a>'):semBanco();
   const i=U.fila.indexOf(id),ok=certa(q,U.sel),x=p(id),nx=U.fila[i+1];
   return`<article class="t q"><div class="row sp"><a href="#${esc(U.volta)}" style="padding:10px 0">Voltar</a>${i>=0?`<span class="mut">${i+1} de ${U.fila.length}</span>`:''}<button class="btn alt" data-a="fav" aria-pressed="${!!x.f}">${x.f?'★ Favorita':'☆ Favoritar'}</button></div>
-  <p class="mut" style="margin-top:14px">${tag(q)}</p>${enun(q)}${alts(q,U.sel,U.cut,U.feito)}
-  ${U.feito?`<section class="res ${ok?'grn':'cor'}" id="res" tabindex="-1"><h2>${U.sel==null?`Em branco. Gabarito: ${gab(q)}`:ok?'Você acertou':`Você errou. Gabarito: ${gab(q)}`}</h2>${q.res?`<p>${fmt(q.res)}</p>`:''}</section>`:''}
-  <div class="row sp nav">${i>0?`<a class="btn alt" href="#q-${esc(U.fila[i-1])}">Anterior</a>`:'<span></span>'}<div class="row">${U.feito?'<button class="btn alt" data-a="denovo">Refazer</button>':`<button class="btn" data-a="responder" id="go"${U.sel==null?' disabled':''}>Responder</button>`}${nx?`<a class="btn ${U.feito?'':'alt'}" href="#q-${esc(nx)}">Próxima</a>`:''}</div></div>
+  <p class="mut" style="margin-top:14px">${tag(q)}</p>${enun(q)}${q.disc?q.red?'':`<p class="mut" style="margin-top:18px">Resolva no papel e depois compare com a resposta.</p>`:alts(q,U.sel,U.cut,U.feito)}
+  ${q.disc?U.ver||U.feito?`<section class="res" style="background:var(--ice,#b8c2cb);color:var(--esc)" id="res" tabindex="-1"><h2>${q.red?'Para pensar o tema':'Resposta esperada'}</h2><p>${fmt(q.res)}</p>${q.red?'':U.feito?`<p><strong>${U.av?'Marcada como acerto':'Marcada como erro'}</strong></p>`:'<div class="row" style="margin-top:14px"><button class="btn" data-a="acertei">Acertei</button><button class="btn alt" data-a="errei">Errei</button></div>'}</section>`:'':U.feito?`<section class="res ${ok?'grn':'cor'}" id="res" tabindex="-1"><h2>${U.sel==null?`Em branco. Gabarito: ${gab(q)}`:ok?'Você acertou':`Você errou. Gabarito: ${gab(q)}`}</h2>${q.res?`<p>${fmt(q.res)}</p>`:''}</section>`:''}
+  <div class="row sp nav">${i>0?`<a class="btn alt" href="#q-${esc(U.fila[i-1])}">Anterior</a>`:'<span></span>'}<div class="row">${q.disc?U.ver||U.feito?U.feito?'<button class="btn alt" data-a="denovo">Refazer</button>':'':`<button class="btn" data-a="ver">${q.red?'Ver ideias':'Ver resposta'}</button>`:U.feito?'<button class="btn alt" data-a="denovo">Refazer</button>':`<button class="btn" data-a="responder" id="go"${U.sel==null?' disabled':''}>Responder</button>`}${nx?`<a class="btn ${U.feito?'':'alt'}" href="#q-${esc(nx)}">Próxima</a>`:''}</div></div>
   <label class="note" for="nota">Minha anotação<textarea id="nota" data-id="${esc(id)}" placeholder="O que você quer lembrar desta questão">${esc(x.n||'')}</textarea></label></article>`}
 };
 const na=b=>(b==='ENEM'?'no ':'na ')+esc(b);
@@ -303,13 +306,14 @@ const treino=(P,ban)=>Q.some(q=>q.mat===P.mat&&q.assunto===P.ass)?`<button class
 function enun(q){if(q.imgs)return`<div class="fac">${q.imgs.map(([u,w,h])=>/^[\w.\/-]+$/.test(u)?`<div class="${w>1000?'larga':''}"><img src="${u}" width="${+w}" height="${+h}" alt="${esc(q.texto)}"></div>`:'').join('')}</div>`;const T=q.tabela;return`<p class="txt">${fmt(q.texto)}</p>${/^[\w.\/-]+$/.test(q.img||'')?`<img src="${q.img}" alt="${esc(q.imgAlt||'Figura da questão')}">`:''}${T?`<div class="scroll"><table><tr>${T[0].map(c=>`<th>${fmt(c)}</th>`).join('')}</tr>${T.slice(1).map(r=>`<tr>${r.map(c=>`<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:''}<p style="font-weight:700;margin-bottom:16px">${fmt(q.comando)}</p>`}
 function alts(q,sel,cut,fim){if(q.imgs)return`<div class="let" role="group" aria-label="Sua resposta">${[...L].slice(0,q.n||5).map((l,i)=>`<button data-alt="${i}" class="${fim?certa(q,i)?'ok':i===sel?'no':'':i===sel?'sel':''}" aria-pressed="${i===sel}"${fim?' disabled':''}>${l}</button>`).join('')}</div>`;return q.alts.map((a,i)=>`<div class="op ${fim?certa(q,i)?'ok':i===sel?'no':'':i===sel?'sel':cut.includes(i)?'out':''}"><button data-alt="${i}" aria-pressed="${i===sel}"${fim?' disabled style="color:inherit;cursor:default"':''}><b>${L[i]}</b><span>${fmt(a)}</span></button>${fim?'':`<button class="cut" data-cut="${i}" aria-label="Riscar alternativa ${L[i]}" title="Riscar"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 8L20 18M8.500 16L20 6"/></svg></button>`}</div>`).join('')}
 const sem=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-function filtra(){const f=U.f,b=sem(f.bus.trim());return Q.filter(q=>{const u=ult(q.id),x=p(q.id);return(!f.mat||q.mat===f.mat)&&(!f.ass||q.assunto===f.ass)&&(!f.niv||q.nivel==f.niv)&&(!f.ban||q.banca===f.ban)&&(!f.ano||q.ano==f.ano)&&(!b||sem(q.texto+' '+(q.comando||'')+' '+q.assunto).includes(b))&&({'':true,nova:!u,certa:!!u?.[1],errada:!!u&&!u[1],fav:!!x.f,nota:!!x.n}[f.sit])})}
+const tipo=(q,t)=>!t||!!q.disc===(t==='disc');
+function filtra(){const f=U.f,b=sem(f.bus.trim());return Q.filter(q=>{const u=ult(q.id),x=p(q.id);return(!f.mat||q.mat===f.mat)&&(!f.ass||q.assunto===f.ass)&&(!f.niv||q.nivel==f.niv)&&(!f.ban||q.banca===f.ban)&&(!f.ano||q.ano==f.ano)&&tipo(q,f.tip)&&(!b||sem(q.texto+' '+(q.comando||'')+' '+q.assunto).includes(b))&&({'':true,nova:!u,certa:!!u?.[1],errada:!!u&&!u[1],fav:!!x.f,nota:!!x.n}[f.sit])})}
 const matTiles=()=>`<div class="mats">${Object.entries(MAT).map(([k,[n]],i)=>{const qs=Q.filter(q=>q.mat===k),d=qs.filter(q=>ult(q.id)).length;return`<button class="t ${['','ice','','grn','','sl','','yel',''][i]}" data-mat="${k}"><h2 style="font-size:22px">${n}</h2><span>${qs.length?`${d} de ${pl(qs.length,'questão feita','questões feitas')}`:'Sem questões ainda'}</span></button>`}).join('')}</div>`;
 function lista(){const f=U.f;if(!Q.length)return matTiles()+semBanco();if(!Object.values(f).some(Boolean))return matTiles();const R=filtra();
   return R.length?`<section class="t sec"><div class="row sp"><h2>${pl(R.length,'questão','questões')}</h2><div class="row"><button class="btn alt" data-a="limpar">Limpar filtros</button><button class="btn" data-a="resolver">Resolver em sequência</button></div></div><div class="list">${R.slice(0,U.lim).map(linha).join('')}</div>${R.length>U.lim?'<button class="btn alt" data-a="mais">Mostrar mais</button>':''}</section>`:`<div class="sec">${pcEl('ice','Resultado','Nenhuma questão com esses filtros','<button class="btn" data-a="limpar">Limpar filtros</button>')}</div>`}
-const pool=()=>Q.filter(q=>!U.mats.length||U.mats.includes(q.mat));
+const pool=()=>Q.filter(q=>!q.disc&&(!U.mats.length||U.mats.includes(q.mat)));
 const simInfo=()=>{const n=pool().length;return n?`${pl(n,'questão disponível','questões disponíveis')}`:'Ainda não há questões nas matérias marcadas.'};
-function poolB(){const b=U.b,comAss=new Set(b.ass.map(x=>x.split('|')[0]));return Q.filter(q=>{const u=ult(q.id);return(!b.ban.length||b.ban.includes(q.banca))&&(!b.mat.length||b.mat.includes(q.mat))&&(!comAss.has(q.mat)||b.ass.includes(q.mat+'|'+q.assunto))&&(!b.de||q.ano>=+b.de)&&(!b.ate||q.ano<=+b.ate)&&(!b.niv||q.nivel==b.niv)&&({'':true,nova:!u,errada:!!u&&!u[1],fav:!!p(q.id).f}[b.sit])})}
+function poolB(){const b=U.b,comAss=new Set(b.ass.map(x=>x.split('|')[0]));return Q.filter(q=>{const u=ult(q.id);return(!b.ban.length||b.ban.includes(q.banca))&&(!b.mat.length||b.mat.includes(q.mat))&&tipo(q,b.tip)&&(!comAss.has(q.mat)||b.ass.includes(q.mat+'|'+q.assunto))&&(!b.de||q.ano>=+b.de)&&(!b.ate||q.ano<=+b.ate)&&(!b.niv||q.nivel==b.niv)&&({'':true,nova:!u,errada:!!u&&!u[1],fav:!!p(q.id).f}[b.sit])})}
 const infoB=()=>{const n=poolB().length;return n?`${pl(n,'questão combina','questões combinam')} com a escolha.`:'Nenhuma questão combina com essa escolha.'};
 const nomeLista=()=>{const b=U.b,a=b.ass.length?b.ass.map(x=>x.split('|')[1]):b.mat.map(m=>MAT[m][0]);return[a.slice(0,2).join(' e ')+(a.length>2?' e mais':'')||'Lista geral',b.ban.join(' e ')].filter(Boolean).join(', ').slice(0,60)};
 
@@ -319,7 +323,7 @@ const rota=()=>location.hash.slice(1)||'inicio';
 const pagina=r=>r.startsWith('q-')?V.q(r.slice(2)):r.startsWith('sim-')?V.sim(r.slice(4)):r.startsWith('lista-')?V.lista(r.slice(6)):['raiox','geral','exercicios','listas','simulados','prova','erros','desempenho'].includes(r)?V[r]():V.inicio();
 function draw(){const r=rota();main.innerHTML=pagina(r);const s=r.startsWith('q-')?'exercicios':r.startsWith('sim')||r==='prova'?'simulados':r.startsWith('lista')?'listas':r;
   document.querySelectorAll('#top a').forEach(a=>a.hash==='#'+s?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('#demo').hidden=S===R;tick()}
-function vai(){const r=rota();if(r!==atual){salvaNota();if(r.startsWith('q-')){U.cut=[];U.feito=rev!==null;U.sel=rev===null||rev===''?null:+rev}rev=null;atual=r;draw();scrollTo(0,0);if(document.activeElement===document.body)main.focus({preventScroll:true})}}
+function vai(){const r=rota();if(r!==atual){salvaNota();if(r.startsWith('q-')){U.cut=[];U.ver=false;U.feito=rev!==null;U.sel=rev===null||rev===''?null:+rev}rev=null;atual=r;draw();scrollTo(0,0);if(document.activeElement===document.body)main.focus({preventScroll:true})}}
 function suave(){if(S!==R)return;const a=document.activeElement;if(/^(q-|prova)/.test(rota())||/INPUT|SELECT|TEXTAREA/.test(a?.tagName))return;const y=scrollY;draw();scrollTo(0,y)}
 addEventListener('hashchange',vai);
 const ir=h=>{if(location.hash==='#'+h){atual='';vai()}else location.hash=h};
@@ -338,6 +342,7 @@ function marca(i){const r=rota();if(r==='prova'&&run){const id=run.ids[U.sq];run
 function risca(i){const r=rota(),t=a=>a.includes(i)?a.filter(x=>x!==i):[...a,i];if(r==='prova'){const id=run.ids[U.sq];run.cut[id]=t(run.cut[id]||[]);if(run.r[id]===i)delete run.r[id];guardaRun()}else{U.cut=t(U.cut);if(U.sel===i)U.sel=null}naTela();main.querySelector(`[data-cut="${i}"]`)?.focus({preventScroll:true})}
 function inicia_prova(ids,m,nome){const t=Date.now();run={ids,r:{},cut:{},t0:t,fim:t+m*6e4,nome};U.sq=0;guardaRun();ir('prova')}
 const nov=a=>mix(a).sort((x,y)=>!!ult(x.id)-!!ult(y.id));
+const avalia=ok=>{if(U.feito)return;salvaNota();U.feito=true;U.av=ok;registra(rota().slice(2),ok,null);naTela()};
 const A={
 resolver(){abre(filtra().map(q=>q.id))},
 refazer(){abre(Q.filter(q=>noErro(q.id)&&vence(q.id)).map(q=>q.id))},
@@ -351,8 +356,11 @@ criar(){const b=U.b,P=mix(poolB());if(!P.length)return;const n=Math.max(1,Math.m
   const fk=q=>fr[q.mat+'|'+q.assunto],o=Object.keys(MAT);if(b.ord==='cai')P.sort((x,y)=>fk(y)-fk(x));const E=P.slice(0,n);if(b.ord==='mat')E.sort((x,y)=>o.indexOf(x.mat)-o.indexOf(y.mat)||x.assunto.localeCompare(y.assunto));
   const k=Date.now().toString(36);S.lists[k]={nome:b.nome.trim()||nomeLista(),ids:E.map(q=>q.id),t:Date.now()};persist('l:'+k);U.b=B0();ir('lista-'+k)},
 fav(){salvaNota();const id=rota().slice(2);S.prog[id]={...p(id),f:!p(id).f};persist('q:'+id);naTela();main.querySelector('[data-a=fav]').focus({preventScroll:true})},
-responder(){if(U.sel==null||U.feito)return;salvaNota();const id=rota().slice(2);U.feito=true;registra(id,certa(byId.get(id),U.sel),U.sel);naTela();$('#res').focus({preventScroll:true});$('#res').scrollIntoView({block:'nearest'})},
-denovo(){salvaNota();U.feito=false;U.sel=null;U.cut=[];draw();scrollTo(0,0)},
+responder(){if(U.sel==null||U.feito||byId.get(rota().slice(2))?.disc)return;salvaNota();const id=rota().slice(2);U.feito=true;registra(id,certa(byId.get(id),U.sel),U.sel);naTela();$('#res').focus({preventScroll:true});$('#res').scrollIntoView({block:'nearest'})},
+ver(){salvaNota();U.ver=true;naTela();$('#res').focus({preventScroll:true});$('#res').scrollIntoView({block:'nearest'})},
+acertei(){avalia(true)},
+errei(){avalia(false)},
+denovo(){salvaNota();U.ver=false;U.feito=false;U.sel=null;U.cut=[];draw();scrollTo(0,0)},
 comecar(){const n=Math.max(1,Math.min(180,+$('#sn').value||20)),m=Math.max(1,Math.min(600,+$('#sx').value||60));U.n=n;U.min=m;const P=U.nov?nov(pool()):mix(pool());if(!P.length)return;
   const o=Object.keys(MAT);inicia_prova(P.slice(0,n).sort((a,b)=>o.indexOf(a.mat)-o.indexOf(b.mat)).map(q=>q.id),m)},
 prova(){const k=$('#pv').value,x=provasNoBanco().find(y=>y[0]===k);if(!x)return;const ids=x[1].slice().sort((a,b)=>(byId.get(a).num||0)-(byId.get(b).num||0)),m=k.startsWith('Fuvest')?300:Math.min(330,Math.round(ids.length*10/3));
@@ -366,6 +374,7 @@ main.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b)ret
   else if(d.sq){U.sq=+d.sq;draw();scrollTo(0,0)}
   else if(d.ban){S.cfg={...S.cfg,ban:d.ban};persist('cfg');naTela();main.querySelector('.ch[aria-pressed=true]').focus({preventScroll:true})}
   else if(d.rm){U.rm=d.rm;draw();scrollTo(0,0)}
+  else if(d.ds){U.ds=d.ds==='1';draw()}
   else if(d.gm){U.gm=d.gm;draw();scrollTo(0,0)}
   else if(d.mat){U.f={...F0(),mat:d.mat};U.lim=40;naTela();$('#f-ass').focus({preventScroll:true})}
   else if(d.cont){const l=S.lists[d.cont],I=l.ids.filter(i=>byId.has(i)),n=I.find(i=>!(ult(i)&&ult(i)[0]>=l.t));abre(I,n);U.volta='lista-'+d.cont}
