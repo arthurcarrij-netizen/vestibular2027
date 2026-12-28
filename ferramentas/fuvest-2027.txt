@@ -1,0 +1,79 @@
+1|por|Morfologia|2|“Não vá” é o imperativo de “você”, tirado do presente do subjuntivo. As outras usam formas de “tu”: volta, vem, olha, dá, vai.
+2|por|Variação linguística|1|Misturar “tu” e “você” é variação do português brasileiro, ligada a fatores sociais, regionais e à situação de uso, e não um erro sem explicação.
+3|por|Interpretação de texto|3|A questão pede a incoerente. Para Agostinho, o passado só existe na mente, como memória. A pedra não perdura como fato que se conservou igual, e sim como lembrança.
+4|por|Arte e linguagem visual|2|A foto do século XIX exigiu o encontro real entre câmera e corpos. A imagem de IA fabrica uma presença que nunca aconteceu.
+5|por|Interpretação de texto|1|O título “Exílio” e o verso “eles vivem minha vida” mostram o lamento de quem está longe de casa e não vive a própria vida.
+6|por|Interpretação de texto|3|“Sombra quente” traz o aconchego do passado. Quando o adjetivo passa para “tarde”, sobra só a “sombra”, ligada ao presente do exílio. A troca marca esse contraste afetivo.
+7|his|Primeira República|2|O texto diz que os modernistas buscavam no povo a matéria-prima para construir a Cultura Nacional, sem romper com os partidos oligárquicos.
+8|por|Obras obrigatórias|3|O excerto trata do letramento dos escravizados como luta política. Já Nísia Floresta defende a educação feminina, com foco em brancas e indígenas, sem ligá-la à abolição.
+9|his|Brasil Império|1|Nabuco diz que “o desenlace não é duvidoso”: a luta pode demorar, mas a escravidão vai acabar.
+10|por|Obras obrigatórias|2|Nísia Floresta critica o fato de as crianças crescerem vendo a violência da escravidão como normal e mostra como isso deforma o caráter delas.
+11|hum|Marx|2|Mais-valor absoluto vem de prolongar a jornada. O relativo vem do aumento de produtividade, que reduz o tempo de trabalho necessário. Manter a escala 6x1 preserva o absoluto.
+12|geo|Setores da economia|1|No gráfico, as obras de alvenaria lideram os resgates. Construção e serviços em alta, com desemprego e informalidade, deixam o trabalhador urbano vulnerável.
+13|mat|Estatística|2|Brancos: 4.644 – 3.529 = 1.115. Pretos ou pardos: 2.680 – 2.146 = 534. A diferença entre homens e mulheres é maior entre os brancos.
+14|por|Obras obrigatórias|3|Pombinha é descrita de fora, ajustada ao cortiço. Martha narra em primeira pessoa e mostra o que sente e o desejo de sair daquela vida.
+15|his|Brasil Colônia|2|Com o fim do exclusivo colonial, o Rio virou entreposto comercial e ganhou novos padrões de consumo, com diplomatas e grandes comerciantes.
+16|por|Obras obrigatórias|3|A bandeira na porta do quarto da empregada liga o “império” ao Brasil: a descoberta de G.H. revela o privilégio e o servilismo dentro da casa.
+17|his|Época Moderna|1|Se o ócio era “um serviço” e o trabalho honesto era degradante, não trabalhar era sinal de distinção social no Antigo Regime.
+18|por|Semântica|2|“Favela” era só o nome de uma árvore. No fim do século XIX, passou a nomear o morro onde os soldados de Canudos foram morar, e ganhou o sentido atual.
+19|por|Semântica|2|O nome da árvore passou para o morro por proximidade, o que é metonímia, e depois o sentido se ampliou para qualquer moradia desse tipo.
+20|geo|Geopolítica|2|Porto Rico é território não incorporado dos EUA: quem nasce lá tem cidadania americana, mas quem mora na ilha não vota para presidente.
+21|his|América Colonial|2|O quadro junta três causas: técnica (amálgama), organização do trabalho (compulsório, misto) e articulação mercantil maior no México.
+22|por|Figuras de linguagem|2|O minério não vira líquido de verdade: os grãos seguem sólidos e só se comportam como fluido. Por isso a linguagem é figurada.
+24|his|África|1|O texto cita agricultura, pastoreio, pesca e comércio, e mostra o mansa controlando as minas de ouro e as rotas.
+25|his|Antiguidade|2|Criar deuses que gregos e egípcios reconheciam, como Serápis, aproximava os dois povos e ajudava a legitimar a dinastia ptolomaica.
+26|geo|Cartografia|1|O lukasa registra lugares, rotas e a história dos reis: é uma forma própria de mapear, ligada à memória cultural.
+27|por|Obras obrigatórias|3|A “limpidez da terra” se opõe à “sordidez do mundo”. A natureza vira medida de verdade e denuncia, por contraste, a ditadura portuguesa.
+28|geo|Mudanças climáticas|1|Os oceanos absorvem calor e CO₂. Sem isso, a temperatura do planeta já estaria mais alta. Essa absorção, porém, tem limite.
+29|bio|Ecologia|1|Se a flor abre quando o polinizador não está presente, há menos polinização e a planta se reproduz menos.
+30|geo|Climatologia|2|O vento úmido bate na serra, sobe, esfria e chove do lado que o recebe, o barlavento. É a chuva orográfica.
+31|mat|Trigonometria|1|A base é metade da frente, 6 m. Antes: 0,176 × 6 ≈ 1,06 m. Depois: tg 25° × 6 = 0,47 × 6 = 2,82 m. Diferença: 1,76 m.
+32|mat|Progressões|2|Os pontos são potências de 3: 1, 3, 9, 27, 81, 243, 729. Só dá 820 com 729 + 81 + 9 + 1, ou seja, 4 vitórias.
+33|qui|Ligações intermoleculares|3|Com massas parecidas, o que decide é a área de contato. A transflutrina é menor, tem menos forças de London e evapora com mais facilidade.
+34|mat|Função exponencial|3|Só aparece x², então f(x) = f(–x). E f(0) = (2 + C)/(3C) = 1 quando C = 1. As duas condições valem para um C > 0.
+35|fis|Circuitos elétricos|3|O circuito é linear. Como (2, 1) = –0,2·(5, 10) + 1·(3, 3), temos (x, y) = –0,2·(5, 3) + (1, 2) = (0; 1,4). Logo, 5(x + y) = 7.
+36|geo|Energia|1|Se a eletricidade vem de termelétrica a carvão, a poluição só muda de lugar, da cidade para a usina.
+37|fis|Energia elétrica|2|P = 400 × 80 = 32 kW. São 20 h por mês: 640 kWh, ou R$ 512, contra R$ 1.000 de gasolina. Em 60 meses, economia de R$ 29.280. Faltam R$ 10.720 para cobrir os R$ 40.000.
+38|qui|Ligações intermoleculares|1|O etanol faz ligações de hidrogênio, que são fortes. Isso baixa a pressão de vapor e dificulta a evaporação no frio.
+39|qui|Estequiometria|2|46 L × 0,79 = 36,34 kg, que são 790 mol. O consumo é 1,25·10⁻³ × 3.160 = 3,95 mol/min. Dura 200 min, cerca de 3,3 h.
+40|qui|Termoquímica|1|Na combustão, o combustível é oxidado pelo oxigênio e forma substâncias diferentes, como CO₂ e água.
+41|qui|Termoquímica|1|A queima do álcool libera calor, mas a água absorve boa parte dele e o papel não chega à temperatura de ignição.
+42|fis|Física moderna|3|E = 0,08 × (3·10⁸)² = 7,2·10¹⁵ J, 8 vezes a referência. A raiz cúbica de 8 é 2, então os raios dobram. A bola de fogo tem 1 km e atinge o Dubai Mall, a 0,4 km.
+43|his|Guerras Mundiais|2|O texto mostra que o apoio ao nazismo “evaporou-se” quando o regime caiu: a sociedade se descomprometeu rapidamente com o projeto.
+44|geo|Agropecuária|3|É preciso cruzar os três gráficos com o texto. O gabarito oficial é A, que relaciona o aumento do PIB agrícola do Irã à irrigação e à menor dependência de importação de grãos.
+45|geo|Impactos ambientais|1|O excesso de nitrogênio chega às águas e causa eutrofização: algas e bactérias proliferam, o oxigênio cai e surgem zonas mortas.
+46|qui|Ligações intermoleculares|2|O surfactante tem uma parte polar, que interage com a água, e uma apolar, que interage com a cera. Isso reduz a tensão superficial e a gota se espalha.
+47|bio|Fotossíntese e respiração|1|No escuro não há fotossíntese, mas a planta continua respirando. O CO₂ se acumula, acidifica a água e o indicador fica amarelo.
+48|bio|Ecologia|2|Florestas íntegras, com mais diversidade, limitam os vetores e reduzem o contato entre patógenos animais e pessoas.
+49|geo|Impactos ambientais|1|Soluções baseadas na natureza usam sistemas naturais. Parques lineares e corredores ecológicos são o exemplo. As outras são obras de concreto ou causam dano.
+50|geo|Relevo e solos|1|Intemperismo físico quebra a rocha sem mudar a composição química. As alternativas B e E descrevem o químico e o biológico.
+51|ing|Interpretação em inglês|2|Não são estrelas movidas a fusão nuclear, mas o gás iluminado em volta do buraco negro brilha como a camada externa de uma estrela.
+52|ing|Interpretação em inglês|2|Achar um adolescente num álbum de bebê é estranho. Da mesma forma, esses objetos parecem maduros demais para um universo tão jovem.
+53|ing|Vocabulário|1|“Puzzlingly” quer dizer “de modo intrigante”. A palavra marca a surpresa porque o que se observou não combina com a teoria.
+54|fis|Física moderna|1|A diferença entre os métodos indica que o modelo pode estar incompleto. A ciência avança justamente ao achar lacunas entre teoria e observação.
+55|qui|Tabela periódica|2|Lantanídeos e actinídeos ficam no rodapé só para a tabela não ficar larga demais. Pelo número atômico, eles cabem dentro da sequência.
+56|fis|Óptica|1|A nebulosa é gás e poeira, sem fusão nuclear. Ela é vista principalmente porque reflete e espalha a luz de estrelas próximas.
+57|por|Obras obrigatórias|3|No poema, o crepúsculo acompanha a dor do eu lírico. No quadro, Van Gogh parte da paisagem e busca de modo original o que ela expressa.
+58|bio|Citologia|3|Ficar parecido com o fundo é camuflagem. Na caixa clara, os melanóforos já estão concentrados, com cor clara. Sem microtúbulos, eles não se dispersam, e a cor continua clara em qualquer caixa.
+59|mat|Análise combinatória|2|Com 2 bolinhas: C(8,2) – 4 pares opostos = 24. Com 4: C(8,4) – C(4,2) = 70 – 6 = 64. Total: 88.
+60|bio|Biotecnologia|1|Na clonagem, o núcleo de uma célula somática vai para um óvulo sem núcleo. O embrião nasce geneticamente idêntico ao doador do núcleo.
+61|bio|Genética|2|A herança é autossômica dominante e ele é heterozigoto (Aa). Cada filho ou filha tem pelo menos 50% de chance de receber o alelo. O sexo não interfere.
+62|bio|Respiração|2|No gráfico, B expira cerca de 4 L no primeiro segundo e tem CVF de cerca de 6,5 L. A razão dá uns 62%, abaixo de 70%: padrão obstrutivo.
+63|bio|Evolução|1|As mutações surgem ao acaso, com ou sem antibiótico. O remédio só seleciona as bactérias que já eram resistentes.
+64|bio|Divisão celular|2|O gene supressor é o freio do ciclo. Se a mutação o inativa, a célula se divide mesmo com o DNA danificado e acumula alterações.
+65|qui|Ligações químicas|1|O texto fala em interações eletrostáticas que compensam a carga da rede. São cátions positivos atraídos por regiões negativas.
+66|qui|Equilíbrio químico|3|Muito H⁺ desloca o equilíbrio para a esquerda e solta o césio. No intestino o pH é maior, há menos H⁺ e a absorção de Cs⁺ é mais efetiva.
+67|mat|Análise combinatória|3|São C(36,2) = 630 pinturas. Nenhuma fica igual a si mesma ao girar 120°, então elas se agrupam de 3 em 3: 630 ÷ 3 = 210.
+68|ing|Interpretação em inglês|2|A sequência 4, 8, 16, 32, 64 é usada como evidência de raciocínio baseado em simetria e repetição.
+69|ing|Interpretação em inglês|2|Os pesquisadores partem de fragmentos reais de cerâmica para inferir como aquele povo pensava.
+70|ing|Interpretação em inglês|1|O texto termina dizendo que o pensamento matemático começou muito antes da escrita.
+71|por|Arte e linguagem visual|3|O par A repete a figura feminina em movimento, com torção do corpo e tecido esvoaçante, da Antiguidade na “Primavera” de Botticelli.
+72|hum|Cultura e identidade|1|O influenciador mostra o próprio corpo como resultado do treino ou do produto. É essa associação que cria o padrão estético.
+73|fis|Energia mecânica|2|mgh = 700 × (70 – 9,7) = 42.210 J. Tirando 10.710 J, sobram 31.500 J = 35v². Logo, v = 30 m/s = 108 km/h.
+74|fis|Dinâmica|2|Na curva, a resultante aponta para o centro. A normal precisa vencer a componente radial do peso, por isso é maior e sobrecarrega os joelhos.
+75|fis|Calorimetria|3|A água até 0 °C cede 5.250 × 25 = 131.250 cal. O gelo precisa de 11.250 cal para chegar a 0 °C e 120.000 para derreter: 131.250 cal. Dá exato: tudo líquido a 0 °C.
+76|por|Obras obrigatórias|2|No casamento e na véspera de Páscoa, a festa e a brincadeira reúnem a comunidade: o lado lúdico ajuda a vivenciar a cultura em grupo.
+77|bio|Sistema nervoso|2|As cenas mostram reações involuntárias do corpo, que a prova associa ao sistema nervoso autônomo.
+78|por|Obras obrigatórias|1|A violência contra a mulher no romance e nos dados atuais tem a mesma raiz: o patriarcado, que atravessa épocas e lugares.
+79|por|Obras obrigatórias|2|Dupla consciência é se ver também pelo olhar do outro. Fio Jasmim ajusta o modo de ser homem e negro conforme os estereótipos.
+80|por|Interpretação de texto|2|A lista longa de peças cria acumulação. Ao queimar tudo, apaga-se também o trabalho das mulheres que elas representam.

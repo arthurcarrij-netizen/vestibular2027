@@ -75,6 +75,8 @@ a.t:hover,button.t:hover{filter:brightness(1.03)}
 .op .cut{display:grid;place-items:center;color:var(--mut);border-radius:18px}.op .cut svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .op.sel{background:var(--yel);color:var(--esc)}.op.sel b{background:var(--esc);color:var(--gelo)}.op.sel .cut{color:var(--esc)}
 .op.out>button:first-child{opacity:.5;text-decoration:line-through}.op.ok{background:var(--grn);color:var(--esc)}.op.no{background:var(--cor);color:var(--esc)}.op.ok b,.op.no b{background:var(--esc);color:var(--gelo)}
+.fac{display:grid;gap:14px;margin:18px 0 22px}.fac>div{background:#fff;border-radius:18px;padding:clamp(12px,3vw,28px);overflow-x:auto;box-shadow:inset 0 0 0 1.5px var(--line)}.q .fac img{margin:0 auto;width:100%;max-width:640px;height:auto;border-radius:0}.q .fac .larga img{max-width:none;min-width:680px}
+.let{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.let button{min-height:58px;border-radius:18px;background:var(--bg);font-size:20px;font-weight:600}.let .sel{background:var(--yel);color:var(--esc)}.let .ok{background:var(--grn);color:var(--esc)}.let .no{background:var(--cor);color:var(--esc)}
 .res{border-radius:20px;padding:22px 24px;margin:22px 0;display:grid;gap:10px}.res p{text-wrap:wrap}
 .nav{margin:22px 0}.note{display:grid;gap:8px;font-weight:600;margin-top:26px}.note textarea{min-height:96px;font-weight:400;resize:vertical}
 .simbar{position:sticky;top:8px;z-index:2;background:var(--graf);color:var(--gelo);border-radius:28px;padding:8px 10px 8px 24px;margin:8px 0 12px}.simbar .btn{background:var(--yel);color:var(--esc)}#clock{font-size:25px;font-weight:700;font-variant-numeric:tabular-nums}
@@ -90,15 +92,15 @@ dialog{border:0;border-radius:24px;padding:28px;max-width:420px;background:var(-
    questoes.json  [{id,banca,ano,num,mat,assunto,nivel(1-3),texto,comando,alts:[],c:índice da certa,res,img?,imgAlt?,tabela?}]
    analise.json   [{banca,ano,mat,assunto,n}] provas classificadas cujas questões ainda não estão no banco */
 const MAT={
-bio:['Biologia',['Bioquímica','Citologia','Divisão celular','Histologia','Genética','Biologia molecular','Evolução','Ecologia','Botânica','Zoologia','Microbiologia','Imunidade','Sistema nervoso','Sistema endócrino','Circulação','Respiração','Digestão','Excreção','Reprodução']],
-qui:['Química',['Atomística','Tabela periódica','Ligações químicas','Funções inorgânicas','Reações inorgânicas','Gases','Estequiometria','Soluções','Propriedades coligativas','Termoquímica','Cinética química','Equilíbrio químico','pH e pOH','Eletroquímica','Radioatividade','Funções orgânicas','Isomeria','Reações orgânicas','Polímeros']],
+bio:['Biologia',['Bioquímica','Citologia','Divisão celular','Histologia','Genética','Biologia molecular','Evolução','Ecologia','Botânica','Zoologia','Microbiologia','Imunidade','Sistema nervoso','Sistema endócrino','Circulação','Respiração','Digestão','Excreção','Reprodução','Fotossíntese e respiração','Biotecnologia']],
+qui:['Química',['Atomística','Tabela periódica','Ligações químicas','Funções inorgânicas','Reações inorgânicas','Gases','Estequiometria','Soluções','Propriedades coligativas','Termoquímica','Cinética química','Equilíbrio químico','pH e pOH','Eletroquímica','Radioatividade','Funções orgânicas','Isomeria','Reações orgânicas','Polímeros','Ligações intermoleculares']],
 fis:['Física',['Cinemática','Dinâmica','Força elástica','Energia mecânica','Impulso e colisões','Estática','Hidrostática','Gravitação','Termometria e dilatação','Calorimetria','Termodinâmica','Óptica','Ondulatória','Eletrostática','Circuitos elétricos','Energia elétrica','Magnetismo','Física moderna']],
 mat:['Matemática',['Porcentagem','Razão e proporção','Conjuntos','Função afim','Função quadrática','Função exponencial','Logaritmos','Progressões','Análise combinatória','Probabilidade','Estatística','Geometria plana','Geometria espacial','Geometria analítica','Trigonometria','Matrizes e sistemas','Polinômios','Números complexos']],
-his:['História',['Antiguidade','Idade Média','Época Moderna','Povos indígenas da América','Brasil Colônia','Iluminismo','Revolução Francesa','Revolução Industrial','Brasil Império','Imperialismo','Primeira República','Guerras Mundiais','Era Vargas','Guerra Fria','Ditadura militar','Brasil contemporâneo']],
-geo:['Geografia',['Cartografia','Fusos horários','Estrutura da Terra','Relevo e solos','Climatologia','Clima urbano','Hidrografia','Biomas brasileiros','Demografia','Migrações','Urbanização','Setores da economia','Agropecuária','Indústria','Energia','Geopolítica']],
-por:['Português e Literatura',['Interpretação de texto','Gêneros textuais','Conectivos','Funções da linguagem','Variação linguística','Figuras de linguagem','Morfologia','Sintaxe','Crase','Barroco e Arcadismo','Romantismo','Realismo','Parnasianismo e Simbolismo','Modernismo','Literatura contemporânea']],
+his:['História',['Antiguidade','Idade Média','Época Moderna','Povos indígenas da América','Brasil Colônia','Iluminismo','Revolução Francesa','Revolução Industrial','Brasil Império','Imperialismo','Primeira República','Guerras Mundiais','Era Vargas','Guerra Fria','Ditadura militar','Brasil contemporâneo','África','América Colonial']],
+geo:['Geografia',['Cartografia','Fusos horários','Estrutura da Terra','Relevo e solos','Climatologia','Clima urbano','Hidrografia','Biomas brasileiros','Demografia','Migrações','Urbanização','Setores da economia','Agropecuária','Indústria','Energia','Geopolítica','Mudanças climáticas','Impactos ambientais']],
+por:['Português e Literatura',['Interpretação de texto','Gêneros textuais','Conectivos','Funções da linguagem','Variação linguística','Figuras de linguagem','Morfologia','Sintaxe','Crase','Barroco e Arcadismo','Romantismo','Realismo','Parnasianismo e Simbolismo','Modernismo','Literatura contemporânea','Semântica','Obras obrigatórias','Arte e linguagem visual']],
 hum:['Filosofia e Sociologia',['Filosofia antiga','Filosofia medieval','Filosofia moderna','Filosofia contemporânea','Ética','Filosofia política','Conhecimento sociológico','Durkheim','Marx','Weber','Cultura e identidade','Trabalho e desigualdade','Cidadania e movimentos sociais']],
-ing:['Inglês',['Interpretação','Vocabulário','Conectivos','Tempos verbais','Pronomes','Gênero textual']]};
+ing:['Inglês',['Interpretação em inglês','Vocabulário','Conectivos','Tempos verbais','Pronomes','Gênero textual']]};
 const NIV=['','Fácil','Média','Difícil'],L='ABCDE',DIA=864e5;
 const $=s=>document.querySelector(s),main=$('#main');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -111,7 +113,7 @@ const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],
 const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 
 // ---- progresso. R é o real; S é o que a tela mostra (R, ou os dados de exemplo)
-let Q=[],AN=[],byId=new Map(),falha=false,real=null;
+let Q=[],AN=[],NU=[],byId=new Map(),falha=false,real=null;
 const R={prog:{},cfg:{meta:20},sims:{},lists:{},...ls.get('v27',{})};
 let S=R,run=ls.get('v27-run',null);
 let dirty=new Set(ls.get('v27-dirty',[]));
@@ -183,7 +185,7 @@ function raio(ban,mat){
   const so=new Set(AN.filter(x=>x.banca===ban).map(x=>x.ano)),m={},anos=[...provasDe(ban)].sort((a,b)=>a-b);let total=0;
   const soma=(x,n)=>{if(!MAT[x.mat]||mat&&x.mat!==mat)return;const k=x.mat+'|'+x.assunto,r=m[k]??={k,mat:x.mat,ass:x.assunto,n:0,a:{}};r.n+=n;r.a[x.ano]=(r.a[x.ano]||0)+n;total+=n};
   for(const x of AN)if(x.banca===ban)soma(x,+x.n||1);
-  for(const x of Q)if(x.banca===ban&&!so.has(x.ano))soma(x,1);
+  for(const x of[...Q,...NU])if(x.banca===ban&&!so.has(x.ano))soma(x,1);
   const R=Object.values(m).sort((a,b)=>b.n-a.n||a.ass.localeCompare(b.ass)),h=anos.length>>1;
   if(anos.length>3)for(const r of R){const s=A=>A.reduce((t,y)=>t+(r.a[y]||0),0)/h;r.d=s(anos.slice(-h))-s(anos.slice(0,h))}
   return{R,anos,total};
@@ -282,10 +284,10 @@ q(id){const q=byId.get(id);if(!q)return Q.length?cab('Questão não encontrada',
 const na=b=>(b==='ENEM'?'no ':'na ')+esc(b);
 const sinal=d=>(d>0?'+':'–')+Math.abs(d).toLocaleString('pt-BR',{maximumFractionDigits:1})+(Math.abs(d)>=2?' questões':' questão');
 const treino=(P,ban)=>Q.some(q=>q.mat===P.mat&&q.assunto===P.ass)?`<button class="btn" data-treino="${P.mat}|${esc(P.ass)}">Resolver 10 questões</button>`:'<p class="mut">Ainda não há questões desse conteúdo no banco.</p>';
-function enun(q){const T=q.tabela;return`<p class="txt">${fmt(q.texto)}</p>${/^[\w.\/-]+$/.test(q.img||'')?`<img src="${q.img}" alt="${esc(q.imgAlt||'Figura da questão')}">`:''}${T?`<div class="scroll"><table><tr>${T[0].map(c=>`<th>${fmt(c)}</th>`).join('')}</tr>${T.slice(1).map(r=>`<tr>${r.map(c=>`<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:''}<p style="font-weight:700;margin-bottom:16px">${fmt(q.comando)}</p>`}
-function alts(q,sel,cut,fim){return q.alts.map((a,i)=>`<div class="op ${fim?i===q.c?'ok':i===sel?'no':'':i===sel?'sel':cut.includes(i)?'out':''}"><button data-alt="${i}" aria-pressed="${i===sel}"${fim?' disabled style="color:inherit;cursor:default"':''}><b>${L[i]}</b><span>${fmt(a)}</span></button>${fim?'':`<button class="cut" data-cut="${i}" aria-label="Riscar alternativa ${L[i]}" title="Riscar"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 8L20 18M8.500 16L20 6"/></svg></button>`}</div>`).join('')}
+function enun(q){if(q.imgs)return`<div class="fac">${q.imgs.map(([u,w,h])=>/^[\w.\/-]+$/.test(u)?`<div class="${w>1000?'larga':''}"><img src="${u}" width="${+w}" height="${+h}" alt="${esc(q.texto)}"></div>`:'').join('')}</div>`;const T=q.tabela;return`<p class="txt">${fmt(q.texto)}</p>${/^[\w.\/-]+$/.test(q.img||'')?`<img src="${q.img}" alt="${esc(q.imgAlt||'Figura da questão')}">`:''}${T?`<div class="scroll"><table><tr>${T[0].map(c=>`<th>${fmt(c)}</th>`).join('')}</tr>${T.slice(1).map(r=>`<tr>${r.map(c=>`<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</table></div>`:''}<p style="font-weight:700;margin-bottom:16px">${fmt(q.comando)}</p>`}
+function alts(q,sel,cut,fim){if(q.imgs)return`<div class="let" role="group" aria-label="Sua resposta">${[...L].slice(0,q.n||5).map((l,i)=>`<button data-alt="${i}" class="${fim?i===q.c?'ok':i===sel?'no':'':i===sel?'sel':''}" aria-pressed="${i===sel}"${fim?' disabled':''}>${l}</button>`).join('')}</div>`;return q.alts.map((a,i)=>`<div class="op ${fim?i===q.c?'ok':i===sel?'no':'':i===sel?'sel':cut.includes(i)?'out':''}"><button data-alt="${i}" aria-pressed="${i===sel}"${fim?' disabled style="color:inherit;cursor:default"':''}><b>${L[i]}</b><span>${fmt(a)}</span></button>${fim?'':`<button class="cut" data-cut="${i}" aria-label="Riscar alternativa ${L[i]}" title="Riscar"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 8L20 18M8.500 16L20 6"/></svg></button>`}</div>`).join('')}
 const sem=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-function filtra(){const f=U.f,b=sem(f.bus.trim());return Q.filter(q=>{const u=ult(q.id),x=p(q.id);return(!f.mat||q.mat===f.mat)&&(!f.ass||q.assunto===f.ass)&&(!f.niv||q.nivel==f.niv)&&(!f.ban||q.banca===f.ban)&&(!f.ano||q.ano==f.ano)&&(!b||sem(q.texto+' '+q.comando+' '+q.assunto).includes(b))&&({'':true,nova:!u,certa:!!u?.[1],errada:!!u&&!u[1],fav:!!x.f,nota:!!x.n}[f.sit])})}
+function filtra(){const f=U.f,b=sem(f.bus.trim());return Q.filter(q=>{const u=ult(q.id),x=p(q.id);return(!f.mat||q.mat===f.mat)&&(!f.ass||q.assunto===f.ass)&&(!f.niv||q.nivel==f.niv)&&(!f.ban||q.banca===f.ban)&&(!f.ano||q.ano==f.ano)&&(!b||sem(q.texto+' '+(q.comando||'')+' '+q.assunto).includes(b))&&({'':true,nova:!u,certa:!!u?.[1],errada:!!u&&!u[1],fav:!!x.f,nota:!!x.n}[f.sit])})}
 const matTiles=()=>`<div class="mats">${Object.entries(MAT).map(([k,[n]],i)=>{const qs=Q.filter(q=>q.mat===k),d=qs.filter(q=>ult(q.id)).length;return`<button class="t ${['','ice','','grn','','sl','','yel',''][i]}" data-mat="${k}"><h2 style="font-size:22px">${n}</h2><span>${qs.length?`${d} de ${pl(qs.length,'questão feita','questões feitas')}`:'Sem questões ainda'}</span></button>`}).join('')}</div>`;
 function lista(){const f=U.f;if(!Q.length)return matTiles()+semBanco();if(!Object.values(f).some(Boolean))return matTiles();const R=filtra();
   return R.length?`<section class="t sec"><div class="row sp"><h2>${pl(R.length,'questão','questões')}</h2><div class="row"><button class="btn alt" data-a="limpar">Limpar filtros</button><button class="btn" data-a="resolver">Resolver em sequência</button></div></div><div class="list">${R.slice(0,U.lim).map(linha).join('')}</div>${R.length>U.lim?'<button class="btn alt" data-a="mais">Mostrar mais</button>':''}</section>`:`<div class="sec">${pcEl('ice','Resultado','Nenhuma questão com esses filtros','<button class="btn" data-a="limpar">Limpar filtros</button>')}</div>`}
@@ -336,7 +338,7 @@ responder(){if(U.sel==null||U.feito)return;salvaNota();const id=rota().slice(2);
 denovo(){salvaNota();U.feito=false;U.sel=null;U.cut=[];draw();scrollTo(0,0)},
 comecar(){const n=Math.max(1,Math.min(180,+$('#sn').value||20)),m=Math.max(1,Math.min(600,+$('#sx').value||60));U.n=n;U.min=m;const P=U.nov?nov(pool()):mix(pool());if(!P.length)return;
   const o=Object.keys(MAT);inicia_prova(P.slice(0,n).sort((a,b)=>o.indexOf(a.mat)-o.indexOf(b.mat)).map(q=>q.id),m)},
-prova(){const k=$('#pv').value,x=provasNoBanco().find(y=>y[0]===k);if(!x)return;const ids=x[1].slice().sort((a,b)=>(byId.get(a).num||0)-(byId.get(b).num||0)),m=Math.min(330,Math.round(ids.length*10/3));
+prova(){const k=$('#pv').value,x=provasNoBanco().find(y=>y[0]===k);if(!x)return;const ids=x[1].slice().sort((a,b)=>(byId.get(a).num||0)-(byId.get(b).num||0)),m=k.startsWith('Fuvest')?300:Math.min(330,Math.round(ids.length*10/3));
   pergunta('Começar a prova?',`${k.replace('|',' ')}: ${pl(ids.length,'questão','questões')} em ${m} minutos. O cronômetro não pausa.`,'Começar',()=>inicia_prova(ids,m,k.replace('|',' ')))},
 entregar(){const b=run.ids.filter(i=>run.r[i]==null).length;pergunta('Entregar a prova?',b?`${pl(b,'questão está','questões estão')} em branco e ${b===1?'conta':'contam'} como erro na nota.`:'Você respondeu todas as questões.','Entregar',entrega)},
 exemplo(){exemplo()}
@@ -368,7 +370,7 @@ addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||/INPUT|SELECT|
 addEventListener('pagehide',salvaNota);
 
 // ---- dados de exemplo: só na memória, nunca vão para o progresso real
-function exemplo(){let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;real={Q,AN,run};run=null;Q=[];AN=[];
+function exemplo(){let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;real={Q,AN,NU,run};run=null;Q=[];AN=[];NU=[];
   const o=Object.keys(MAT);['Fuvest','Unicamp','ENEM'].forEach((ban,bi)=>{const w={};for(const m of o)w[m]=MAT[m][1].map(()=>rnd()**4+.02);
     for(let ano=2021;ano<=2026;ano++)for(let i=0;i<72;i++){const m=o[i%o.length],W=w[m].map((x,j)=>x*(1+(j%3-1)*(ano-2023.5)*.22));let r=rnd()*W.reduce((a,b)=>a+b),j=0;while((r-=W[j])>0&&j<W.length-1)j++;
       Q.push({id:`x${bi}${ano}-${i}`,banca:ban,ano,num:i+1,mat:m,assunto:MAT[m][1][j],nivel:1+(rnd()*3|0),texto:`Questão de exemplo sobre ${MAT[m][1][j]}. Aqui entra o enunciado completo da prova, com texto, imagem ou tabela.`,comando:'Assinale a alternativa correta.',alts:['Primeira alternativa','Segunda alternativa','Terceira alternativa','Quarta alternativa','Quinta alternativa'],c:rnd()*5|0,res:'Aqui entra a resolução comentada, explicando por que a alternativa está certa.'})}});
@@ -377,7 +379,7 @@ function exemplo(){let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;real=
   for(const k in S.prog)S.prog[k].h.sort((a,b)=>a[0]-b[0]);
   const g=F.filter(q=>q.mat==='bio').slice(0,15).map(q=>q.id),t=Date.now()-6e5;g.slice(0,7).forEach((id,i)=>{const ok=i%3?1:0,q=byId.get(id);S.prog[id]={h:[[t+1+i,ok,ok?q.c:(q.c+1)%5]]}});S.lists.x={nome:'Biologia, Fuvest',ids:g,t};
   U.f=F0();U.b=B0();U.rm='';draw();scrollTo(0,0)}
-$('#sair').onclick=()=>{({Q,AN,run}=real);S=R;byId=new Map(Q.map(q=>[q.id,q]));U.f=F0();U.b=B0();U.rm='';U.fila=[];ir('inicio')};
+$('#sair').onclick=()=>{({Q,AN,NU,run}=real);S=R;byId=new Map(Q.map(q=>[q.id,q]));U.f=F0();U.b=B0();U.rm='';U.fila=[];ir('inicio')};
 
 // ---- cópia do avanço em arquivo
 $('#copia').onclick=()=>{salvaNota();const a=document.createElement('a'),d=new Date();a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'vestibular2027',...R})],{type:'application/json'}));
@@ -390,7 +392,7 @@ const pega=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw 0;
 async function inicia(d){
   if(d?.U)U={...U,...d.U};
   atual=rota();draw();liga();
-  try{const[q,a]=await Promise.all([pega('questoes.json'),pega('analise.json').catch(()=>[])]);if(S!==R)return;Q=q.filter(x=>x?.id&&MAT[x.mat]&&x.alts?.length);AN=a;byId=new Map(Q.map(x=>[x.id,x]))}catch{falha=true}
+  try{const[q,a]=await Promise.all([pega('questoes.json'),pega('analise.json').catch(()=>[])]);if(S!==R)return;const v=q.filter(x=>x?.id&&MAT[x.mat]&&(x.alts?.length||x.imgs?.length));Q=v.filter(x=>!x.anulada);NU=v.filter(x=>x.anulada);AN=a;byId=new Map(Q.map(x=>[x.id,x]))}catch{falha=true}
   if(!document.activeElement?.matches('input,select,textarea'))naTela();
 }
 const hot=window.claude?.hot;hot?.snapshot?.(()=>{salvaNota();return{U}});
