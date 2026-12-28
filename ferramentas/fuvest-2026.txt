@@ -1,0 +1,89 @@
+1|por|Interpretação de texto|2|A paráfrase precisa manter as duas ideias: ele prefere acreditar no sorteio, embora sinta orgulho ao pensar que o pai trapaceou por ele.
+2|por|Interpretação de texto|1|As aspas mostram que a expressão é de outras pessoas: o autor a usa, mas marca que a opinião não é dele.
+4|mat|Logaritmos|3|São 3 letras azuis em 4 (P = 3/4) e 1 vermelha (P = 1/4). E = –(3/4)·log₂(3/4) – (1/4)·log₂(1/4) = 2 – (3/4)·log₂3.
+5|qui|Ligações químicas|2|Metal com metal faz ligação metálica, ametal com ametal faz covalente e metal com ametal faz iônica. Na, K e Ca são os metais.
+6|mat|Geometria espacial|3|864 = A·18/3, então A = 144 e o lado é 12 m. O apótema da face é √(18² + 6²) ≈ 19 m. Somando 3 lados e meio (42 m), dá cerca de 61 m.
+7|mat|Trigonometria|1|O erro está em cos π, que vale –1, e não 1. A equação do estudante até ficou parecida, mas partiu de um valor errado.
+8|por|Variação linguística|1|O texto defende respeitar a fala do aluno e, ao mesmo tempo, ensinar as formas de prestígio, para não fechar portas a ele.
+9|hum|Durkheim|2|Para os dois autores, a escola transmite as normas e os valores da sociedade, para que as pessoas possam contribuir com ela.
+10|por|Arte e linguagem visual|2|Rótulos como “naïf” ou “primitivista” vêm de um olhar eurocêntrico, que diminui a produção de artistas negros e populares. É isso que o debate decolonial questiona.
+11|por|Obras obrigatórias|2|As duas obras apontam contradições sociais e econômicas do Brasil do século XIX e veem na educação da mulher um caminho.
+12|por|Obras obrigatórias|3|Nos dois romances, a militância política se mistura com a vida privada das personagens, que desafiam o papel esperado das mulheres.
+13|mat|Estatística|1|A taxa das mulheres foi de 47,3 em 2020 para 51,9 em 2021: 4,6 pontos, o maior aumento anual da série.
+14|geo|Migrações|2|Muitos imigrantes têm emprego formal na indústria de alimentos do Sul, mas aparecem no cadastro de baixa renda. O salário baixo explica a vulnerabilidade.
+15|hum|Trabalho e desigualdade|1|O texto diz que a uberização sintetiza processos antigos. As plataformas intensificaram a informalidade e a flexibilidade que já existiam.
+16|hum|Trabalho e desigualdade|1|Just-in-time é o trabalho sob demanda: a pessoa só é acionada, e paga, quando há serviço.
+17|hum|Trabalho e desigualdade|2|O gráfico mostra que o empregador ganha mais, mas é minoria. Os jovens olham para o ganho e a autonomia e ignoram que poucos chegam lá.
+18|mat|Logaritmos|2|1,1ᵗ = 1,5. Logo, t = (log 3 + log 5 – 1)/(log 11 – 1) = 0,1761/0,0414 ≈ 4,25 semanas.
+19|por|Arte e linguagem visual|2|No lugar dos heróis nacionais, a nota traz pessoas comuns e marginalizadas, e vale zero. É uma crítica a quem o país valoriza.
+20|his|América Independente|2|O autor reconhece o fim de instituições coloniais, mas mostra que a exploração e a exclusão dos indígenas continuaram na República.
+21|his|Brasil Colônia|1|Entregar os filhos aos padres podia ser uma forma de criar aliança. A catequese era também estratégia de relacionamento entre os povos.
+22|por|Interpretação de texto|2|A família aparece na miséria e o texto diz “perfeitamente integrados”. A quebra de expectativa cria a ironia da charge.
+23|geo|Biomas brasileiros|2|No gráfico, a área desmatada por ano caiu de forma consistente ao longo da série, mesmo com altos e baixos.
+24|geo|Mudanças climáticas|2|O aumento do verde acompanha a subida da temperatura e a perda de gelo, que liberam área para a vegetação.
+25|ing|Interpretação em inglês|2|O texto explica que as plataformas de gelo seguram as geleiras do continente e regulam a velocidade com que elas vão para o mar.
+26|ing|Interpretação em inglês|2|O texto mostra que a energia geotérmica tem enorme potencial, mas hoje atende uma parte muito pequena da demanda.
+27|geo|Estrutura da Terra|2|O leste da África está se separando: placas divergentes abrem o Rift Valley, e o calor do interior fica mais perto da superfície.
+28|qui|Termoquímica|2|3·10⁷ × 131 kJ = 3,93·10⁹ kJ. Dividindo por 393, são 10⁷ mol de CO₂. Vezes 44 g, dá 440 toneladas.
+29|geo|Impactos ambientais|1|O crédito vem da redução comprovada de emissões de CO₂ e gases equivalentes. Qualquer país pode gerar, inclusive os industrializados.
+30|mat|Geometria espacial|1|A menor altura vem do maior diâmetro, 8 cm. h = 350/(π·4²) ≈ 7 cm.
+31|qui|Funções inorgânicas|2|A água dissolve o NaOH, e a base neutraliza o ácido que provocaria a oxidação do metal.
+32|qui|Equilíbrio químico|2|O ácido aumenta H⁺ e desloca o equilíbrio para a esquerda, dissolvendo o CaCO₃.
+33|geo|Impactos ambientais|2|Roupa mais barata aumentou o consumo e o descarte. Por isso o texto pede gestão de toda a cadeia têxtil.
+34|geo|Hidrografia|3|A cor dos rios depende dos sólidos em suspensão e da matéria orgânica dissolvida. É preciso cruzar essa classificação com o mapa das sub-bacias.
+35|geo|Relevo e solos|1|O detrito desce e se concentra no fundo do vale. Medir volume e velocidade ali permite prevenir desastres.
+36|mat|Trigonometria|2|Monte dois triângulos a partir da Estação Total, use tg 7° e tg 5° para achar as diferenças de altura e desconte a leitura de 3,60 m do prisma. O resultado é 1,60 m.
+37|mat|Geometria analítica|2|A tangência no ponto médio dá raio 6 e centro alinhado ao lado do quadrado. A equação é (x – 14)² + (y – 4)² = 36.
+38|geo|Urbanização|1|O grau de urbanização foi de 84,4% para 87,4%, com destaque para as cidades médias, de 100 a 500 mil habitantes.
+39|his|Era Vargas|2|Os parques infantis tinham dentistas, instrutoras e educadoras: o lazer vinha com regras de saúde e pedagogia.
+40|hum|Cultura e identidade|3|Simmel liga a reserva entre as pessoas à liberdade na cidade grande. A vida isolada que Roberto observa no bonde é essa mesma reserva.
+41|por|Interpretação de texto|1|O texto trata o carnaval como exercício de direitos: a festa defende posições por meio da cultura e da arte.
+42|por|Arte e linguagem visual|2|O circo sempre se misturou com outras artes e se apropria continuamente de elementos novos.
+43|por|Arte e linguagem visual|1|A exposição imersiva amplia o acesso, mas pode trocar a reflexão sobre a obra por entretenimento sensorial.
+44|hum|Filosofia contemporânea|3|Para Merleau-Ponty, Cézanne não copia o mundo: ele faz aparecer sua espessura, sobretudo pela cor.
+45|his|Renascimento|1|Para Pico della Mirandola, Deus deixou o homem sem forma definida, livre para construir a própria trajetória. É a autonomia humana do Renascimento.
+46|por|Obras obrigatórias|3|A escultura barroca une a anatomia humana precisa ao divino pela morte. O livro de Sophia retoma essa imagem do Cristo como homem que sofre.
+47|hum|Filosofia contemporânea|3|Tratar a morte como “pesadelo” ou como algo que só acontece com os outros é fugir dela, encobrindo que ela também é nossa.
+48|por|Obras obrigatórias|1|A serpente, a maçã e o Adão representam o despertar sexual e o conhecimento, que tiram Mwando da inocência e o deixam em conflito.
+49|his|Idade Média|1|As Rotas da Seda levavam tecidos, especiarias e porcelanas, que mudaram os hábitos dos povos pelo caminho.
+50|his|Idade Média|1|As peregrinações e as escolas corânicas espalhavam o estudo dos textos e criavam redes entre povos diferentes.
+51|his|Mundo contemporâneo|1|As invasões pós-11 de setembro geraram novos conflitos e aumentaram a perseguição étnica e religiosa.
+52|geo|Geopolítica|3|O território é passagem de gás e petróleo para a Turquia e a Europa, e há projeto de um corredor de transporte ao sul.
+53|geo|Geopolítica|2|O mapa mostra Essequibo, região da Guiana que a Venezuela reivindica. A anexação contraria a carta da ONU.
+54|his|Antiguidade|1|No discurso, Péricles diz que Atenas não copia ninguém e serve de exemplo: a democracia prova a superioridade ateniense.
+55|mat|Progressões|2|O primeiro número perfeito é 6. Na PG de razão 3 (6, 18, 54…), todos os termos são múltiplos de 6, portanto pares.
+56|bio|Evolução|2|A cladística também compara características compartilhadas, mas para identificar ancestrais comuns.
+57|bio|Biotecnologia|2|O núcleo usado foi o do lobo moderno, com poucas edições. Os filhotes passam adiante esse genoma: lobos modernos modificados.
+58|ing|Interpretação em inglês|1|Esperava-se que a visão precisa do James Webb resolvesse a divergência entre as medidas da constante de Hubble.
+59|ing|Interpretação em inglês|2|A equipe de Riess mede dados reais e os compara com a previsão teórica, que dá um valor menor.
+60|fis|Gravitação|3|R = 2GM/c² ≈ 4,4·10³ m. Com massas iguais, a razão das densidades é (10⁹/4,4·10³)³ ≈ 10¹⁶.
+61|fis|Física moderna|1|Ec = hf – W. A energia de cada elétron só cresce se a frequência aumentar. A intensidade muda apenas a quantidade de elétrons.
+62|qui|Termoquímica|2|A reação começa com um gatilho e depois se mantém sozinha. Para isso, ela precisa liberar calor suficiente: é exotérmica.
+63|qui|Estequiometria|2|15 min × 1,2 L = 18 L, ou 0,75 mol de O₂. Como 2 NaClO₃ geram 3 O₂, são 0,5 mol de sal, ou 53 g.
+64|bio|Microbiologia|1|O vírus só se multiplica dentro das células. É nas cópias do material genético que surgem os erros, as mutações.
+65|bio|Imunidade|1|Com muita gente vacinada, o vírus circula menos. Quem não pode se vacinar fica protegido de forma indireta.
+66|ing|Interpretação em inglês|1|O estudo mediu milhares de proteínas e viu que as quantidades mudam com o treino, e parte dessa mudança permanece.
+67|qui|Atomística|3|Os sinais extras vêm de isótopos menos abundantes e mais pesados, como o ¹³C, que alteram a massa da molécula.
+68|ing|Interpretação em inglês|2|O texto diz que receptores de gosto existem em vários órgãos, como o intestino, que avisa o cérebro sobre o açúcar.
+69|ing|Interpretação em inglês|2|Hanig mediu limiares de sensibilidade. Ele não disse que cada gosto fica numa região só da língua.
+70|bio|Sistema nervoso|2|A substância se liga a receptores da célula gustativa, que gera o sinal elétrico levado pelos neurônios até o cérebro.
+71|fis|Calorimetria|2|Some 3,8·ΔT da clara com 3,1·ΔT da gema. As variações são (80, 80), (77, 42), (45, 45) e (65, 47). A ordem fica Q3 < Q4 < Q2 < Q1.
+72|fis|Energia mecânica|2|v² = 2g(D – H). Com v = 2 m/s, D – H = 0,2 m = 20 cm. Então D = 8 + 20 = 28 cm.
+73|fis|Estática|2|O equilíbrio é estável quando o centro de massa sobe ao deslocar a colher, porque ela tende a voltar. Isso ocorre em 2 e 3.
+74|mat|Função quadrática|3|f(2x) comprime o gráfico na horizontal, e é isso que se vê em g. Já n é m refletida no eixo x e deslocada.
+75|fis|Cinemática|2|Na queda e na subida a altura varia como parábola, com concavidade para baixo. No quique, a velocidade inverte e aparece um bico.
+76|fis|Ondulatória|2|No gráfico, 8000 Hz está em 50 dB e 500 Hz em 20 dB. A diferença é 30 dB, ou seja, uma razão de 10³.
+77|fis|Ondulatória|1|A melhor resposta é o menor nível, em 1000 Hz. λ = v/f = 340/1000 = 0,34 m = 34 cm.
+78|bio|Citologia|1|Mitocôndrias têm DNA circular próprio, como as bactérias. É uma das principais evidências da endossimbiose.
+79|ing|Interpretação em inglês|2|Rhoades descobriu que as árvores mudavam a composição das folhas, e isso matava as lagartas.
+80|ing|Interpretação em inglês|1|O texto diz que não está claro como a vinha obtém informação das plantas vizinhas para imitá-las.
+81|qui|Ligações intermoleculares|2|Para viajar pelo ar, a molécula precisa ser volátil, o que pede interações intermoleculares fracas.
+82|qui|Soluções|1|O vidro libera os nutrientes devagar. A planta absorve antes que a chuva os leve para o lençol freático.
+83|qui|Soluções|2|Em 100 h dissolvem 730 mg de vidro. 19% disso são 138,7 mg de fosfato. Dividindo por 95 g/mol, dá 1,46·10⁻³ mol/L.
+84|bio|Botânica|2|O estômato passa de aberto a fechado. A célula-guarda perde solutos, perde água e fica menos túrgida.
+85|bio|Ecologia|1|N é a sobreposição dos nichos. Ali pode haver competição entre as duas espécies e também dentro de cada uma.
+86|bio|Zoologia|2|A minhoca respira pela pele, que precisa ficar úmida. O besouro respira por traqueias.
+87|por|Obras obrigatórias|2|As plantas não julgam o passado de Celestino. A natureza segue alheia aos atos e sentimentos humanos.
+88|his|Brasil Império|2|Com o fim do tráfico externo em 1850 e a escravidão mantida, cresceu a venda de escravizados entre províncias.
+89|por|Obras obrigatórias|2|O sobrenome comum mostra um vínculo desigual herdado da escravidão, e os Paranhos negros reivindicam a parte deles na riqueza.
+90|por|Obras obrigatórias|1|Fio Jasmim age em boa parte como a sociedade espera de um homem e assim repete estereótipos de masculinidade.

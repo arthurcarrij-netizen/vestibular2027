@@ -1,0 +1,90 @@
+1|por|Figuras de linguagem|1|“Quilombos” não é literal: representa a união coletiva para resistir. É uma metáfora.
+2|por|Interpretação de texto|1|O poema traz a luta antiga dos negros para os conflitos de hoje: a liberdade continua sendo uma “luta constante”.
+3|por|Arte e linguagem visual|2|Gê Viana refaz a cena de Debret para desmontar a visão colonial e dar outro lugar às pessoas negras.
+4|ing|Interpretação em inglês|3|A frase diz que os preços milionários não vão durar para sempre: obras consagradas podem perder valor.
+5|ing|Vocabulário|1|“Be worth” significa “valer”. Por isso, a ideia é de valorização.
+6|his|Brasil Colônia|1|O açúcar deu riqueza à colônia, mas os privilégios ficaram com poucos: os senhores de engenho.
+7|his|Brasil Império|2|A charge mostra a contradição entre a “independência” de D. Pedro I e a escravidão, que seguia existindo.
+8|hum|Cultura e identidade|2|Se a autodeclaração muda com a cultura e o tempo, raça é uma construção social, e não um dado biológico.
+9|his|África|2|A Constituição abriu as portas, mas a escola pública ruim impede muitos de aproveitar. O texto mostra dúvida sobre as estratégias.
+10|hum|Cidadania e movimentos sociais|1|Para Candido, o que é indispensável para nós também é para o outro. Literatura e arte são direitos.
+11|ing|Interpretação em inglês|3|O texto critica a exposição: os visitantes parecem não se importar com a obra em si.
+12|ing|Interpretação em inglês|2|O autor chama essas exposições de decepcionantes e critica a cobrança pelos equipamentos de imersão.
+13|mat|Matrizes e sistemas|3|Calcule M² e conte, fora da diagonal, as posições iguais a 1. São 6 pares com apenas uma conexão de grau 2.
+14|bio|Genética|3|O poder aparece só em mulheres e em todas as gerações. O modelo que explica é dominante ligado ao X, com o alelo letal para fetos masculinos.
+15|por|Obras obrigatórias|1|A rivalidade dos gêmeos destrói os laços e leva a família de Halim e Zana à ruína.
+16|por|Obras obrigatórias|2|A paternidade nunca é assumida. Nael narra a história sem uma confirmação de quem é o pai.
+17|bio|Divisão celular|2|A radiação ionizante causa mutações no DNA das células da pele e pode desregular o ciclo celular.
+18|bio|Biotecnologia|2|Os cientistas inseriram um gene do mamute em células de ovelha. Quase todo o genoma continua sendo de ovelha.
+19|qui|Ligações intermoleculares|2|A olestra é apolar e arrasta vitaminas apolares. A menos prejudicada é a hidrossolúvel, com vários grupos OH.
+20|bio|Digestão|2|O amido é digerido pela amilase da boca em pH perto de 7, que é o perfil da substância III.
+21|qui|pH e pOH|2|pH = –log[H⁺]. Se [H⁺] for maior que 1 mol/L, o pH fica negativo. A IA errou ao associar isso ao OH⁻.
+22|his|Iluminismo|2|A Enciclopédia tirou o saber das mãos do clero e deu autoridade aos filósofos, ligada ao conhecimento empírico.
+23|hum|Filosofia antiga|2|Platão diz que os contrários nascem dos seus contrários. A relação principal é de geração.
+24|fis|Física moderna|1|No efeito Compton, os raios X se comportam como partículas ao colidir com elétrons.
+25|qui|Atomística|2|Em (I), o sódio excitado emite luz amarela. Em (II), os átomos da chama absorvem a luz da lâmpada, no mesmo comprimento de onda.
+26|fis|Ondulatória|2|λ = c/f = 3·10⁸/5·10¹⁴ = 600 nm. Procure a curva com pico perto de 600 nm.
+27|fis|Hidrostática|2|A tensão zera quando o empuxo iguala o peso, ou seja, quando a densidade do óleo é 18/20 = 0,9 g/cm³. No gráfico, isso ocorre a 150 °C.
+28|qui|Termoquímica|2|A fuligem vem da combustão incompleta. Com o forno bem quente, ela reage com o oxigênio, vira CO₂ e a parede clareia.
+29|qui|Termoquímica|2|A –6 °C o gás precisa estar gasoso. Entre os que estão, o isobutano libera mais calor por volume.
+30|qui|Estequiometria|1|49,8 mL ÷ 24,9 L/mol = 0,002 mol de H₂, igual ao de Zn. Vezes 65,4 g/mol, dá 0,13 g.
+31|mat|Geometria espacial|3|Saiu um segmento circular de altura 0,5 m, com ângulo de 120°: área π/3 – √3/4. Vezes 6 m, dá 2π – 3√3/2.
+32|bio|Saúde e parasitoses|2|Doença evitada por vacina ameaça a cidade pouco imunizada, e doença de água e esgoto, a cidade sem saneamento. Só E combina as quatro.
+33|mat|Porcentagem|2|A: +9,80 (0,2 g × 700 × 7%). B: –1,75. D: +1,20. Somando, o aumento é de R$ 9,25.
+34|mat|Estatística|3|O termo central é 23, a soma é 115 e o maior menos o menor é 23, com 23 sendo a única moda. Contando os casos possíveis, são 8 listas.
+35|mat|Análise combinatória|3|Refletidos, só valem 0, 1, 2 (vira 5), 3, 5 (vira 2) e 8. São 12 horas e 30 minutos possíveis: 12 × 30 = 360.
+36|por|Obras obrigatórias|2|A morte de Dito embaralha passado, presente e futuro na cabeça de Miguilim.
+37|por|Obras obrigatórias|3|Nos contos, os oprimidos reagem, mas a reação não atinge quem de fato os oprime.
+38|por|Gêneros textuais|1|Há uma sequência de acontecimentos, mesmo com duas linhas. É isso que caracteriza a narrativa.
+39|por|Gêneros textuais|1|A crônica é um texto curto que comenta algo do dia a dia, como uma noite de insônia.
+40|bio|Ecologia|2|O jardim junta seres vivos e ambiente físico interagindo: isso define um ecossistema.
+41|geo|Climatologia|3|A água com ¹⁸O é mais pesada e chove primeiro. Com pouca chuva, a composição da nuvem quase não muda, e a chuva é mais rica em ¹⁸O.
+42|fis|Magnetismo|2|O campo é mais forte nos polos e bem mais fraco sobre o Brasil, na chamada Anomalia do Atlântico Sul.
+43|geo|Mudanças climáticas|1|O gráfico mostra a alta dos gases depois da Revolução Industrial: a ação humana intensificou o efeito estufa.
+44|his|Brasil contemporâneo|1|JK adotou um projeto desenvolvimentista, com incentivos e capital estrangeiro. É a base do Plano de Metas.
+45|his|Crise de 1929|1|A crise abalou o liberalismo econômico e levou o Estado a intervir com regras e investimentos, como no New Deal.
+46|geo|Agropecuária|2|O café foi para o oeste paulista e puxou ferrovias, cidades e ocupação do território.
+47|geo|Transportes|2|A China usa muito o transporte por água para gastar menos e poluir menos.
+48|mat|Geometria espacial|3|É um problema de encaixe das embalagens dentro da caixa. A banca aceitou duas respostas: D e E.
+49|mat|Trigonometria|2|Use a largura das vagas e o ângulo de 60° para achar os lados na linha inclinada e subtraia. O segmento mede 1,25 m.
+50|fis|Cinemática|2|O tempo entre os pingos é igual, e eles ficam cada vez mais próximos: o carro anda para a direita freando. A posição cresce cada vez menos, como na curva a.
+51|fis|Energia mecânica|1|v = √(2gh) = √(2 × 10 × 2,45) = √49 = 7 m/s.
+52|hum|Cultura e identidade|1|O skate foi proibido e hoje é olímpico. Mudanças na sociedade mudam o lugar e as regras do esporte.
+53|ing|Interpretação em inglês|1|O texto cita cortes de gastos e novas prioridades em escolas públicas como motivo da diferença.
+54|ing|Vocabulário|1|Em “far less”, “far” intensifica a comparação: “muito menos”.
+55|fis|Eletrostática|1|As duas cargas são positivas e afastam. No ponto médio, o campo de B é o dobro do de A, então o resultante aponta de B para A.
+56|qui|Ligações químicas|2|Menor diferença de eletronegatividade significa ligação menos polar. P e H têm valores quase iguais.
+57|fis|Circuitos elétricos|2|R₂ e R₃ em paralelo dão 50 kΩ. Com R₁ em série, 200 kΩ. i = 5/200.000 = 25 µA.
+58|qui|Eletroquímica|2|Metal com potencial de redução maior que o do H⁺ não é atacado pelo ácido. A platina também não reage, como o ouro.
+59|mat|Logaritmos|2|De b³ = 27/125, b = 3/5. O ponto da inversa dá k = log de 9/25 na base 3/5 = 2. A soma é 13/5.
+60|mat|Matrizes e sistemas|1|A solução é (2, 1). Procure o gráfico em que as retas se cruzam nesse ponto, com as inclinações certas.
+61|geo|Climatologia|3|Aridez perto de 1 e muita radiação dão o máximo de biomassa, como na floresta equatorial.
+62|geo|Biomas brasileiros|1|Semiárido é Caatinga, tropical é Cerrado e subtropical é Araucárias.
+63|mat|Logaritmos|3|A cada etapa, o lado é multiplicado por √2/2. De (√2/2)ⁿ⁻¹ < 10⁻⁴ sai n – 1 > 26,7. Portanto, etapa 28.
+64|bio|Evolução|2|Montanhas isoladas funcionam como ilhas: as populações se separam e surgem espécies endêmicas.
+65|geo|Relevo e solos|1|Chuva forte e encosta íngreme já trazem risco. A ocupação irregular agrava o desastre.
+66|geo|Relevo e solos|1|Voçoroca é erosão profunda causada pela água. Vegetação e controle do escoamento ajudam a evitar.
+67|por|Obras obrigatórias|2|O poema diz que não dá mais para fazer poesia, mas acaba sendo um. A poesia resiste ao seu tempo.
+68|bio|Zoologia|1|O “sino de vidro” com longos fios transparentes é a água-viva, que caça com os tentáculos.
+69|bio|Evolução|2|O cladograma mostra ancestral comum, e não que um grupo atual veio do outro.
+70|geo|Hidrografia|2|Correntes frias, como Humboldt e Benguela, trazem nutrientes do fundo e enriquecem a pesca.
+71|fis|Calorimetria|2|Primeira troca: (0,25 × 100 + 25)/1,25 = 40 °C. Segunda: (0,25 × 40 + 25)/1,25 = 28 °C.
+72|fis|Termodinâmica|2|Compressão e expansão adiabáticas são curvas, e aquecimento e resfriamento isovolumétricos são verticais. Como o motor realiza trabalho, o ciclo é no sentido horário.
+73|fis|Ondulatória|2|A areia se junta nos nós. A distância entre dois nós vizinhos é meio comprimento de onda, então λ ≈ 6,8 cm.
+74|qui|Cinética química|2|Muitas reações passam por espécies que duram pouquíssimo. O laser ultrarrápido permite enxergá-las.
+75|his|África|2|Axum ligava o Mediterrâneo ao Oceano Índico pelas rotas do Mar Vermelho.
+76|his|Guerra Fria|2|Cuba se aproximou aos poucos da URSS, enquanto os EUA planejavam derrubar a Revolução.
+77|his|Mundo contemporâneo|1|O texto descreve o Irã dos xás, antes da Revolução de 1979, que criou uma república teocrática.
+78|geo|Geopolítica|1|Os curdos vivem em vários países e são considerados a maior população sem Estado próprio.
+79|geo|Geopolítica|2|A tensão entre China e Taiwan vem do século XX. O apoio militar dos EUA contraria os interesses chineses.
+80|geo|Geopolítica|2|China e Índia cresceram com indústria, infraestrutura e um grande mercado interno.
+81|hum|Trabalho e desigualdade|3|O cálculo do PIB considera só parte da reprodução social: deixa de fora o trabalho doméstico pago e o feito fora de casa.
+82|por|Obras obrigatórias|2|No primeiro trecho, machamba é a terra de cultivo. No segundo, é imagem do ventre de Sarnau.
+83|por|Obras obrigatórias|2|Em Chiziane, o marido agride a mulher física e psicologicamente, e a narração deixa isso claro.
+84|mat|Estatística|1|Compare 2016 e 2017 no gráfico: a maior queda foi no Distrito Federal.
+85|mat|Progressões|2|210 = 20 × 21/2, o 20º triangular, e 210 = 14 × 15, o 14º oblongo. É os dois ao mesmo tempo.
+86|his|Povos indígenas da América|1|Os tupis plantavam para se alimentar e também faziam trocas com outros grupos.
+87|his|América Colonial|2|Para Colombo, ensinar o indígena “a falar” era civilizar: ele não via as línguas nativas como línguas de verdade.
+88|ing|Interpretação em inglês|3|A pesquisadora lembra que La Malinche foi rejeitada pela própria família. Não cabe chamá-la de traidora.
+89|por|Variação linguística|1|Achar que só o outro tem sotaque é preconceito linguístico. Todo falante tem o seu.
+90|hum|Trabalho e desigualdade|2|Se o empregador acha que a pessoa vai voltar ao crime e não a contrata, ele ajuda a causar isso. É a profecia que se cumpre.

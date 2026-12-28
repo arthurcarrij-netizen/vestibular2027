@@ -1,0 +1,90 @@
+1|por|Arte e linguagem visual|2|Glicéria retoma elementos tradicionais para reafirmar a identidade indígena e contestar as narrativas coloniais. A arte vira resistência.
+2|geo|Impactos ambientais|1|O garimpo fica perto dos rios e usa mercúrio, que contamina água, peixes e as pessoas que dependem deles.
+3|por|Sintaxe|2|Colocar “o mercúrio” no começo da oração destaca o objeto e chama a atenção para o contaminante.
+4|his|Brasil Colônia|1|O texto diz que brancos e mamelucos aproveitaram as veredas dos índios para ocupar o território.
+5|por|Obras obrigatórias|3|O claro e escuro dos quadrinhos traduz o contraste entre privilégio e marginalização na família, vistos por Nael, o narrador.
+6|por|Interpretação de texto|2|A charge mostra que aquilo que vemos no outro também é visto em nós. Quem se arma por medo passa a causar medo nos outros.
+7|hum|Lógica e argumentação|2|A personagem convence pela ameaça, e não por razões. É a falácia do apelo à força.
+8|hum|Filosofia medieval|2|João Damasceno separa venerar de adorar. Assim, justifica o uso de imagens contra os iconoclastas.
+9|hum|Cultura e identidade|1|Na mídia digital não há intermediário, e cada um consome e produz ao mesmo tempo. Tudo fica no presente imediato.
+10|hum|Cultura e identidade|2|O cancelamento pune quem fere certos valores atingindo sua vida econômica e profissional.
+11|por|Conectivos|2|“Mas sim” corrige e contrasta: a punição no cancelamento é diferente da punição do direito penal.
+12|hum|Trabalho e desigualdade|2|Os dois conceitos usam práticas antigas, extrativismo e colonização, para explicar como as empresas se apropriam dos dados hoje.
+13|his|América Colonial|1|Tanto ibéricos quanto ingleses dominaram povos originários e usaram trabalho forçado de forma sistemática.
+14|his|Brasil Império|2|A Confederação do Equador reagiu à dissolução da Constituinte e à Constituição imposta por D. Pedro I em 1824.
+15|ing|Interpretação em inglês|2|O verbete liga a justiça substantiva aos direitos: garantir a cada pessoa o que lhe é devido.
+16|mat|Razão e proporção|2|O primeiro segmento tem desnível de 10 × 6% = 0,6 m. Para até 0,8 m, a tabela pede inclinação acima de 6,25%, então ele fica fora da norma como está escrita.
+17|mat|Geometria analítica|2|OB ≈ 19,8, BC ≈ 17,5 e OC ≈ 30,1. A diferença é 19,8 + 17,5 – 30,1 ≈ 7,2 m.
+18|fis|Impulso e colisões|2|F = m·Δv/Δt. Leia no gráfico a queda de velocidade e o tempo, converta m.p.h. para m/s e use m = 10⁸ kg. O resultado é da ordem de 7·10⁶ N.
+19|fis|Física moderna|2|Com 30°, 1 – cos θ é positivo e o comprimento de onda aumenta. Se λ aumenta, a frequência do fóton diminui.
+20|qui|Atomística|2|Para Dalton, o átomo é indivisível. Um elemento radioativo emite partículas do próprio átomo, o que esse modelo não explica.
+21|qui|Eletroquímica|2|O Na⁺ carrega a mesma carga que o Li⁺, mas é mais pesado e maior. Guarda menos energia por massa e volume.
+22|fis|Óptica|2|A reflexão total ocorre acima do ângulo limite, com sen L = 1,0003/n. Quanto maior o n do material, menor o L e maior o intervalo.
+23|fis|Magnetismo|2|O plasma tem partículas carregadas. Em movimento, elas criam campos magnéticos e sofrem a ação deles.
+24|qui|Soluções|1|Quase todo o sal de cozinha usado no Brasil vem da evaporação da água do mar.
+25|geo|Cartografia|1|40 km = 4.000.000 cm. Dividindo por 20 cm, a escala é 1:200.000.
+26|geo|Geopolítica|2|As rotas do Ártico passam pelo Estreito de Bering e encurtam o trajeto em relação ao Panamá e a Suez.
+27|ing|Interpretação em inglês|1|O gelo derretido leva água dos polos para o equador, e a Terra gira mais devagar.
+28|ing|Interpretação em inglês|1|O texto cita as marés dos oceanos como parte da interação gravitacional que afeta a rotação.
+29|bio|Evolução|2|A evolução depende de mutações ao acaso e de pressões do ambiente. Por isso não dá para prever com segurança o que vai acontecer.
+30|bio|Genética|2|População pequena e isolada tem mais cruzamento entre parentes, o que aumenta a chance de juntar dois alelos recessivos.
+31|bio|Ecologia|1|Coral e alga se beneficiam: é mutualismo. Sem os corais, muitas espécies perdem abrigo e a biodiversidade cai.
+32|fis|Óptica|2|A luz reflete nas duas faces da camada fina e as ondas refletidas interferem entre si, formando as cores.
+33|fis|Cinemática|2|a = 200 × 10 = 2.000 m/s². Até parar, d = a·t²/2 = 2.000 × (2·10⁻³)²/2 = 4·10⁻³ m = 4 mm.
+34|por|Obras obrigatórias|2|Enquanto Naziazeno tenta descansar, os ratos roem o dinheiro. Mostra que a miséria dele continua.
+35|bio|Sistema nervoso|1|O coração acelerado é efeito do sistema nervoso simpático, que prepara o corpo para lutar ou fugir.
+36|por|Obras obrigatórias|3|O capataz representa a violência colonial e patriarcal, mesmo depois de perceber que passou do limite com Maria e Madala.
+37|por|Interpretação de texto|1|Depois da opressão, a mulher se reencontra: a “bem-vinda” é ela mesma, renascida.
+38|por|Figuras de linguagem|2|“Faíscas” e “queimavam” estão em sentido figurado, para mostrar a dor que as palavras causavam.
+39|his|América no século XX|2|A cartilha peronista exalta o regime e coloca a mulher no papel de mãe e esposa.
+40|hum|Cidadania e movimentos sociais|2|Houve paridade de vagas nos Jogos, mas poucas mulheres ocupam cargos de gestão. A igualdade ainda não foi alcançada.
+41|ing|Interpretação em inglês|2|O “poeta preso no corpo de um cara das finanças” expressa a sensação de não se encaixar no que a sociedade espera.
+42|ing|Interpretação em inglês|2|Se o conforto é um “construct”, ele foi criado socialmente e dá uma sensação falsa de segurança.
+43|por|Obras obrigatórias|3|Em Drummond, o eu lírico é “gauche”: o poema focaliza o desajuste dele diante do mundo.
+44|hum|Filosofia medieval|2|O passado já não é e o futuro ainda não é, mas os dois estão na mente. Esse é o paradoxo do tempo.
+45|mat|Estatística|2|Aos 19 anos: (54,7 + x)/2 = 58, então x = 61,3. A diferença de 6,6 se mantém: aos 20, mulheres têm 60,4 e a média é (53,8 + 60,4)/2 = 57,1.
+46|bio|Botânica|1|A semente guarda reservas de energia para o embrião se desenvolver. São essas reservas que nos alimentam.
+47|bio|Circulação|1|Gordura saturada em excesso favorece placas nas artérias, ligadas a doenças cardiovasculares.
+48|mat|Porcentagem|2|No 1º trimestre de 2024 foram 9,30 milhões de cabeças, com 46,2% de fêmeas: 0,462 × 9,30 ≈ 4,3 milhões.
+49|geo|Agropecuária|1|O MATOPIBA é a fronteira agrícola do Cerrado. Tirar a vegetação para a agropecuária deixa o solo exposto à erosão.
+50|geo|Biomas brasileiros|1|Vegetação campestre, soja, arroz e pouca área protegida: é o Pampa.
+51|geo|Clima urbano|1|Asfalto e concreto absorvem mais radiação e aquecem o centro. É a ilha de calor.
+52|mat|Trigonometria|2|Multiplicar a frequência por 3 reduz o período a um terço. O gráfico do cosseno se contrai na horizontal.
+53|geo|Climatologia|2|É leitura de climograma: no dia 19, a diferença entre máxima e mínima foi a menor, e choveu muito.
+54|geo|Mudanças climáticas|1|Calor, chuva, desmatamento, cidade e circulação de pessoas se somam e favorecem o mosquito da dengue.
+55|bio|Circulação|1|No sistema fechado, o sangue corre em vasos com mais pressão e o transporte de oxigênio é mais eficiente.
+56|qui|Ligações intermoleculares|2|As resinas são apolares. A água é polar, não se mistura com elas e não atravessa a camada.
+57|qui|Termoquímica|2|O sal precipita e libera calor, processo exotérmico. Para regenerar, a água quente fornece calor e dissolve o sal, processo endotérmico.
+58|qui|Equilíbrio químico|3|[Pb²⁺] = √(1·10⁻⁸) = 10⁻⁴ mol/L. Vezes 207 g/mol, dá 20,7 mg/L, muito acima de 0,01 mg/L.
+59|fis|Termometria e dilatação|2|No gráfico, o polietileno sai de 10,0 m a 0 °C e chega a 10,1 m a 50 °C. São exatamente 10 cm a mais.
+60|qui|Eletroquímica|1|O ferro enferruja e ganha a massa do oxigênio. O aço inoxidável resiste, e sua massa fica constante.
+61|fis|Cinemática|1|A letra fala de penas e pesos caindo, como nos experimentos de Galileu sobre a queda dos corpos.
+62|fis|Energia mecânica|1|No alto: 300 × 10 × 50 = 150.000 J. Embaixo: 300 × 30²/2 = 135.000 J. A perda é de 15.000 J.
+63|qui|Reações orgânicas|2|O CO₂ liberado na queima do metano é o mesmo que foi retirado do ar. O ciclo se fecha, como no etanol.
+64|qui|Estequiometria|3|1 mol de CH₄ (16 g) reage com 2 de O₂ (64 g). O volume de O₂ é 1,5 vez maior. A razão é (16/V)/(64/1,5V) = 0,375.
+65|por|Interpretação de texto|1|Sem transformar o caldo em etanol, não se gera vinhaça, um resíduo que polui.
+66|por|Sintaxe|2|“Utilizou-se o caldo” equivale a “o caldo foi utilizado”. É voz passiva sintética, sem dizer quem fez.
+67|bio|Biologia molecular|1|Células da mesma origem têm os mesmos genes. O que muda é quais genes estão ativos em cada uma.
+68|mat|Estatística|1|É preciso localizar os países em relação às duas linhas de média mundial, de PIB e de publicações.
+69|mat|Função modular|3|Separe em dois casos: onde x² – 5x + 6 ≥ 0, f(x) = x²; entre 2 e 3, f(x) = –x² + 10x – 12.
+70|mat|Progressões|3|A diferença entre termos seguidos de b é um termo de a. Para b ser PA, a precisa ser constante, com r = 0. Logo, r′ = a₁.
+71|bio|Microbiologia|2|As mutações são aleatórias. O uso prolongado de antibiótico mata as sensíveis e deixa crescer as resistentes.
+72|qui|pH e pOH|3|[H⁺] foi de 10⁻⁵ a 10⁻⁴: aumentou 9·10⁻⁵ mol. Cada mol de sulfanilamida libera 2 mol de HBr, então reagiram 4,5·10⁻⁵ mol.
+73|qui|Gases|2|1/3 L de vinagre gera 2/9 mol de CO₂, que ocupa 2 – 1/3 = 5/3 L. P = nRT/V = (2/9 × 0,08 × 300)/(5/3) = 3,2 atm.
+74|fis|Dinâmica|2|A força é a diferença de pressão, 4 atm, vezes a área da rolha. Dividindo pela massa dela, dá cerca de 12.000 m/s².
+75|mat|Geometria espacial|2|São dois troncos de cone: 2 × π·12/3 × (10² + 10·5 + 5²) = 1.400π cm³.
+76|mat|Geometria espacial|2|Metade da altura dá metade do volume e da área lateral. Metade do raio dá um quarto do volume e metade da área.
+77|mat|Geometria analítica|2|Os centros são (2, 0) e (0, 2), ambos com raio 1. A distância é 2√2 ≈ 2,8, maior que 2: elas não se tocam.
+78|por|Interpretação de texto|1|O aluno confunde a incógnita x com o X romano, que vale 10, e enfrenta o professor cheio de certeza. Daí vem a graça.
+79|his|Antiguidade|1|No mapa, as setas se concentram no lado ocidental do Império Romano, que caiu em 476.
+80|hum|Weber|2|Para Weber, o calvinismo valorizou o trabalho duro e a vida austera, o que favoreceu o acúmulo de capital.
+81|geo|Indústria|1|O café deixou no Sudeste capital, transporte, mão de obra e mercado consumidor, bases da industrialização.
+82|por|Obras obrigatórias|3|O gabarito oficial é D: a comparação está nos projetos de mudança de Rubião e Gonçalo diante de sociedades que não os acompanham.
+83|por|Obras obrigatórias|2|O emprego público sustenta Naziazeno, mas paga mal e o deixa sempre endividado e à margem.
+84|por|Obras obrigatórias|3|Em Gonzaga, Pégaso alude ao caráter heroico de Glauceste. Em Cecília, o cavalo que voa na Arcádia representa a criação poética.
+85|his|Brasil Colônia|2|Os versos lembram a Inconfidência Mineira: gente de grupos diferentes conspirando pela liberdade, com a derrama como estopim.
+86|por|Arte e linguagem visual|1|Tarsila pinta a paisagem e o cotidiano do Brasil: é a valorização do nacional que marca o Modernismo.
+87|his|África|2|O relato mostra que os tecidos de Ijebu chegavam ao Brasil. Havia comércio de manufaturas entre os dois lados.
+88|geo|Biomas do mundo|1|A faixa semiárida ao sul do Saara, de leste a oeste, é o Sahel.
+89|his|África|2|Mia Couto recusa a ideia de uma África única: ela é um mosaico de relações que mudam o tempo todo.
+90|his|Era Vargas|1|A canção exalta a natureza e o povo, como fazia a propaganda nacionalista do Estado Novo.
