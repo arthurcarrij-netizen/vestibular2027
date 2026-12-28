@@ -19,23 +19,33 @@ for dia in(1,2):
     subprocess.run(['pdftoppm','-r',str(D),'-png',pdf,rr],check=True);R={int(re.search(r'-(\d+)\.png',f)[1])-1:f for f in glob.glob(rr+'-*.png')}
     with pdfplumber.open(pdf) as d:
         P=[p.dedupe_chars() for p in d.pages];C=[];ev=[];ult=0
+        AX=[]
+        for i,p in enumerate(P):
+            for l in p.extract_words():
+                if re.match(r'(?i)^quest(ão|$)',l['text']):AX.append((i,l['x0'],l['top']))
+        import collections,statistics
+        xs=sorted(x for i,x,y in AX if i>0);mid=P[1].width/2-15
+        X1=statistics.median([x for x in xs if x<mid-120] or [60]);X2=statistics.median([x for x in xs if mid-20<x<mid+45] or [X1+260])
+        TOPD=min([y for i,x,y in AX if i>1 and y>50 and x<X2+5] or [108])-6
+        rod=[w['top'] for p in P[1:] for w in p.extract_words() if w['top']>p.height-85 and re.search(r'(?i)^caderno',w['text'])];BOTD=(statistics.median(rod)-5) if rod else P[1].height-60
         for i,p in enumerate(P):
             if i==0:continue
-            W=p.extract_words();v=[r for r in p.lines+p.rects if r['height']>250 and r['width']<4 and 280<r['x0']<360]
-            top=[w for w in W if w['text'].upper().startswith('QUEST')]
-            mx=min((r['x0'] for r in p.lines+p.rects if r['width']>200 and r['top']>60),default=52)
-            a0,b0=(52,p.width-40);V=v[0]['x0'] if v else None
-            cols=[(a0,V-2),(V+2,V+2+(V-a0)+4)] if V else [(a0,p.width-46)]
+            W=p.extract_words();v=[r for r in p.lines+p.rects if r['height']>250 and r['width']<4 and X2-25<r['x0']<X2+12]
+            px=[x for j,x,y in AX if j==i];l1=[x for x in px if abs(x-X1)<12];l2=[x for x in px if abs(x-X2)<12]
+            x2=l2[0] if l2 else (l1[0]+X2-X1 if l1 else X2);x1=l1[0] if l1 else x2-(X2-X1)
+            V=v[0]['x0'] if v else x2-5
+            if not v and sum(w['x0']<V-1 and w['x1']>V+4 for w in W if TOPD<w['top']<BOTD)>=3:V=None
+            lar=x2-x1;cols=[(x1-6,V-2),(V+2,x2+lar-4)] if V else [(x1-6,x1+2*lar-2)]
             for a,b in cols:
                 b=min(b,p.width-20);ci=len(C);C.append((i,a,b));pc=p.crop((a,0,b,p.height));w=pc.extract_words()
                 for l in pc.extract_text_lines():
                     lt=re.sub(r'\s','',l['text']).upper();mq=re.match(r'^QUESTÃO(\d{1,3})(?!\d)',lt)
-                    if mq and l['x0']-a<16 and l['top']>100:ev.append((ci,l['top']-5,'q',int(mq[1])));continue
+                    if mq and l['x0']-a<20 and l['top']>TOPD-2:ev.append((ci,l['top']-5,'q',int(mq[1])));continue
                     m=re.match(r'^TEXTOS?PARAASQUEST(?:ÕES|ÃO)(?:DE)?(\d+)(?:A|E)(\d+)',lt)
                     if m:ev.append((ci,l['top']-5,'t',(int(m[1]),int(m[2]))))
-                    elif re.match(r'^(QUESTÕESDE\d+A\d+|CIÊNCIAS(HUM|DANAT)|LINGUAGENS,|MATEMÁTICAESUAS|PROPOSTADEREDA|INSTRUÇÕESPARAAREDA|RASCUNHO)',lt) and l['top']<760:ev.append((ci,l['top']-6,'x',None))
+                    elif re.match(r'^(QUESTÕESDE\d+A\d+|CIÊNCIAS(HUM|DANAT)|LINGUAGENS,|MATEMÁTICAESUAS|PROPOSTADEREDA|INSTRUÇÕESPARAAREDA|RASCUNHO)',lt) and l['top']<BOTD-8:ev.append((ci,l['top']-6,'x',None))
                     if re.match(r'^\W?E\b',l['text']):ult=ci
-        ev.sort(key=lambda e:e[:2]);BOT=778;TOP=108
+        ev.sort(key=lambda e:e[:2]);BOT=BOTD;TOP=TOPD
         fim=None;pr=next((p for p in P if re.search(r'(?i)proposta de redação',p.extract_text() or '') and len(p.extract_text())>1500),None)
         ev=[e for e in ev if fim is None or C[e[0]][0]!=fim];ev.append((max(e[0] for e in ev)+1 if False else max(e[0] for e in ev),BOT,'x',None))
         vistos=set();esp=False
