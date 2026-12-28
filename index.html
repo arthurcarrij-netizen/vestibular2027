@@ -6,6 +6,7 @@
 <meta name="description" content="Plataforma de estudos para o vestibular: conteúdos que mais caem, exercícios, listas e simulados.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#2b2e33">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#dfe5e9,#17191c);--card:light-dark(#f7fafb,#25282d);--ink:light-dark(#2b2e33,#eef3f6);--mut:light-dark(#555c64,#adb6be);--line:light-dark(#d0d8dd,#3f454c);--graf:light-dark(#2b2e33,#31353b);--trk:light-dark(#454b53,#4a5058);--gelo:#f2f6f8;--sl:light-dark(#4a5058,#434a52);--ice:light-dark(#b9c3cb,#39424a);--yel:#ffd86b;--grn:#a3dbae;--cor:#f5a99c;--esc:#2b2e33;--btn:light-dark(#2b2e33,#eef3f6);--onb:light-dark(#f7fafb,#1c1f22);--red:light-dark(#b0382a,#ffab9e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -17,7 +18,7 @@ button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer;bo
 .btn{min-height:46px;padding:8px 24px;border-radius:23px;background:var(--btn);color:var(--onb);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;align-self:flex-start}
 .btn:focus-visible{outline-color:var(--ink)}.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.btn:disabled{opacity:.45;cursor:not-allowed}
 .mut{color:var(--mut)}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.sp{justify-content:space-between}
-select,input[type=search],input[type=text],input[type=number],textarea{min-height:46px;width:100%;padding:9px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+select,input[type=search],input[type=text],input[type=number],input[type=date],textarea{min-height:46px;width:100%;padding:9px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -26,7 +27,7 @@ select,input[type=search],input[type=text],input[type=number],textarea{min-heigh
 #top{max-width:1280px;margin:0 auto;padding:14px 26px 8px;display:flex;align-items:center;gap:6px 14px}
 #top b{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-right:auto;white-space:nowrap}
 #top nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-#top a{flex:none;text-decoration:none;font-weight:500;min-height:44px;padding:10px 14px;border-radius:22px}
+#top a{flex:none;text-decoration:none;font-weight:500;min-height:44px;padding:10px 12px;border-radius:22px}
 #top a:hover{background:var(--card)}#top a[aria-current]{background:var(--btn);color:var(--onb)}
 #demo{max-width:1244px;margin:0 auto 12px;background:var(--yel);color:var(--esc);border-radius:22px;padding:8px 10px 8px 22px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-weight:500}#demo[hidden]{display:none}#demo .btn{background:var(--esc);color:var(--gelo)}
 main{max-width:1280px;margin:0 auto;padding:4px 18px 40px;outline:0}
@@ -34,7 +35,7 @@ footer{max-width:1280px;margin:0 auto;padding:0 26px 28px;font-size:14px;color:v
 @media(max-width:900px){#top{display:block;padding:12px 16px 8px}#top b{display:block;padding-bottom:6px}#demo{margin-inline:12px}main{padding-inline:12px}footer{padding-inline:16px}}
 main:focus-visible{outline:0}
 </style>
-<header id="top"><b>Vestibular 2027</b><nav aria-label="Menu principal"><a href="#inicio">Início</a><a href="#raiox">Raio-X</a><a href="#geral">Geral</a><a href="#exercicios">Exercícios</a><a href="#listas">Listas</a><a href="#simulados">Simulados</a><a href="#erros">Erros</a><a href="#desempenho">Desempenho</a></nav></header>
+<header id="top"><b>Vestibular 2027</b><nav aria-label="Menu principal"><a href="#inicio">Início</a><a href="#raiox">Raio-X</a><a href="#geral">Geral</a><a href="#exercicios">Exercícios</a><a href="#listas">Listas</a><a href="#simulados">Simulados</a><a href="#erros">Erros</a><a href="#resumos">Resumos</a><a href="#redacao">Redação</a><a href="#desempenho">Desempenho</a></nav></header>
 <div id="demo" hidden><span>Você está vendo dados de exemplo. Nada aqui é real nem fica salvo.</span><button class="btn" id="sair">Sair do exemplo</button></div>
 <main id="main" tabindex="-1"><h1>Carregando…</h1></main>
 <footer><span id="status" role="status"></span><span class="row"><button id="copia">Baixar cópia do avanço</button><label for="volta" class="lk">Restaurar cópia<input type="file" id="volta" accept=".json,application/json"></label></span></footer>
@@ -81,9 +82,12 @@ a.t:hover,button.t:hover{filter:brightness(1.03)}
 .nav{margin:22px 0}.note{display:grid;gap:8px;font-weight:600;margin-top:26px}.note textarea{min-height:96px;font-weight:400;resize:vertical}
 .simbar{position:sticky;top:8px;z-index:2;background:var(--graf);color:var(--gelo);border-radius:28px;padding:8px 10px 8px 24px;margin:8px 0 12px}.simbar .btn{background:var(--yel);color:var(--esc)}#clock{font-size:25px;font-weight:700;font-variant-numeric:tabular-nums}
 .map{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.map button{width:44px;height:44px;border-radius:50%;background:var(--card);font-size:15px;font-weight:500}.map .a{background:var(--grn);color:var(--esc)}.map [aria-current]{outline:3px solid var(--ink);outline-offset:1px}
+.mt{min-height:44px;padding:8px 16px;border-radius:22px;font-weight:600;box-shadow:inset 0 0 0 1.5px currentColor}.mt[aria-pressed=true]{background:var(--esc);color:var(--gelo)}
+.ln{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 20px;border-radius:18px;background:var(--bg);text-decoration:none;margin:0 0 6px}
+.rtx{display:grid;gap:16px;margin:22px 0;font-size:17px;line-height:1.7}.rtx p{text-wrap:pretty}.f5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.f5 label{align-content:space-between}
 dialog{border:0;border-radius:24px;padding:28px;max-width:420px;background:var(--card);color:var(--ink)}dialog::backdrop{background:#0008}dialog p{margin:10px 0 20px}dialog h2{font-size:22px}
 @media(max-width:900px){.mo{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(170px,auto);gap:12px}.w3{grid-column:1/-1}.filt{grid-template-columns:repeat(3,minmax(0,1fr))}.t{padding:20px}}
-@media(max-width:620px){.f4,.mats,.filt{grid-template-columns:repeat(2,minmax(0,1fr))}.mrow{grid-template-columns:minmax(0,1fr) 96px}.mrow .bar{grid-column:1/-1;grid-row:2}.rk{grid-template-columns:26px minmax(0,1fr) auto}.rk .bar{grid-column:1/-1;grid-row:2}.rk>:last-child{grid-column:1/-1;text-align:left}.hm{font-size:13px;gap:3px}.hm b{font-size:12px}.ring{width:104px;height:104px}}
+@media(max-width:620px){.f5{grid-template-columns:repeat(2,minmax(0,1fr))}.f4,.mats,.filt{grid-template-columns:repeat(2,minmax(0,1fr))}.mrow{grid-template-columns:minmax(0,1fr) 96px}.mrow .bar{grid-column:1/-1;grid-row:2}.rk{grid-template-columns:26px minmax(0,1fr) auto}.rk .bar{grid-column:1/-1;grid-row:2}.rk>:last-child{grid-column:1/-1;text-align:left}.hm{font-size:13px;gap:3px}.hm b{font-size:12px}.ring{width:104px;height:104px}}
 </style>
 <dialog id="dlg"><h2 id="dt"></h2><p id="dp"></p><div class="row"><button class="btn" id="dy"></button><button class="btn alt" id="dn">Voltar</button></div></dialog>
 <script>
@@ -114,13 +118,13 @@ const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],
 const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 
 // ---- progresso. R é o real; S é o que a tela mostra (R, ou os dados de exemplo)
-let Q=[],AN=[],NU=[],byId=new Map(),falha=false,real=null;
+let Q=[],AN=[],NU=[],RES={},byId=new Map(),falha=false,real=null;
 const R={prog:{},cfg:{meta:20},sims:{},lists:{},...ls.get('v27',{})};
 let S=R,run=ls.get('v27-run',null);
 let dirty=new Set(ls.get('v27-dirty',[]));
 const B0=()=>({nome:'',ban:[],mat:[],ass:[],de:'',ate:'',niv:'',tip:'',sit:'',ord:'mist',n:20});
 const F0=()=>({mat:'',ass:'',niv:'',ban:'',ano:'',tip:'',sit:'',bus:''});
-let U={f:F0(),b:B0(),rm:'',gm:'',fila:[],volta:'exercicios',sel:null,cut:[],feito:false,sq:0,mats:[],n:20,min:60,nov:true,lim:40};
+let U={f:F0(),b:B0(),rm:'',gm:'',fila:[],volta:'exercicios',sel:null,cut:[],feito:false,sq:0,mats:[],n:20,min:60,nov:true,lim:40,per:5,seg:0,rsm:'',tema:'',rb:'ENEM'};
 let col=null,simCol=null,lisCol=null,pronto=false,busy=false;
 const p=id=>S.prog[id]||{h:[]};
 const st=t=>$('#status').textContent=t;
@@ -160,9 +164,9 @@ async function liga(){
   }catch{clearTimeout(t);st('Avanço salvo neste navegador')}
 }
 // ---- cálculos
-const tent=()=>Object.entries(S.prog).flatMap(([id,x])=>(x.h||[]).map(h=>({id,t:h[0],ok:!!h[1]}))).sort((a,b)=>a.t-b.t);
+const tent=()=>Object.entries(S.prog).flatMap(([id,x])=>(x.h||[]).map(h=>({id,t:h[0],ok:!!h[1],s:h[3]||0,m:h[4]||0}))).sort((a,b)=>a.t-b.t);
 const ult=id=>p(id).h?.at(-1);
-const seguidos=id=>{const h=p(id).h||[],i=h.findLastIndex(x=>!x[1]);return i<0?-1:h.length-1-i};
+const seguidos=id=>{const h=p(id).h||[],i=h.findLastIndex(x=>!x[1]||x[4]===3);return i<0?-1:h.length-1-i};
 const noErro=id=>{const n=seguidos(id);return n>=0&&n<2};
 const vence=id=>ago(0)>=day(ult(id)[0]+(seguidos(id)?7:2)*DIA);
 const dot=id=>{const u=ult(id);return u?`<span class="dot ${u[1]?'ok':'no'}" aria-label="${u[1]?'Acertou':'Errou'}">${u[1]?'✓':'×'}</span>`:'<span class="dot" aria-label="Não feita"></span>'};
@@ -182,68 +186,89 @@ const ring=v=>{const c=2*Math.PI*62;return`<svg class="ring" viewBox="0 0 150 15
 const provasDe=(b,ds)=>new Set([...AN,...Q].filter(x=>x.banca===b&&x.ano&&(ds==null||!!x.disc===!!ds)).map(x=>x.ano));
 const temDisc=b=>Q.some(q=>q.disc&&q.banca===b);
 const bancas=()=>{const m={};for(const x of[...AN,...Q])if(x.banca)m[x.banca]=(m[x.banca]||0)+(x.n||1);return Object.keys(m).sort((a,b)=>m[b]-m[a])};
-const foco=()=>{const b=bancas();return b.includes(S.cfg.ban)?S.cfg.ban:b[0]};
-function raio(ban,mat,ds){
-  const so=new Set(AN.filter(x=>x.banca===ban&&!!x.disc===!!ds).map(x=>x.ano)),m={},anos=[...provasDe(ban,!!ds)].sort((a,b)=>a-b);let total=0;
-  const soma=(x,n)=>{if(!MAT[x.mat]||mat&&x.mat!==mat)return;const k=x.mat+'|'+x.assunto,r=m[k]??={k,mat:x.mat,ass:x.assunto,n:0,a:{}};r.n+=n;r.a[x.ano]=(r.a[x.ano]||0)+n;total+=n};
+const foco=()=>{const b=bancas();return b.includes(S.cfg.ban)?S.cfg.ban:minhas()[0]||b[0]};
+// minhas provas: d = 'AAAA-MM-DD' (data marcada) ou 'AAAA-MM' (só o mês previsto)
+const provasOrd=()=>(S.cfg.provas||[]).map((x,i)=>({...x,i})).sort((a,b)=>String(a.d||'9').localeCompare(String(b.d||'9')));
+const dataDe=d=>{const[a,m,x]=String(d||'').split('-').map(Number);return a&&m?new Date(a,m-1,x||15).getTime():null};
+const faltam=x=>{const t=dataDe(x.d);return t==null?null:Math.round((day(t)-ago(0))/DIA)};
+const quando=x=>{const n=faltam(x);if(n==null)return'sem data';if(x.d.length<8){const m=Math.max(0,Math.round(n/30.4));return n<0?'já passou':m<1?'neste mês':`cerca de ${pl(m,'mês','meses')}`}return n<0?'já passou':n?`${n===1?'falta':'faltam'} ${pl(n,'dia','dias')}`:'é hoje'};
+const dataTx=x=>{const t=dataDe(x.d);return t==null?'Coloque a data quando sair':x.d.length<8?'Previsão: '+new Date(t).toLocaleDateString('pt-BR',{month:'long',year:'numeric'}):new Date(t).toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'})};
+const minhas=()=>{const b=bancas();return[...new Set(provasOrd().filter(x=>!(faltam(x)<0)).map(x=>b.find(y=>sem(x.n).startsWith(sem(y)))).filter(Boolean))]};
+const RECENTE=.85; // cada ano para trás pesa 15% menos na prioridade
+function raio(ban,mat,ds,ultimas){
+  const so=new Set(AN.filter(x=>x.banca===ban&&!!x.disc===!!ds).map(x=>x.ano)),m={},anos=[...provasDe(ban,!!ds)].sort((a,b)=>a-b),fim=anos.at(-1);let total=0,tw=0;
+  const soma=(x,n)=>{if(!MAT[x.mat]||mat&&x.mat!==mat)return;const k=x.mat+'|'+x.assunto,r=m[k]??={k,mat:x.mat,ass:x.assunto,n:0,w:0,a:{}};r.a[x.ano]=(r.a[x.ano]||0)+n};
   for(const x of AN)if(x.banca===ban&&!!x.disc===!!ds)soma(x,+x.n||1);
   for(const x of[...Q,...NU])if(x.banca===ban&&!!x.disc===!!ds&&!so.has(x.ano))soma(x,1);
-  const R=Object.values(m).sort((a,b)=>b.n-a.n||a.ass.localeCompare(b.ass)),h=anos.length>>1;
-  if(anos.length>3)for(const r of R){const s=A=>A.reduce((t,y)=>t+(r.a[y]||0),0)/h;r.d=s(anos.slice(-h))-s(anos.slice(0,h))}
-  return{R,anos,total};
+  const V=ultimas?anos.slice(-ultimas):anos,h=anos.length>>1;let R=Object.values(m);
+  for(const r of R){for(const y of V)r.n+=r.a[y]||0;for(const y in r.a)r.w+=r.a[y]*RECENTE**(fim-y);total+=r.n;tw+=r.w;
+    if(anos.length>3){const s=A=>A.reduce((t,y)=>t+(r.a[y]||0),0)/h;r.d=s(anos.slice(-h))-s(anos.slice(0,h))}}
+  R=R.filter(r=>r.n).sort((a,b)=>b.n-a.n||b.w-a.w||a.ass.localeCompare(b.ass));
+  return{R,anos:V,total,tw,todos:anos.length};
 }
 const acertos=()=>Object.fromEntries(porAssunto().map(x=>[x.k,x]));
-function prioridade(ban,mat,ds){const{R,total}=raio(ban,mat,ds),A=acertos();return R.map(r=>{const a=A[r.k];return{...r,ac:a?pc(a.ok,a.n):null,s:r.n/total*(1-(a?a.ok/a.n:.5))}}).sort((a,b)=>b.s-a.s)}
+const MINR=5; // antes disso o acerto num conteúdo ainda não diz nada
+const est=a=>((a?.ok||0)+2.5)/((a?.n||0)+5);
+const txAc=a=>!a?'você ainda não treinou':a.n<MINR?`você só respondeu ${pl(a.n,'questão','questões')} dele`:`seu acerto está em ${pc(a.ok,a.n)}%`;
+function prioridade(ban,mat,ds){const{R,tw}=raio(ban,mat,ds),A=acertos();return R.map(r=>({...r,p:r.w/tw,tx:txAc(A[r.k]),s:r.w/tw*(1-est(A[r.k]))})).sort((a,b)=>b.s-a.s)}
+function prioGeral(){const bs=minhas().length?minhas():[foco()].filter(Boolean),A=acertos(),m={};for(const b of bs){const{R,tw}=raio(b);for(const r of R)(m[r.k]??={k:r.k,mat:r.mat,ass:r.ass,p:0}).p+=r.w/tw/bs.length}
+  return{bs,P:Object.values(m).map(r=>({...r,tx:txAc(A[r.k]),s:r.p*(1-est(A[r.k]))})).sort((a,b)=>b.s-a.s)}}
+const f1=v=>v.toLocaleString('pt-BR',{maximumFractionDigits:1})+'%';
+const e2=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a.at(-1);
+const mmss=s=>s<60?`${s} s`:`${s/60|0} min${s%60?` ${s%60} s`:''}`;
+const slug=(m,a)=>m+'-'+sem(a).replace(/[^a-z0-9]+/g,'-');
+const temRes=(m,a)=>!!RES[m+'|'+a];
+const linkRes=(m,a,c='btn alt')=>temRes(m,a)?`<a class="${c}" href="#resumo-${slug(m,a)}">Ler o resumo</a>`:'';
 const listaFeitas=l=>l.ids.filter(i=>byId.has(i)&&ult(i)&&ult(i)[0]>=l.t).length;
 const listasOrd=()=>Object.entries(S.lists).sort((a,b)=>b[1].t-a[1].t);
-const provasNoBanco=()=>{const m={};for(const q of Q)if(q.banca&&q.ano&&!q.disc)(m[q.banca+'|'+q.ano]??=[]).push(q.id);return Object.entries(m).sort()};
+const provasNoBanco=()=>{const ord=(a,b)=>{const[x,i]=a[0].split('|'),[y,j]=b[0].split('|');return x.localeCompare(y)||j-i};const m={};for(const q of Q)if(q.banca&&q.ano&&!q.disc)(m[q.banca+'|'+q.ano]??=[]).push(q.id);return Object.entries(m).sort(ord)};
 
 // ---- páginas
 const V={
 inicio(){
   const T=tent(),H=T.filter(x=>day(x.t)===ago(0)),m=S.cfg.meta||20,ok=T.filter(x=>x.ok).length,E=Q.filter(q=>noErro(q.id)),ban=foco();
-  const P=ban&&prioridade(ban)[0],top=ban?raio(ban).R.slice(0,5):[],W=semana(),tot=W.reduce((a,d)=>a+d.n,0);
+  const PG=prioGeral(),P=PG.P[0],top=ban?raio(ban,'',false,5).R.slice(0,5):[],pv=provasOrd().filter(x=>!(faltam(x)<0)),nv=E.filter(q=>vence(q.id)).length,W=semana(),tot=W.reduce((a,d)=>a+d.n,0);
   const L1=listasOrd().find(([,l])=>listaFeitas(l)<l.ids.length);
   const cont=run?['Simulado em andamento',`${pl(Object.keys(run.r).length,'resposta marcada','respostas marcadas')} de ${run.ids.length}`,'<a class="btn" href="#prova">Voltar ao simulado</a>']:L1?['Continuar a lista',`${esc(L1[1].nome)}<br><span class="mut" style="font-size:17px;font-weight:400">${listaFeitas(L1[1])} de ${pl(L1[1].ids.length,'questão feita','questões feitas')}</span>`,`<button class="btn" data-cont="${esc(L1[0])}">Continuar</button>`]:['Suas listas','Monte uma lista por prova, matéria e conteúdo','<a class="btn" href="#listas">Montar lista</a>'];
   return`<h1 style="position:absolute;clip-path:inset(50%)">Início</h1><div class="mo">
   <section class="t graf w2 h2"><div class="row sp"><h2>O que mais cai${ban?' '+na(ban):''}</h2>${top.length?'<a href="#raiox" style="padding:10px 0">Ver Raio-X</a>':''}</div>${top.length?`<div class="bars">${top.map((r,i)=>`<button data-ir="${r.mat}|${esc(r.ass)}|${esc(ban)}"><span>${esc(r.ass)}<span>${r.n}</span></span><div class="bar"><i class="${i?'':'y'}" style="width:${r.n/top[0].n*100}%"></i></div></button>`).join('')}</div>`:`<div><p class="mid">O ranking dos conteúdos aparece aqui quando a primeira prova entrar</p><p style="margin-top:12px" class="mut">Enquanto isso, dá para ver como o site fica cheio.</p></div>${demoBtn}`}</section>
-  <section class="t yel"><h2>Hoje</h2><p class="big">${H.length}<small> de ${m}</small></p><div class="pm"><button data-meta="-5" aria-label="Diminuir a meta">–</button><button data-meta="5" aria-label="Aumentar a meta">+</button></div></section>
+  <section class="t yel"><div class="row sp"><h2>Hoje</h2><div class="pm"><button data-meta="-5" aria-label="Diminuir a meta">–</button><button data-meta="5" aria-label="Aumentar a meta">+</button></div></div><p class="big">${H.length}<small> de ${m}</small></p>${Q.length?`<button class="btn" data-a="hoje">${H.length>=m?'Treinar mais':'Treinar'}</button>`:''}</section>
   <a class="t" href="#desempenho"><h2>Acerto geral</h2>${ring(T.length?pc(ok,T.length):null)}</a>
   <section class="t w2"><h2>${cont[0]}</h2><p class="mid">${cont[1]}</p>${cont[2]}</section>
-  <section class="t grn w2"><h2>Estude agora</h2>${P?`<div><p class="mid">${esc(P.ass)}</p><p>Caiu ${pl(P.n,'vez','vezes')} ${na(ban)} e ${P.ac==null?'você ainda não treinou':`seu acerto está em ${P.ac}%`}.</p></div>${treino(P,ban)}`:'<p class="mid">Aqui entra o conteúdo que mais cai e que você mais erra</p>'}</section>
-  <a class="t ice" href="#erros"><h2>Erros para refazer</h2><p class="big">${E.length}</p></a>
-  <a class="t" href="#simulados"><h2>Provas no banco</h2>${bancas().length?`<p style="font-size:18px;line-height:1.55">${bancas().slice(0,4).map(b=>`${esc(b)} <span class="mut">${provasDe(b).size}</span>`).join('<br>')}</p>`:'<p class="big">0</p>'}</a>
+  <section class="t grn w2"><h2>Estude agora</h2>${P?`<div><p class="mid">${esc(P.ass)}</p><p>${f1(P.p*100)} das questões ${e2(PG.bs.map(na))}, com mais peso nas provas recentes, e ${P.tx}.</p></div><div class="row">${treino(P)}${linkRes(P.mat,P.ass)}</div>`:'<p class="mid">Aqui entra o conteúdo que mais cai e que você mais erra</p>'}</section>
+  <a class="t ice" href="#erros"><h2>Erros para refazer</h2><p class="big">${E.length}</p><p>${E.length?nv?`${nv} para hoje`:'Nenhum vence hoje':'Tudo em dia'}</p></a>
+  <a class="t" href="#provas"><h2>Minhas provas</h2>${pv.length?`<div><p class="mid">${esc(pv[0].n)}</p><p>${quando(pv[0])}</p></div><p class="mut">${pv.length>1?`e mais ${pv.length-1}`:'Ver e editar'}</p>`:'<p class="mid">Coloque seus vestibulares</p><p class="mut">O treino passa a seguir o que cai neles.</p>'}</a>
   <section class="t w2"><div class="row sp"><h2>Últimos 7 dias</h2><span class="mut">${pl(tot,'questão','questões')}</span></div>${colunas(W,d=>new Date(d.t).toLocaleDateString('pt-BR',{weekday:'short'}).slice(0,3))}</section>
   <a class="t sl w2" href="#simulados"><h2>Simulados</h2><div><p class="mid">${Object.keys(S.sims).length?`Último: ${(s=>`${s.ok} de ${s.n}`)(Object.values(S.sims).sort((a,b)=>b.t-a.t)[0])}`:'Prova inteira, com cronômetro'}</p><p class="mut" style="margin-top:6px">A correção só aparece quando você entregar.</p></div></a></div>`},
 raiox(){const bs=bancas();if(!bs.length)return cab('Raio-X das provas','O que cada vestibular mais cobra, ano a ano.')+`<div class="mo"><section class="t graf w3 h2"><h2>Mapa dos conteúdos</h2><div class="hm" aria-hidden="true" style="grid-template-columns:repeat(8,minmax(0,1fr))">${Array.from({length:40},(_,i)=>`<i style="background:${['var(--trk)','#68727c','#8f9aa4','#c3ced6','var(--yel)'][[0,1,0,2,1,3,2,4,1,0,2,0,1,2,1,3][(i*i*3+i*5+(i>>3)*7)%16]]}"></i>`).join('')}</div><div class="row sp"><p style="max-width:380px">Cada linha será um conteúdo e cada coluna, uma prova. Quanto mais claro, mais caiu.</p>${demoBtn}</div></section>${pcEl('yel','Mais cobrado','Aparece com a primeira prova')}${pcEl('grn','Em alta','A partir de 4 provas')}</div>`;
-  const ban=foco(),ds=temDisc(ban)&&(U.ds||!provasDe(ban,false).size),{R,anos,total}=raio(ban,U.rm,ds),A=acertos(),mx=Math.max(1,...R.flatMap(r=>Object.values(r.a))),Y=anos,top=R.slice(0,9);
+  const ban=foco(),ds=temDisc(ban)&&(U.ds||!provasDe(ban,false).size),{R,anos,total,todos}=raio(ban,U.rm,ds,U.per),A=acertos(),mx=Math.max(1,...R.flatMap(r=>Object.values(r.a))),Y=anos,top=R.slice(0,9);
   const alta=R.filter(r=>r.d>0).sort((a,b)=>b.d-a.d)[0],queda=R.filter(r=>r.d<0).sort((a,b)=>a.d-b.d)[0],P=prioridade(ban,U.rm,ds)[0],T3=R.slice(0,5).reduce((s,r)=>s+r.n,0);
   const cor=v=>!v?['var(--trk)','var(--gelo)']:v===mx&&mx>1?['var(--yel)','var(--esc)']:v/mx>.6?['#d5dfe5','var(--esc)']:v/mx>.3?['#a3afb9','var(--esc)']:['#6a747e','#fff'];
-  const M=Object.keys(MAT).map(k=>[k,raio(ban,k,ds).total]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]),tm=M.reduce((s,x)=>s+x[1],0);
-  return cab('Raio-X das provas',`${pl(total,'questão','questões')} ${temDisc(ban)?ds?'discursivas ':'objetivas ':''}de ${pl(anos.length,'prova','provas')} ${ban==='ENEM'?'do':'da'} ${esc(ban)}.`,`<div class="chips">${bs.map(b=>`<button class="ch" data-ban="${esc(b)}" aria-pressed="${b===ban}">${esc(b)}</button>`).join('')}</div>`)+(temDisc(ban)&&provasDe(ban,false).size?`<div class="chips" style="margin:0 0 16px" role="group" aria-label="Tipo de prova"><button class="ch" data-ds="0" aria-pressed="${!ds}">Objetivas</button><button class="ch" data-ds="1" aria-pressed="${ds}">Discursivas</button></div>`:'')+`
+  const M=Object.keys(MAT).map(k=>[k,raio(ban,k,ds,U.per).total]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]),tm=M.reduce((s,x)=>s+x[1],0);
+  return cab('Raio-X das provas',`${pl(total,'questão','questões')} ${temDisc(ban)?ds?'discursivas ':'objetivas ':''}de ${pl(anos.length,'prova','provas')} ${ban==='ENEM'?'do':'da'} ${esc(ban)}.`,`<div class="chips">${bs.map(b=>`<button class="ch" data-ban="${esc(b)}" aria-pressed="${b===ban}">${esc(b)}</button>`).join('')}</div>`)+(temDisc(ban)&&provasDe(ban,false).size?`<div class="chips" style="margin:0 0 16px" role="group" aria-label="Tipo de prova"><button class="ch" data-ds="0" aria-pressed="${!ds}">Objetivas</button><button class="ch" data-ds="1" aria-pressed="${ds}">Discursivas</button></div>`:'')+`${todos>5?`<div class="chips" style="margin:0 0 16px" role="group" aria-label="Período"><button class="ch" data-per="5" aria-pressed="${U.per===5}">Últimas 5 provas</button><button class="ch" data-per="0" aria-pressed="${!U.per}">Todas as provas</button></div>`:''}
   <div class="mo"><section class="t graf w3 h2"><div class="row sp"><h2>Mapa dos conteúdos</h2><label for="rm" style="width:min(240px,100%)"><span style="position:absolute;clip-path:inset(50%)">Matéria</span><select id="rm">${[['','Todas as matérias'],...Object.entries(MAT).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<option value="${k}"${k===U.rm?' selected':''}>${n}</option>`).join('')}</select></label></div>
   ${top.length?`<div class="hm" style="grid-template-columns:minmax(${Y.length>12?116:104}px,1.9fr) repeat(${Y.length},minmax(32px,1fr))"><b></b>${Y.map(y=>`<b>${esc(y)}</b>`).join('')}${top.map(r=>`<button data-ir="${r.mat}|${esc(r.ass)}|${esc(ban)}">${esc(r.ass)}</button>${Y.map(y=>{const v=r.a[y]||0,c=cor(v);return`<i style="background:${c[0]};color:${c[1]}">${v}</i>`}).join('')}`).join('')}</div><p class="mut">Questões por prova. Quanto mais claro, mais caiu; o amarelo marca o maior número.</p>`:'<p class="mid">Nenhuma questão dessa matéria nas provas analisadas</p>'}</section>
   <section class="t yel"><h2>Mais cobrado</h2>${R[0]?`<div><p class="mid">${esc(R[0].ass)}</p><p>${pl(R[0].n,'questão','questões')}, ${pc(R[0].n,total)}% do total</p></div>`:'<p class="mid">–</p>'}</section>
   <section class="t grn"><h2>Em alta</h2>${alta?`<div><p class="mid">${esc(alta.ass)}</p><p>${sinal(alta.d)} por prova nas edições recentes</p></div>`:`<p class="mid">${anos.length<4?'A partir de 4 provas':'Nada subiu'}</p>`}</section>
   <section class="t ice"><h2>Em queda</h2>${queda?`<div><p class="mid">${esc(queda.ass)}</p><p>${sinal(queda.d)} por prova nas edições recentes</p></div>`:`<p class="mid">${anos.length<4?'A partir de 4 provas':'Nada caiu'}</p>`}</section>
   <section class="t"><h2>Concentração</h2><div><p class="big">${pc(T3,total)}%</p><p class="mut" style="margin-top:8px">vêm dos 5 conteúdos mais cobrados</p></div></section>
-  <section class="t sl w2"><h2>Sua prioridade</h2>${P?`<div><p class="mid">${esc(P.ass)}</p><p>Cai bastante e ${P.ac==null?'você ainda não treinou':`seu acerto está em ${P.ac}%`}.</p></div>${treino(P,ban)}`:''}</section>
+  <section class="t sl w2"><h2>Sua prioridade</h2>${P?`<div><p class="mid">${esc(P.ass)}</p><p>Cai bastante e ${P.tx}.</p></div>${treino(P,ban)}`:''}</section>
   <section class="t w4"><h2>Peso de cada matéria</h2><div class="list">${M.map(([k,n])=>`<button class="mrow" data-rm="${k}"><strong>${MAT[k][0]}</strong><span class="bar"><i style="width:${n/M[0][1]*100}%"></i></span><span>${pc(n,tm)}%</span></button>`).join('')}</div></section>
   <section class="t w4"><h2>Ranking completo${U.rm?' de '+MAT[U.rm][0]:''}</h2><div class="list">${R.slice(0,U.rk?999:15).map((r,i)=>{const a=A[r.k];return`<button class="rk" data-ir="${r.mat}|${esc(r.ass)}|${esc(ban)}"><span class="mut">${i+1}</span><strong>${esc(r.ass)}</strong><span class="bar"><i class="${i<3?'g':''}" style="width:${r.n/R[0].n*100}%"></i></span><span>${pl(r.n,'questão','questões')}</span><span class="mut">${a?`acerto ${pc(a.ok,a.n)}%`:'não treinado'}</span></button>`}).join('')}</div>${R.length>15&&!U.rk?`<button class="btn alt" data-a="todos">Ver os ${R.length} conteúdos</button>`:''}</section></div>`},
 geral(){const bs=bancas().filter(b=>provasDe(b,false).size);if(!bs.length)return cab('Análise geral','O que mais cai somando todos os vestibulares.')+semBanco();
-  const D=bs.map(b=>({b,...raio(b,U.gm)})),m={};
-  for(const d of D)for(const r of d.R){const x=m[r.k]??={k:r.k,mat:r.mat,ass:r.ass,n:0,p:{},s:0};x.n+=r.n;x.p[d.b]=r.n/d.total*100}
+  const D=bs.map(b=>({b,...raio(b,U.gm,false,U.per)})),m={};
+  for(const d of D)for(const r of d.R){const x=m[r.k]??={k:r.k,mat:r.mat,ass:r.ass,n:0,p:{},s:0,w:0};x.n+=r.n;x.w+=r.w/d.tw;x.p[d.b]=r.n/d.total*100}
   const com=D.filter(d=>d.total),R=Object.values(m);for(const x of R){x.s=com.reduce((t,d)=>t+(x.p[d.b]||0),0)/com.length;x.q=Object.keys(x.p).length}
-  R.sort((a,b)=>b.s-a.s||b.n-a.n);const A=acertos(),f1=v=>v.toLocaleString('pt-BR',{maximumFractionDigits:1})+'%',T=R.slice(0,12),mx=Math.max(...T.flatMap(x=>Object.values(x.p)),1),todos=R.filter(x=>x.q===com.length),np=bs.reduce((t,b)=>t+provasDe(b,false).size,0),nq=D.reduce((t,d)=>t+d.total,0);
+  R.sort((a,b)=>b.s-a.s||b.n-a.n);const A=acertos(),T=R.slice(0,12),mx=Math.max(...T.flatMap(x=>Object.values(x.p)),1),todos=R.filter(x=>x.q===com.length),np=D.reduce((t,d)=>t+d.anos.length,0),nq=D.reduce((t,d)=>t+d.total,0);
   const cor=v=>!v?['var(--trk)','var(--gelo)']:v===mx?['var(--yel)','var(--esc)']:v/mx>.6?['#d5dfe5','var(--esc)']:v/mx>.3?['#a3afb9','var(--esc)']:['#6a747e','#fff'];
-  const P=R.map(x=>{const a=A[x.k];return{...x,ac:a?pc(a.ok,a.n):null,z:x.s*(1-(a?a.ok/a.n:.5))}}).sort((a,b)=>b.z-a.z)[0];
+  const P=R.map(x=>{return{...x,tx:txAc(A[x.k]),z:x.w*(1-est(A[x.k]))}}).sort((a,b)=>b.z-a.z)[0];
   const dv=bs.filter(temDisc),DD=(()=>{const m={};let t=0;for(const b of dv){const x=raio(b,U.gm,true);t+=x.total;for(const r of x.R)(m[r.k]??={...r,n:0}).n+=r.n}return{t,R:Object.values(m).filter(x=>x.ass!=='Redação').sort((a,b)=>b.n-a.n).slice(0,10)}})();
-  const M=Object.keys(MAT).map(k=>{const v=bs.map(b=>{const t=raio(b).total;return t?raio(b,k).total/t*100:0});return[k,v.reduce((a,b)=>a+b,0)/bs.length]}).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
-  return cab('Análise geral',`${pl(nq,'questão objetiva','questões objetivas')} de ${pl(np,'prova','provas')}: ${bs.map(esc).join(', ')}. Cada vestibular tem o mesmo peso.`,`<label for="gm" style="width:min(240px,100%)"><span style="position:absolute;clip-path:inset(50%)">Matéria</span><select id="gm">${[['','Todas as matérias'],...Object.entries(MAT).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<option value="${k}"${k===U.gm?' selected':''}>${n}</option>`).join('')}</select></label>`)+(R.length?`
+  const M=Object.keys(MAT).map(k=>{const v=bs.map(b=>{const t=raio(b,'',false,U.per).total;return t?raio(b,k,false,U.per).total/t*100:0});return[k,v.reduce((a,b)=>a+b,0)/bs.length]}).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
+  return cab('Análise geral',`${pl(nq,'questão objetiva','questões objetivas')} de ${pl(np,'prova','provas')}: ${bs.map(esc).join(', ')}. Cada vestibular tem o mesmo peso.`,`<label for="gm" style="width:min(240px,100%)"><span style="position:absolute;clip-path:inset(50%)">Matéria</span><select id="gm">${[['','Todas as matérias'],...Object.entries(MAT).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<option value="${k}"${k===U.gm?' selected':''}>${n}</option>`).join('')}</select></label>`)+`${Math.max(...D.map(d=>d.todos))>5?`<div class="chips" style="margin:0 0 16px" role="group" aria-label="Período"><button class="ch" data-per="5" aria-pressed="${U.per===5}">Últimas 5 provas</button><button class="ch" data-per="0" aria-pressed="${!U.per}">Todas as provas</button></div>`:''}`+(R.length?`
   <div class="mo"><section class="t graf w3 h2"><h2>O que mais cai em cada vestibular</h2><div class="hm" style="grid-template-columns:minmax(96px,1.7fr) repeat(${com.length},minmax(0,1fr))"><b></b>${com.map(d=>`<b>${esc(d.b)}</b>`).join('')}${T.map(x=>`<button data-ir="${x.mat}|${esc(x.ass)}">${esc(x.ass)}</button>${com.map(d=>{const v=x.p[d.b]||0,c=cor(v);return`<i style="background:${c[0]};color:${c[1]}">${v?f1(v):'–'}</i>`}).join('')}`).join('')}</div><p class="mut">Porcentagem das questões de cada vestibular. O amarelo marca o maior valor.</p></section>
   <section class="t yel"><h2>Mais cobrado no geral</h2><div><p class="mid">${esc(R[0].ass)}</p><p>${f1(R[0].s)} em média, ${pl(R[0].n,'questão','questões')}</p></div></section>
   <section class="t grn"><h2>Cai em todos</h2><div><p class="big">${com.length>1?todos.length:'–'}</p><p style="margin-top:6px">${com.length>1?'conteúdos aparecem em todos os vestibulares analisados':'aparece com o segundo vestibular'}</p></div></section>
-  <section class="t sl w4"><h2>Sua prioridade no geral</h2><div class="row sp"><div><p class="mid">${esc(P.ass)}</p><p>${f1(P.s)} das questões em média e ${P.ac==null?'você ainda não treinou':`seu acerto está em ${P.ac}%`}.</p></div>${treino(P)}</div></section>
+  <section class="t sl w4"><h2>Sua prioridade no geral</h2><div class="row sp"><div><p class="mid">${esc(P.ass)}</p><p>${f1(P.s)} das questões em média e ${P.tx}.</p></div>${treino(P)}</div></section>
   ${U.gm?'':`<section class="t w4"><h2>Peso médio de cada matéria</h2><div class="list">${M.map(([k,v])=>`<button class="mrow" data-gm="${k}"><strong>${MAT[k][0]}</strong><span class="bar"><i style="width:${v/M[0][1]*100}%"></i></span><span>${f1(v)}</span></button>`).join('')}</div></section>`}
   ${DD.R.length?`<section class="t w4"><div class="row sp"><h2>O que mais cai nas discursivas</h2><span class="mut">${pl(DD.t,'questão','questões')}: ${dv.map(esc).join(', ')}</span></div><div class="list">${DD.R.map((x,i)=>`<button class="mrow" data-ir="${x.mat}|${esc(x.ass)}||disc"><span><strong>${esc(x.ass)}</strong><br><small class="mut">${MAT[x.mat][0]}</small></span><span class="bar"><i class="${i<3?'g':''}" style="width:${x.n/DD.R[0].n*100}%"></i></span><span>${pl(x.n,'questão','questões')}</span></button>`).join('')}</div></section>`:''}
   <section class="t w4"><h2>Ranking geral${U.gm?' de '+MAT[U.gm][0]:''}</h2><div class="list">${R.slice(0,U.gk?999:20).map((x,i)=>{const a=A[x.k];return`<button class="rk" data-ir="${x.mat}|${esc(x.ass)}"><span class="mut">${i+1}</span><strong>${esc(x.ass)}</strong><span class="bar"><i class="${i<3?'g':''}" style="width:${x.s/R[0].s*100}%"></i></span><span>${f1(x.s)}</span><span class="mut">${a?`acerto ${pc(a.ok,a.n)}%`:'não treinado'}</span></button>`}).join('')}</div>${R.length>20&&!U.gk?`<button class="btn alt" data-a="todosg">Ver os ${R.length} conteúdos</button>`:''}</section></div>`:pcEl('ice','Resultado','Nenhuma questão dessa matéria ainda'))},
@@ -289,17 +314,47 @@ desempenho(){const T=tent(),ok=T.filter(x=>x.ok).length;if(!T.length)return cab(
   const dias=new Set(T.map(x=>day(x.t)));let sq=0;for(let i=dias.has(ago(0))?0:1;dias.has(ago(i));i++)sq++;
   const W=[7,6,5,4,3,2,1,0].map(n=>{const a=ago(n*7+6),b=ago(n*7-1),x=T.filter(y=>y.t>=a&&y.t<b),k=x.filter(y=>y.ok).length;return{t:a,n:pc(k,x.length),v:x.length?pc(k,x.length)+'%':'–'}});
   const M=Object.entries(MAT).map(([k,[n]])=>{const x=T.filter(y=>byId.get(y.id)?.mat===k);return[n,x.filter(y=>y.ok).length,x.length]}).filter(x=>x[2]);
+  const PT=porAssunto(),PA=PT.filter(x=>x.n>=MINR),PX=PT.length-PA.length,ER=T.filter(x=>!x.ok&&x.m),MT=ER.length;
+  const TM=Object.entries(MAT).map(([k,[n]])=>{const x=T.filter(y=>y.s>4&&byId.get(y.id)?.mat===k);return[n,x.length?Math.round(x.reduce((a,y)=>a+y.s,0)/x.length):0]}).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
   return cab('Desempenho')+`<div class="mo"><section class="t"><h2>Acerto geral</h2>${ring(pc(ok,T.length))}</section><section class="t yel"><h2>Respostas</h2><p class="big">${T.length}</p></section><section class="t grn"><h2>${sq===1?'Dia seguido':'Dias seguidos'}</h2><p class="big">${sq}</p></section><section class="t sl"><h2>Questões diferentes</h2><p class="big">${Object.keys(S.prog).filter(ult).length}</p></section>
   <section class="t w2"><h2>Acertos por semana</h2>${colunas(W,d=>new Date(d.t).toLocaleDateString('pt-BR',{day:'numeric',month:'numeric'}),150)}</section><section class="t w2"><h2>Por matéria</h2><div class="list">${M.map(([n,a,b])=>`<div class="mrow"><strong>${n}</strong><span class="bar"><i class="g" style="width:${pc(a,b)}%"></i></span><span>${pc(a,b)}% de ${b}</span></div>`).join('')}</div></section>
-  <section class="t w4"><h2>Por conteúdo, do mais fraco ao mais forte</h2><div class="list">${porAssunto().map(assRow).join('')}</div></section></div>`},
+  <section class="t w4"><h2>Onde você mais erra</h2>${PA.length?`<div class="list">${PA.slice(0,U.pk?999:10).map(assRow).join('')}</div>${PA.length>10&&!U.pk?`<button class="btn alt" data-a="todosp">Ver os ${PA.length} conteúdos</button>`:''}`:''}<p class="mut">Só entram conteúdos com pelo menos ${MINR} respostas.${PX?` ${PX===1?'Falta mais treino em 1 conteúdo':`Faltam respostas em outros ${PX}`}.`:''}</p></section>
+  <section class="t w2"><h2>Por que você erra</h2>${MT?`<div class="list">${MOT.slice(1).map((n,i)=>[n,ER.filter(x=>x.m===i+1).length]).sort((a,b)=>b[1]-a[1]).map(([n,v])=>`<div class="mrow"><strong>${n}</strong><span class="bar"><i class="g" style="width:${pc(v,MT)}%"></i></span><span>${pl(v,'erro','erros')}</span></div>`).join('')}</div>`:'<p class="mid">Marque o motivo quando errar uma questão</p>'}<p class="mut">Não sabia pede estudo do conteúdo. Falta de atenção e falta de tempo pedem treino de prova.</p></section>
+  <section class="t w2"><h2>Tempo por questão</h2>${TM.length?`<div class="list">${TM.map(([n,v])=>`<div class="mrow"><strong>${n}</strong><span class="bar"><i style="width:${v/TM[0][1]*100}%"></i></span><span>${mmss(v)}</span></div>`).join('')}</div>`:'<p class="mid">Começa a contar na próxima questão</p>'}<p class="mut">No ENEM, a média da prova é de uns 3 minutos por questão.</p></section></div>`},
+provas(){const X=provasOrd(),tem=new Set(X.map(x=>sem(x.n))),SG=[['ENEM','11'],['Fuvest','11'],['Unicamp','10'],['Famerp',''],['Unesp','11'],['UERJ',''],['UFU',''],['UEMG','']].filter(([n])=>!tem.has(sem(n)));
+  return cab('Minhas provas','O treino de hoje e o Estude agora seguem o que mais cai nas provas daqui que já estão no banco.','<a class="btn alt" href="#inicio">Voltar ao início</a>')+`${X.length?`<div class="mo" style="margin-bottom:16px">${X.map((x,k)=>`<section class="t ${['yel','ice','grn','sl'][k%4]}"><div class="row sp"><h2>${esc(x.n)}</h2><button data-tira="${x.i}" style="min-height:44px;padding:0 8px;text-decoration:underline">Tirar</button></div><div><p class="mid">${quando(x)}</p><p>${dataTx(x)}</p></div><label class="fld" for="pd-${x.i}">Data da prova<input type="date" id="pd-${x.i}" data-pd="${x.i}" value="${String(x.d||'').length>8?esc(x.d):''}"></label></section>`).join('')}</div>`:''}
+  <section class="t gap"><h2>Adicionar prova</h2>${SG.length?`<div class="chips">${SG.map(([n,m])=>`<button class="ch" data-novap="${n}|${m}">${n}</button>`).join('')}</div>`:''}<div class="row" style="align-items:end"><label class="fld" for="pn" style="flex:1 1 200px">Outra prova<input type="text" id="pn" maxlength="40" placeholder="Nome do vestibular"></label><label class="fld" for="pdt" style="flex:1 1 170px">Data<input type="date" id="pdt"></label><button class="btn" data-a="novaprova" style="align-self:end">Adicionar</button></div><p class="mut">O mês de cada prova é uma previsão pelo calendário de 2026. Troque pela data oficial quando o edital sair.</p></section>`},
+redacao(){const D=(S.cfg.reds||[]).map((x,i)=>({...x,i})).sort((a,b)=>b.t-a.t),v=x=>x.c?x.c.reduce((a,b)=>a+b,0):x.n,mx=x=>x.c?1000:x.x,EN=D.filter(x=>x.c),c5=EN.slice(0,5),me=EN.length?[0,1,2,3,4].map(i=>c5.reduce((a,x)=>a+x.c[i],0)/c5.length):null,fr=me?me.indexOf(Math.min(...me)):-1,W=D.slice(0,8).reverse().map(x=>({t:x.t,n:pc(v(x),mx(x)),v:v(x)})),feito=new Set(D.map(x=>x.m));
+  const T=TEMAS.filter(([b])=>b===U.rb);
+  return cab('Redação','Guarde suas notas e treine com temas que já caíram.','<button class="btn" data-a="sorteia">Sortear um tema</button>')+`<div class="mo">
+  <section class="t yel"><h2>Última nota</h2><p class="big">${D[0]?`${v(D[0])}<small> de ${mx(D[0])}</small>`:'–'}</p></section>
+  <section class="t grn"><h2>Redações feitas</h2><p class="big">${D.length}</p></section>
+  <section class="t ice w2"><h2>Onde melhorar</h2>${me?`<div><p class="mid">Competência ${fr+1}</p><p>${COMP[fr]}. Média de ${Math.round(me[fr])} em 200 ${c5.length>1?`nas últimas ${c5.length} redações`:'na sua última redação'}.</p></div>`:'<p class="mid">Aparece com a primeira nota do ENEM</p>'}</section>
+  <section class="t gap w4" id="nova"><h2 style="font-size:24px">Guardar uma redação</h2><label class="fld" for="rt">Tema<input type="text" id="rt" maxlength="200" value="${esc(U.tema)}" placeholder="Escreva o tema ou escolha um da lista"></label>
+  <div class="chips" role="group" aria-label="Tipo de nota"><button class="ch" data-rtp="0" aria-pressed="${!U.outra}">Nota do ENEM</button><button class="ch" data-rtp="1" aria-pressed="${!!U.outra}">Outra nota</button></div>
+  ${U.outra?`<div class="f4"><label class="fld" for="rn">Sua nota<input type="number" id="rn" min="0" step="0.1"></label><label class="fld" for="rx">Nota máxima<input type="number" id="rx" min="1" value="50"></label></div>`:`<div class="f5">${COMP.map((c,i)=>`<label class="fld" for="rc${i}">${i+1}. ${c}<select id="rc${i}">${[0,40,80,120,160,200].map(n=>`<option${n===120?' selected':''}>${n}</option>`).join('')}</select></label>`).join('')}</div>`}
+  <div class="row"><button class="btn" data-a="guardared">Guardar</button><span id="rinfo" role="status"></span></div></section>
+  ${D.length?`<section class="t w4"><h2>Suas notas</h2>${colunas(W,d=>new Date(d.t).toLocaleDateString('pt-BR',{day:'numeric',month:'numeric'}),120)}<div class="list">${D.map(x=>`<div class="mrow"><span><strong>${esc(x.m||'Sem tema')}</strong><br><small class="mut">${new Date(x.t).toLocaleDateString('pt-BR')}${x.c?' · '+x.c.join(' + '):''}</small></span><span class="bar"><i class="g" style="width:${pc(v(x),mx(x))}%"></i></span><span>${v(x)} <button data-tirared="${x.i}" aria-label="Apagar esta redação" style="min-height:44px;min-width:32px">×</button></span></div>`).join('')}</div></section>`:''}
+  <section class="t w4"><div class="row sp"><h2>Temas que já caíram</h2><div class="chips">${['ENEM','Fuvest'].map(b=>`<button class="ch" data-rb="${b}" aria-pressed="${U.rb===b}">${b}</button>`).join('')}</div></div><div class="list">${T.map(([,a,t])=>`<button class="qrow" data-tema="${esc(t)}"><span class="dot ${feito.has(t)?'ok':''}">${feito.has(t)?'✓':''}</span><div><p>${esc(t)}</p><small>${esc(a)}</small></div></button>`).join('')}</div></section></div>`},
+resumos(){const ks=Object.keys(RES);if(!ks.length)return cab('Resumos')+semBanco();const{P,bs}=prioGeral(),pp=Object.fromEntries(P.map(x=>[x.k,x])),m=U.rsm,X=ks.filter(k=>!m||k.startsWith(m+'|')).sort((a,b)=>(pp[b]?.s||0)-(pp[a]?.s||0)),A=acertos(),b=sem((U.rbus||'').trim());
+  const Y=X.filter(k=>!b||sem(k.split('|')[1]+' '+RES[k]).includes(b));
+  return cab('Resumos',`${pl(ks.length,'conteúdo','conteúdos')}. Primeiro, o que mais vale estudar para ${e2(bs.map(esc))}.`,`<label for="rsm" style="width:min(240px,100%)"><span style="position:absolute;clip-path:inset(50%)">Matéria</span><select id="rsm"><option value="">Todas as matérias</option>${Object.entries(MAT).filter(([k])=>ks.some(x=>x.startsWith(k+'|'))).map(([k,v])=>`<option value="${k}"${k===m?' selected':''}>${v[0]}</option>`).join('')}</select></label>`)+`<section class="t" style="display:block"><label class="fld" for="rbus">Buscar<input type="search" id="rbus" value="${esc(U.rbus||'')}" placeholder="Conteúdo ou palavra"></label><div class="list" style="margin-top:14px">${Y.map(k=>{const[mm,a]=k.split('|'),x=A[k];return`<a class="mrow" href="#resumo-${slug(mm,a)}"><span><strong>${esc(a)}</strong><br><small class="mut">${MAT[mm][0]}</small></span><span class="mut">${pp[k]?`${f1(pp[k].p*100)} das questões`:''}</span><span class="mut">${x?x.n<MINR?pl(x.n,'resposta','respostas'):`acerto ${pc(x.ok,x.n)}%`:'não treinado'}</span></a>`}).join('')||'<p>Nenhum resumo com essa busca.</p>'}</div></section>`},
+resumo(id){const k=Object.keys(RES).find(k=>slug(...k.split('|'))===id);if(!k)return V.resumos();const[m,a]=k.split('|'),n=Q.filter(q=>q.mat===m&&q.assunto===a),e=n.filter(q=>noErro(q.id)).length,x=acertos()[k],bs=bancas().map(b=>[b,raio(b,'',false).R.find(r=>r.k===k)?.n||0]).filter(x=>x[1]);
+  return`<article class="t q"><div class="row sp"><button data-a="volta" style="min-height:44px;text-decoration:underline">Voltar</button><a href="#resumos" style="padding:10px 0">Todos os resumos</a></div><p class="mut" style="margin-top:14px">${MAT[m][0]}</p><h1 style="margin-top:4px">${esc(a)}</h1>${bs.length?`<p class="mut" style="margin-top:10px">Já caiu ${e2(bs.map(([b,v])=>`${pl(v,'vez','vezes')} ${na(b)}`))}.</p>`:''}<div class="rtx">${RES[k].split('\n\n').map(p=>`<p>${fmt(p)}</p>`).join('')}</div>
+  <section class="res ice"><h2>Agora treine</h2><p>${pl(n.length,'questão','questões')} no banco. ${x?`Você respondeu ${x.n} e acertou ${pc(x.ok,x.n)}%.`:'Você ainda não respondeu nenhuma.'}${e?` ${pl(e,'erro','erros')} para refazer.`:''}</p><div class="row">${treino({mat:m,ass:a})}<button class="btn alt" data-ir="${m}|${esc(a)}">Ver todas</button></div></section></article>`},
 q(id){const q=byId.get(id);if(!q)return Q.length?cab('Questão não encontrada','Ela pode ter saído do banco.','<a class="btn" href="#exercicios">Ver exercícios</a>'):semBanco();
   const i=U.fila.indexOf(id),ok=certa(q,U.sel),x=p(id),nx=U.fila[i+1];
   return`<article class="t q"><div class="row sp"><a href="#${esc(U.volta)}" style="padding:10px 0">Voltar</a>${i>=0?`<span class="mut">${i+1} de ${U.fila.length}</span>`:''}<button class="btn alt" data-a="fav" aria-pressed="${!!x.f}">${x.f?'★ Favorita':'☆ Favoritar'}</button></div>
   <p class="mut" style="margin-top:14px">${tag(q)}</p>${enun(q)}${q.disc?q.red?'':`<p class="mut" style="margin-top:18px">Resolva no papel e depois compare com a resposta.</p>`:alts(q,U.sel,U.cut,U.feito)}
-  ${q.disc?U.ver||U.feito?`<section class="res" style="background:var(--ice,#b8c2cb);color:var(--esc)" id="res" tabindex="-1"><h2>${q.red?'Para pensar o tema':'Resposta esperada'}</h2><p>${fmt(q.res)}</p>${q.red?'':U.feito?`<p><strong>${U.av?'Marcada como acerto':'Marcada como erro'}</strong></p>`:'<div class="row" style="margin-top:14px"><button class="btn" data-a="acertei">Acertei</button><button class="btn alt" data-a="errei">Errei</button></div>'}</section>`:'':U.feito?`<section class="res ${ok?'grn':'cor'}" id="res" tabindex="-1"><h2>${U.sel==null?`Em branco. Gabarito: ${gab(q)}`:ok?'Você acertou':`Você errou. Gabarito: ${gab(q)}`}</h2>${q.res?`<p>${fmt(q.res)}</p>`:''}</section>`:''}
+  ${q.disc?U.ver||U.feito?`<section class="res" style="background:var(--ice,#b8c2cb);color:var(--esc)" id="res" tabindex="-1"><h2>${q.red?'Para pensar o tema':'Resposta esperada'}</h2><p>${fmt(q.res)}</p>${q.red?'':U.feito?`<p><strong>${U.av?'Marcada como acerto':'Marcada como erro'}</strong></p>${motivo(id,U.av)}`:'<div class="row" style="margin-top:14px"><button class="btn" data-a="acertei">Acertei</button><button class="btn alt" data-a="errei">Errei</button></div>'}</section>`:'':U.feito?`<section class="res ${ok?'grn':'cor'}" id="res" tabindex="-1"><h2>${U.sel==null?`Em branco. Gabarito: ${gab(q)}`:ok?'Você acertou':`Você errou. Gabarito: ${gab(q)}`}</h2>${q.res?`<p>${fmt(q.res)}</p>`:''}${tempoTx(id)}${motivo(id,ok)}</section>`:''}
+  ${(U.feito||U.ver)&&temRes(q.mat,q.assunto)?`<a class="ln" href="#resumo-${slug(q.mat,q.assunto)}"><span><strong>${esc(q.assunto)}</strong><br>Resumo de ${MAT[q.mat][0]}</span><span aria-hidden="true">→</span></a>`:''}
   <div class="row sp nav">${i>0?`<a class="btn alt" href="#q-${esc(U.fila[i-1])}">Anterior</a>`:'<span></span>'}<div class="row">${q.disc?U.ver||U.feito?U.feito?'<button class="btn alt" data-a="denovo">Refazer</button>':'':`<button class="btn" data-a="ver">${q.red?'Ver ideias':'Ver resposta'}</button>`:U.feito?'<button class="btn alt" data-a="denovo">Refazer</button>':`<button class="btn" data-a="responder" id="go"${U.sel==null?' disabled':''}>Responder</button>`}${nx?`<a class="btn ${U.feito?'':'alt'}" href="#q-${esc(nx)}">Próxima</a>`:''}</div></div>
   <label class="note" for="nota">Minha anotação<textarea id="nota" data-id="${esc(id)}" placeholder="O que você quer lembrar desta questão">${esc(x.n||'')}</textarea></label></article>`}
 };
+const MOT=['','Não sabia','Falta de atenção','Chutei','Faltou tempo'];
+const ultDaTela=(id,ok)=>{const u=ult(id);return u&&!!u[1]===!!ok&&(byId.get(id).disc||(u[2]??null)===(U.sel??null))?u:null};
+const motivo=(id,ok)=>{const u=ultDaTela(id,ok);if(!u)return'';return ok?byId.get(id).disc?'':`<div class="chips"><button class="mt" data-mt="3" aria-pressed="${u[4]===3}">Acertei no chute</button></div>${u[4]===3?'<p>Ela volta em Erros para você refazer.</p>':''}`:`<div><p style="margin-bottom:8px"><strong>Por que você errou?</strong></p><div class="chips" role="group">${MOT.slice(1).map((n,i)=>`<button class="mt" data-mt="${i+1}" aria-pressed="${u[4]===i+1}">${n}</button>`).join('')}</div></div>`};
+const tempoTx=id=>{const u=ult(id);return u?.[3]>4&&U.feito?`<p>Você levou ${mmss(u[3])}.</p>`:''};
 const na=b=>(b==='ENEM'?'no ':'na ')+esc(b);
 const sinal=d=>(d>0?'+':'–')+Math.abs(d).toLocaleString('pt-BR',{maximumFractionDigits:1})+(Math.abs(d)>=2?' questões':' questão');
 const treino=(P,ban)=>Q.some(q=>q.mat===P.mat&&q.assunto===P.ass)?`<button class="btn" data-treino="${P.mat}|${esc(P.ass)}">Resolver 10 questões</button>`:'<p class="mut">Ainda não há questões desse conteúdo no banco.</p>';
@@ -320,14 +375,56 @@ const nomeLista=()=>{const b=U.b,a=b.ass.length?b.ass.map(x=>x.split('|')[1]):b.
 // ---- navegação
 let atual='',rev=null;
 const rota=()=>location.hash.slice(1)||'inicio';
-const pagina=r=>r.startsWith('q-')?V.q(r.slice(2)):r.startsWith('sim-')?V.sim(r.slice(4)):r.startsWith('lista-')?V.lista(r.slice(6)):['raiox','geral','exercicios','listas','simulados','prova','erros','desempenho'].includes(r)?V[r]():V.inicio();
-function draw(){const r=rota();main.innerHTML=pagina(r);main.querySelectorAll('.hm').forEach(e=>e.scrollLeft=9999);const s=r.startsWith('q-')?'exercicios':r.startsWith('sim')||r==='prova'?'simulados':r.startsWith('lista')?'listas':r;
-  document.querySelectorAll('#top a').forEach(a=>a.hash==='#'+s?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('#demo').hidden=S===R;tick()}
-function vai(){const r=rota();if(r!==atual){salvaNota();if(r.startsWith('q-')){U.cut=[];U.ver=false;U.feito=rev!==null;U.sel=rev===null||rev===''?null:+rev}rev=null;atual=r;draw();scrollTo(0,0);if(document.activeElement===document.body)main.focus({preventScroll:true})}}
+const pagina=r=>r.startsWith('q-')?V.q(r.slice(2)):r.startsWith('sim-')?V.sim(r.slice(4)):r.startsWith('lista-')?V.lista(r.slice(6)):r.startsWith('resumo-')?V.resumo(r.slice(7)):['raiox','geral','exercicios','listas','simulados','prova','erros','desempenho','resumos','redacao','provas'].includes(r)?V[r]():V.inicio();
+function draw(){const r=rota();main.innerHTML=pagina(r);main.querySelectorAll('.hm').forEach(e=>e.scrollLeft=9999);const s=r.startsWith('q-')?'exercicios':r.startsWith('sim')||r==='prova'?'simulados':r.startsWith('lista')?'listas':r.startsWith('resumo')?'resumos':r==='provas'?'inicio':r;
+  document.querySelectorAll('#top a').forEach(a=>a.hash==='#'+s?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('#demo').hidden=S===R;const at=$('#top [aria-current]');if(at){const n=at.parentNode,x=at.getBoundingClientRect(),y=n.getBoundingClientRect();n.scrollLeft+=x.left-y.left-(y.width-x.width)/2}tick()}
+function vai(){const r=rota();if(r!==atual){salvaNota();if(r.startsWith('q-')){U.seg=0;U.cut=[];U.ver=false;U.feito=rev!==null;U.sel=rev===null||rev===''?null:+rev}rev=null;atual=r;draw();scrollTo(0,0);if(document.activeElement===document.body)main.focus({preventScroll:true})}}
 function suave(){if(S!==R)return;const a=document.activeElement;if(/^(q-|prova)/.test(rota())||/INPUT|SELECT|TEXTAREA/.test(a?.tagName))return;const y=scrollY;draw();scrollTo(0,y)}
 addEventListener('hashchange',vai);
+setInterval(()=>{if(document.hidden)return;const r=rota();if(r.startsWith('q-')&&!U.feito)U.seg++;else if(r==='prova'&&run){const id=run.ids[U.sq];(run.tm??={})[id]=(run.tm[id]||0)+1}},1000);
+if('serviceWorker'in navigator&&/github\.io$|^localhost$/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
 const ir=h=>{if(location.hash==='#'+h){atual='';vai()}else location.hash=h};
 const abre=(ids,ini)=>{if(!ids.length)return;if(!rota().startsWith('q-'))U.volta=rota();U.fila=ids;ir('q-'+(ini||ids[0]))};
+const COMP=['Norma culta','Tema e repertório','Argumentação','Coesão','Proposta de intervenção'];
+const TEMAS=[
+["ENEM", "2026", "A valorização do Sistema Único de Saúde (SUS) como direito universal"],
+["ENEM", "2026, reaplicação", "Adultização precoce como exploração da criança e do adolescente no Brasil"],
+["ENEM", "2025", "Perspectivas acerca do envelhecimento na sociedade brasileira"],
+["ENEM", "2025, Pará", "A valorização dos trabalhadores rurais no Brasil"],
+["ENEM", "2025, reaplicação", "A idade mínima para o trabalho como forma de proteção à infância"],
+["ENEM", "2024", "Desafios para a valorização da herança africana no Brasil"],
+["ENEM", "2024, reaplicação", "Desafios para a valorização da arte de periferia no cenário cultural brasileiro"],
+["ENEM", "2023", "Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil"],
+["ENEM", "2023, reaplicação", "Desafios para a (re)inserção socioeconômica da população em situação de rua no Brasil"],
+["ENEM", "2022", "Desafios para a valorização de comunidades e povos tradicionais no Brasil"],
+["ENEM", "2022, reaplicação", "Medidas para o enfrentamento da recorrência da insegurança alimentar no Brasil"],
+["ENEM", "2021", "Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil"],
+["ENEM", "2021, reaplicação", "Reconhecimento da contribuição das mulheres nas ciências da saúde no Brasil"],
+["ENEM", "2020", "O estigma associado às doenças mentais na sociedade brasileira"],
+["ENEM", "2020, digital", "O desafio de reduzir as desigualdades entre as regiões do Brasil"],
+["ENEM", "2020, reaplicação", "A falta de empatia nas relações sociais no Brasil"],
+["ENEM", "2019", "Democratização do acesso ao cinema no Brasil"],
+["ENEM", "2019, reaplicação", "Combate ao uso indiscriminado das tecnologias digitais de informação por crianças"],
+["ENEM", "2018", "Manipulação do comportamento do usuário pelo controle de dados na internet"],
+["ENEM", "2018, reaplicação", "Formas de organização da sociedade para o enfrentamento de problemas econômicos no Brasil"],
+["ENEM", "2017", "Desafios para a formação educacional de surdos no Brasil"],
+["ENEM", "2017, reaplicação", "Consequências da busca por padrões de beleza idealizados"],
+["ENEM", "2016", "Caminhos para combater a intolerância religiosa no Brasil"],
+["ENEM", "2016, 2ª aplicação", "Caminhos para combater o racismo no Brasil"],
+["ENEM", "2016, 3ª aplicação", "Alternativas para a diminuição do desperdício de alimentos no Brasil"],
+["Fuvest", "2026", "O perdão é um ato que pode ser condicionado ou limitado"],
+["Fuvest", "2025", "As relações sociais por meio da solidariedade"],
+["Fuvest", "2024", "Educação básica e formação profissional: entre a multitarefa e a reflexão"],
+["Fuvest", "2023", "Refugiados ambientais e vulnerabilidade social"],
+["Fuvest", "2022", "As diferentes faces do riso"],
+["Fuvest", "2021", "O mundo contemporâneo está fora da ordem?"],
+["Fuvest", "2020", "O papel da ciência no mundo contemporâneo"],
+["Fuvest", "2019", "A importância do passado para a compreensão do presente"],
+["Fuvest", "2018", "Devem existir limites para a arte?"],
+["Fuvest", "2017", "O homem saiu de sua menoridade?"],
+["Fuvest", "2016", "As utopias: indispensáveis, inúteis ou nocivas?"],
+["Fuvest", "2015", "“Camarotização” da sociedade brasileira: a segregação das classes sociais e a democracia"]
+];
 function pergunta(t,d,b,f){$('#dt').textContent=t;$('#dp').textContent=d;$('#dy').textContent=b;$('#dy').onclick=()=>{$('#dlg').close();f()};$('#dlg').showModal()}
 $('#dn').onclick=()=>$('#dlg').close();
 let nt;function salvaNota(){clearTimeout(nt);nt=0;const t=$('#nota');if(!t)return;const id=t.dataset.id,v=t.value;if((p(id).n||'')===v)return;S.prog[id]={...p(id),n:v};persist('q:'+id)}
@@ -341,7 +438,7 @@ const naTela=()=>{const y=scrollY;draw();scrollTo(0,y)};
 function marca(i){const r=rota();if(r==='prova'&&run){const id=run.ids[U.sq];run.r[id]===i?delete run.r[id]:run.r[id]=i;run.cut[id]=(run.cut[id]||[]).filter(x=>x!==i);guardaRun()}else if(!U.feito){U.sel=i;U.cut=U.cut.filter(x=>x!==i)}naTela();main.querySelector(`[data-alt="${i}"]`)?.focus({preventScroll:true})}
 function risca(i){const r=rota(),t=a=>a.includes(i)?a.filter(x=>x!==i):[...a,i];if(r==='prova'){const id=run.ids[U.sq];run.cut[id]=t(run.cut[id]||[]);if(run.r[id]===i)delete run.r[id];guardaRun()}else{U.cut=t(U.cut);if(U.sel===i)U.sel=null}naTela();main.querySelector(`[data-cut="${i}"]`)?.focus({preventScroll:true})}
 function inicia_prova(ids,m,nome){const t=Date.now();run={ids,r:{},cut:{},t0:t,fim:t+m*6e4,nome};U.sq=0;guardaRun();ir('prova')}
-const nov=a=>mix(a).sort((x,y)=>!!ult(x.id)-!!ult(y.id));
+const nov=a=>mix(a).sort((x,y)=>!!ult(x.id)-!!ult(y.id)||!!y.res-!!x.res);
 const avalia=ok=>{if(U.feito)return;salvaNota();U.feito=true;U.av=ok;registra(rota().slice(2),ok,null);naTela()};
 const A={
 resolver(){abre(filtra().map(q=>q.id))},
@@ -360,34 +457,57 @@ responder(){if(U.sel==null||U.feito||byId.get(rota().slice(2))?.disc)return;salv
 ver(){salvaNota();U.ver=true;naTela();$('#res').focus({preventScroll:true});$('#res').scrollIntoView({block:'nearest'})},
 acertei(){avalia(true)},
 errei(){avalia(false)},
-denovo(){salvaNota();U.ver=false;U.feito=false;U.sel=null;U.cut=[];draw();scrollTo(0,0)},
+denovo(){salvaNota();U.seg=0;U.ver=false;U.feito=false;U.sel=null;U.cut=[];draw();scrollTo(0,0)},
 comecar(){const n=Math.max(1,Math.min(180,+$('#sn').value||20)),m=Math.max(1,Math.min(600,+$('#sx').value||60));U.n=n;U.min=m;const P=U.nov?nov(pool()):mix(pool());if(!P.length)return;
   const o=Object.keys(MAT);inicia_prova(P.slice(0,n).sort((a,b)=>o.indexOf(a.mat)-o.indexOf(b.mat)).map(q=>q.id),m)},
 prova(){const k=$('#pv').value,x=provasNoBanco().find(y=>y[0]===k);if(!x)return;const ids=x[1].slice().sort((a,b)=>(byId.get(a).num||0)-(byId.get(b).num||0)),m=k.startsWith('Fuvest')?300:Math.min(330,Math.round(ids.length*10/3));
   pergunta('Começar a prova?',`${k.replace('|',' ')}: ${pl(ids.length,'questão','questões')} em ${m} minutos. O cronômetro não pausa.`,'Começar',()=>inicia_prova(ids,m,k.replace('|',' ')))},
 entregar(){const b=run.ids.filter(i=>run.r[i]==null).length;pergunta('Entregar a prova?',b?`${pl(b,'questão está','questões estão')} em branco e ${b===1?'conta':'contam'} como erro na nota.`:'Você respondeu todas as questões.','Entregar',entrega)},
-exemplo(){exemplo()}
+exemplo(){exemplo()},
+todosp(){U.pk=true;naTela()},
+volta(){history.length>1?history.back():ir('resumos')},
+hoje(){const m=S.cfg.meta||20,f=tent().filter(x=>day(x.t)===ago(0)).length,n=Math.max(5,f<m?m-f:10),V=mix(Q.filter(q=>noErro(q.id)&&vence(q.id))).slice(0,Math.ceil(n/2)).map(q=>q.id),{P,bs}=prioGeral(),ja=new Set(V),N=[],rest=n-V.length,cada=Math.max(2,Math.ceil(rest/5));
+  for(const r of P){if(N.length>=rest)break;const c=Q.filter(q=>q.mat===r.mat&&q.assunto===r.ass&&!q.disc&&!ja.has(q.id)&&!(ult(q.id)&&day(ult(q.id)[0])===ago(0))),d=c.filter(q=>bs.includes(q.banca));for(const q of nov(d.length>=cada?d:c).slice(0,Math.min(cada,rest-N.length))){N.push(q.id);ja.add(q.id)}}
+  abre(mix([...V,...N]))},
+novaprova(){const n=$('#pn').value.trim();if(!n){$('#pn').focus();return}poeProva(n,$('#pdt').value)},
+sorteia(){const T=TEMAS.filter(([b])=>b===U.rb),f=new Set((S.cfg.reds||[]).map(x=>x.m)),L=T.filter(x=>!f.has(x[2])),X=L.length?L:T;U.tema=X[Math.random()*X.length|0][2];naTela();$('#nova').scrollIntoView({block:'center'})},
+guardared(){const m=$('#rt').value.trim();let x;if(U.outra){const n=parseFloat($('#rn').value),mx=parseFloat($('#rx').value);if(!(n>=0&&mx>0&&n<=mx)){$('#rinfo').textContent='Confira a nota e a nota máxima.';return}x={n,x:mx}}else x={c:[0,1,2,3,4].map(i=>+$('#rc'+i).value)};
+  S.cfg={...S.cfg,reds:[...(S.cfg.reds||[]),{t:Date.now(),m,...x}]};U.tema='';persist('cfg');naTela();$('#rinfo').textContent='Redação guardada.'},
+
 };
 main.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b)return;const d=b.dataset;
   if(d.a)A[d.a]();else if(d.meta){S.cfg={...S.cfg,meta:Math.max(5,Math.min(100,(S.cfg.meta||20)+ +d.meta))};persist('cfg');naTela();main.querySelector(`[data-meta="${d.meta}"]`).focus({preventScroll:true})}
+  else if(d.mt){const id=rota().slice(2),h=[...p(id).h],u=[...h.at(-1)];while(u.length<4)u.push(0);u[4]=u[4]===+d.mt?0:+d.mt;h[h.length-1]=u;S.prog[id]={...p(id),h};persist('q:'+id);naTela();main.querySelector(`[data-mt="${d.mt}"]`)?.focus({preventScroll:true})}
+  else if(d.novap){const[n,m]=d.novap.split('|');let a=new Date().getFullYear();if(m&&+m<=new Date().getMonth()+1)a++;poeProva(n,m?`${a}-${m}`:'')}
+  else if(d.tira){S.cfg={...S.cfg,provas:S.cfg.provas.filter((_,i)=>i!==+d.tira)};persist('cfg');naTela()}
+  else if(d.tirared)pergunta('Apagar esta redação?','A nota sai do seu histórico.','Apagar',()=>{S.cfg={...S.cfg,reds:S.cfg.reds.filter((_,i)=>i!==+d.tirared)};persist('cfg');naTela()});
+  else if(d.rtp){U.tema=$('#rt').value;U.outra=d.rtp==='1';naTela()}
+  else if(d.rb){U.tema=$('#rt').value;U.rb=d.rb;naTela()}
+  else if(d.tema){U.tema=d.tema;naTela();$('#nova').scrollIntoView({block:'center'})}
   else if(d.alt)marca(+d.alt);else if(d.cut)risca(+d.cut);
   else if(d.sq){U.sq=+d.sq;draw();scrollTo(0,0)}
   else if(d.ban){S.cfg={...S.cfg,ban:d.ban};persist('cfg');naTela();main.querySelector('.ch[aria-pressed=true]').focus({preventScroll:true})}
   else if(d.rm){U.rm=d.rm;draw();scrollTo(0,0)}
+  else if(d.per){U.per=+d.per;U.rk=U.gk=false;naTela()}
   else if(d.ds){U.ds=d.ds==='1';draw()}
   else if(d.gm){U.gm=d.gm;draw();scrollTo(0,0)}
   else if(d.mat){U.f={...F0(),mat:d.mat};U.lim=40;naTela();$('#f-ass').focus({preventScroll:true})}
   else if(d.cont){const l=S.lists[d.cont],I=l.ids.filter(i=>byId.has(i)),n=I.find(i=>!(ult(i)&&ult(i)[0]>=l.t));abre(I,n);U.volta='lista-'+d.cont}
   else if(d.apaga)pergunta('Apagar esta lista?','Suas respostas continuam no desempenho. Só a lista some.','Apagar',()=>{delete S.lists[d.apaga];persist('l:'+d.apaga);ir('listas')});
-  else if(d.treino){const[m,a]=d.treino.split('|');abre(nov(Q.filter(q=>q.mat===m&&q.assunto===a)).slice(0,10).map(q=>q.id))}
+  else if(d.treino){const[m,a]=d.treino.split('|');const X=Q.filter(q=>q.mat===m&&q.assunto===a),O=X.filter(q=>!q.disc);abre(nov(O.length>9?O:X).slice(0,10).map(q=>q.id))}
   else if(d.ir){const[m,a,bn]=d.ir.split('|');U.f={...F0(),mat:m,ass:a,ban:Q.some(q=>q.banca===bn)?bn:''};U.lim=40;ir('exercicios')}
   else if('fila'in d){const r=rota();U.volta=r;U.fila=r==='erros'?Q.filter(q=>noErro(q.id)).sort((x,y)=>vence(y.id)-vence(x.id)).map(q=>q.id):r==='exercicios'?filtra().map(q=>q.id):r.startsWith('lista-')?S.lists[r.slice(6)].ids.filter(i=>byId.has(i)):[b.hash.slice(3)];if('rev'in d)rev=d.rev}});
+const poeProva=(n,d)=>{S.cfg={...S.cfg,provas:[...(S.cfg.provas||[]),{n,d:d||''}]};persist('cfg');naTela()};
+main.addEventListener('change',e=>{const t=e.target;if(t.dataset.pd){const P=[...S.cfg.provas],i=+t.dataset.pd;P[i]={...P[i],d:t.value};S.cfg={...S.cfg,provas:P};persist('cfg');naTela()}});
 const refaz=id=>{naTela();document.getElementById(id)?.focus({preventScroll:true})};
 main.addEventListener('input',e=>{const t=e.target,d=t.dataset;
   if(d.f){U.f[d.f]=t.value;U.lim=40;if(d.f==='mat'||d.f==='ban'){if(d.f==='mat')U.f.ass='';else U.f.ano='';refaz(t.id)}else $('#lista').innerHTML=lista()}
   else if(d.b){const b=U.b;if(t.type==='checkbox'){b[d.b]=t.checked?[...b[d.b],t.value]:b[d.b].filter(x=>x!==t.value);if(d.b==='mat')b.ass=b.ass.filter(x=>b.mat.includes(x.split('|')[0]))}else b[d.b]=t.value;
     if(d.b==='mat')refaz(t.id);else{$('#binfo').textContent=infoB();$('#bgo').disabled=!poolB().length;$('#b-nome').placeholder=nomeLista()}}
   else if(d.sm){U.mats=t.checked?[...U.mats,d.sm]:U.mats.filter(x=>x!==d.sm);$('#sinfo').textContent=simInfo();$('#sgo').disabled=!pool().length}
+  else if(t.id==='rsm'){U.rsm=t.value;refaz('rsm')}
+  else if(t.id==='rbus'){U.rbus=t.value;const c=t.selectionStart;refaz('rbus');$('#rbus').setSelectionRange(c,c)}
+  else if(t.id==='rt')U.tema=t.value;
   else if(t.id==='rm'){U.rm=t.value;refaz('rm')}
   else if(t.id==='gm'){U.gm=t.value;refaz('gm')}
   else if(t.id==='sn')U.n=t.value;else if(t.id==='sx')U.min=t.value;else if(t.id==='sv')U.nov=t.checked;
@@ -420,7 +540,7 @@ const pega=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw 0;
 async function inicia(d){
   if(d?.U)U={...U,...d.U};
   atual=rota();draw();liga();
-  try{const[q,a]=await Promise.all([pega('questoes.json'),pega('analise.json').catch(()=>[])]);if(S!==R)return;const v=q.filter(x=>x?.id&&MAT[x.mat]&&(x.alts?.length||x.imgs?.length));Q=v.filter(x=>!x.anulada);NU=v.filter(x=>x.anulada);AN=a;byId=new Map(Q.map(x=>[x.id,x]))}catch{falha=true}
+  try{const[q,rs,a]=await Promise.all([pega('questoes.json'),pega('resumos.json').catch(()=>({})),pega('analise.json').catch(()=>[])]);if(S!==R)return;const v=q.filter(x=>x?.id&&MAT[x.mat]&&(x.alts?.length||x.imgs?.length));Q=v.filter(x=>!x.anulada);NU=v.filter(x=>x.anulada);AN=a;RES=Object.fromEntries(Object.entries(rs).filter(([k])=>MAT[k.split('|')[0]]));byId=new Map(Q.map(x=>[x.id,x]))}catch{falha=true}
   if(!document.activeElement?.matches('input,select,textarea'))naTela();
 }
 const hot=window.claude?.hot;hot?.snapshot?.(()=>{salvaNota();return{U}});

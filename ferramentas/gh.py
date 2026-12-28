@@ -17,6 +17,7 @@ $('#volta').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f
   pergunta('Restaurar esta cópia?','O avanço que está neste navegador será trocado pelo do arquivo.','Restaurar',()=>{for(const k of['prog','cfg','sims','lists'])R[k]=x[k]||{};persist('cfg');ls.set('v27',R);draw()})};
 
 const pega=""")
+r('<style>\n:root{','<link rel="manifest" href="manifest.json"><link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#2b2e33">\n<style>\n:root{')
 open('gh/index.html','w').write(s)
 for f in('questoes.json','analise.json'):shutil.copy(f,'gh/'+f)
 open('gh/.nojekyll','w').write('')
