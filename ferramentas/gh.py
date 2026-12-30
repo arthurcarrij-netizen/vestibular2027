@@ -18,6 +18,27 @@ $('#volta').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f
 
 const pega=""")
 r('<style>\n:root{','<link rel="manifest" href="manifest.json"><link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icone-192.png"><meta name="theme-color" content="#2b2e33">\n<style>\n:root{')
+# ---- contas (só no site publicado)
+import json,os
+FB=json.load(open('firebase.json')) if os.path.exists('firebase.json') else None
+i=s.index("async function liga(){");j=s.index("// ---- cálculos",i);s=s[:i]+s[j:]
+i=s.index("const ref=k=>");j=s.index("const junta=",i);s=s[:i]+"const flush=()=>flushNuvem();\n"+s[j:]
+r("const R={prog:{},cfg:{meta:20},sims:{},lists:{},...ls.get('v27',{})};","const FB="+json.dumps(FB)+";\nlet eu=ls.get('v27-ativo',null);if(eu&&!!eu.rt!==!!FB)eu=null;\nconst K=x=>'v27'+x+':'+(eu?.id||'');\nconst R={prog:{},cfg:{meta:20},sims:{},lists:{},...(eu?ls.get(K(''),{}):{})};")
+r("run=ls.get('v27-run',null)","run=eu?ls.get(K('-run'),null):null")
+r("ls.get('v27-dirty',[])","eu?ls.get(K('-dirty'),[]):[]")
+r("if(S===R)ls.set('v27-run',run)","if(S===R&&eu)ls.set(K('-run'),run)")
+r("if(S!==R)return;ls.set('v27',R);if(k){dirty.add(k);ls.set('v27-dirty',[...dirty]);flush()}","if(S!==R||!eu)return;ls.set(K(''),R);if(k&&FB){dirty.add(k);ls.set(K('-dirty'),[...dirty]);flush()}")
+r("persist('cfg');ls.set('v27',R);draw()","for(const q in R.prog)dirty.add('q:'+q);for(const q in R.sims)dirty.add('s:'+q);for(const q in R.lists)dirty.add('l:'+q);persist('cfg');draw()")
+r("// ---- dados de exemplo: só na memória",open('conta.js').read()+"\n// ---- dados de exemplo: só na memória")
+r("'redacao','provas'].includes(r)","'redacao','provas','conta'].includes(r)")
+r("</nav></header>",'</nav><a href="#conta" id="eu" aria-label="Sua conta"></a></header>')
+r("function draw(){","function draw(){if(!eu){entrada();return}$('#eu').textContent=iniciais(eu.nome);$('#eu').title=eu.nome;")
+r(".mo{display:grid;","""#top #eu{width:44px;height:44px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--yel);color:var(--esc);font-weight:700;font-size:18px}#top #eu[aria-current]{outline:2px solid var(--ink);outline-offset:2px;background:var(--yel);color:var(--esc)}
+.fora #top nav,.fora #eu,.fora footer{display:none!important}.entra{display:grid;gap:18px;max-width:480px;width:100%}.fora main{display:grid;justify-items:center;padding-top:6vh}.entra2{display:grid;gap:22px;width:min(640px,100%)}.entra2 .entra{max-width:none}
+.gente{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}.gente .t{min-height:170px;font-size:20px;cursor:pointer}.ini{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff8;font-weight:700;font-size:22px}
+@media(max-width:900px){#top{position:relative}#top #eu{position:absolute;right:16px;top:6px}}
+.mo{display:grid;""")
+s=s.replace("input[type=date],textarea","input[type=date],input[type=email],input[type=password],textarea")
 open('gh/index.html','w').write(s)
 for f in('questoes.json','analise.json'):shutil.copy(f,'gh/'+f)
 open('gh/.nojekyll','w').write('')

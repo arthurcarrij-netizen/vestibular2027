@@ -18,7 +18,7 @@ button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer;bo
 .btn{min-height:46px;padding:8px 24px;border-radius:23px;background:var(--btn);color:var(--onb);font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;align-self:flex-start}
 .btn:focus-visible{outline-color:var(--ink)}.btn.alt{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}.btn:disabled{opacity:.45;cursor:not-allowed}
 .mut{color:var(--mut)}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.sp{justify-content:space-between}
-select,input[type=search],input[type=text],input[type=number],input[type=date],textarea{min-height:46px;width:100%;padding:9px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+select,input[type=search],input[type=text],input[type=number],input[type=date],input[type=email],input[type=password],textarea{min-height:46px;width:100%;padding:9px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -35,11 +35,15 @@ footer{max-width:1280px;margin:0 auto;padding:0 26px 28px;font-size:14px;color:v
 @media(max-width:900px){#top{display:block;padding:12px 16px 8px}#top b{display:block;padding-bottom:6px}#demo{margin-inline:12px}main{padding-inline:12px}footer{padding-inline:16px}}
 main:focus-visible{outline:0}
 </style>
-<header id="top"><b>Vestibular 2027</b><nav aria-label="Menu principal"><a href="#inicio">Início</a><a href="#raiox">Raio-X</a><a href="#geral">Geral</a><a href="#exercicios">Exercícios</a><a href="#listas">Listas</a><a href="#simulados">Simulados</a><a href="#erros">Erros</a><a href="#resumos">Resumos</a><a href="#redacao">Redação</a><a href="#desempenho">Desempenho</a></nav></header>
+<header id="top"><b>Vestibular 2027</b><nav aria-label="Menu principal"><a href="#inicio">Início</a><a href="#raiox">Raio-X</a><a href="#geral">Geral</a><a href="#exercicios">Exercícios</a><a href="#listas">Listas</a><a href="#simulados">Simulados</a><a href="#erros">Erros</a><a href="#resumos">Resumos</a><a href="#redacao">Redação</a><a href="#desempenho">Desempenho</a></nav><a href="#conta" id="eu" aria-label="Sua conta"></a></header>
 <div id="demo" hidden><span>Você está vendo dados de exemplo. Nada aqui é real nem fica salvo.</span><button class="btn" id="sair">Sair do exemplo</button></div>
 <main id="main" tabindex="-1"><h1>Carregando…</h1></main>
 <footer><span id="status" role="status"></span><span class="row"><button id="copia">Baixar cópia do avanço</button><label for="volta" class="lk">Restaurar cópia<input type="file" id="volta" accept=".json,application/json"></label></span></footer>
 <style>
+#top #eu{width:44px;height:44px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--yel);color:var(--esc);font-weight:700;font-size:18px}#top #eu[aria-current]{outline:2px solid var(--ink);outline-offset:2px;background:var(--yel);color:var(--esc)}
+.fora #top nav,.fora #eu,.fora footer{display:none!important}.entra{display:grid;gap:18px;max-width:480px;width:100%}.fora main{display:grid;justify-items:center;padding-top:6vh}.entra2{display:grid;gap:22px;width:min(640px,100%)}.entra2 .entra{max-width:none}
+.gente{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}.gente .t{min-height:170px;font-size:20px;cursor:pointer}.ini{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff8;font-weight:700;font-size:22px}
+@media(max-width:900px){#top{position:relative}#top #eu{position:absolute;right:16px;top:6px}}
 .mo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(212px,auto);gap:16px}
 .t{background:var(--card);border-radius:24px;padding:24px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;text-decoration:none;text-align:left;color:var(--ink)}
 .w2{grid-column:span 2}.w3{grid-column:span 3}.w4{grid-column:1/-1}.h2{grid-row:span 2}
@@ -119,50 +123,24 @@ const ls={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{retur
 
 // ---- progresso. R é o real; S é o que a tela mostra (R, ou os dados de exemplo)
 let Q=[],AN=[],NU=[],RES={},byId=new Map(),falha=false,real=null;
-const R={prog:{},cfg:{meta:20},sims:{},lists:{},...ls.get('v27',{})};
-let S=R,run=ls.get('v27-run',null);
-let dirty=new Set(ls.get('v27-dirty',[]));
+const FB=null;
+let eu=ls.get('v27-ativo',null);if(eu&&!!eu.rt!==!!FB)eu=null;
+const K=x=>'v27'+x+':'+(eu?.id||'');
+const R={prog:{},cfg:{meta:20},sims:{},lists:{},...(eu?ls.get(K(''),{}):{})};
+let S=R,run=eu?ls.get(K('-run'),null):null;
+let dirty=new Set(eu?ls.get(K('-dirty'),[]):[]);
 const B0=()=>({nome:'',ban:[],mat:[],ass:[],de:'',ate:'',niv:'',tip:'',sit:'',ord:'mist',n:20});
 const F0=()=>({mat:'',ass:'',niv:'',ban:'',ano:'',tip:'',sit:'',bus:''});
 let U={f:F0(),b:B0(),rm:'',gm:'',fila:[],volta:'exercicios',sel:null,cut:[],feito:false,sq:0,mats:[],n:20,min:60,nov:true,lim:40,per:5,seg:0,rsm:'',tema:'',rb:'ENEM'};
 let col=null,simCol=null,lisCol=null,pronto=false,busy=false;
 const p=id=>S.prog[id]||{h:[]};
 const st=t=>$('#status').textContent=t;
-const guardaRun=()=>{if(S===R)ls.set('v27-run',run)};
-function persist(k){if(S!==R)return;ls.set('v27',R);if(k){dirty.add(k);ls.set('v27-dirty',[...dirty]);flush()}}
+const guardaRun=()=>{if(S===R&&eu)ls.set(K('-run'),run)};
+function persist(k){if(S!==R||!eu)return;ls.set(K(''),R);if(k&&FB){dirty.add(k);ls.set(K('-dirty'),[...dirty]);flush()}}
 const body=k=>k==='cfg'?R.cfg:k[0]==='s'?R.sims[k.slice(2)]:k[0]==='l'?R.lists[k.slice(2)]:R.prog[k.slice(2)];
-const ref=k=>k==='cfg'?col.doc('cfg'):k[0]==='s'?simCol.doc(k.slice(2)):k[0]==='l'?lisCol.doc(k.slice(2)):col.doc('q-'+k.slice(2));
-async function flush(){
-  if(!pronto||busy)return;busy=true;let erros=0;
-  while(dirty.size){const k=[...dirty][0],b=body(k);dirty.delete(k);
-    if(!b&&k[0]!=='l')continue;
-    try{if(b)await ref(k).set(JSON.parse(JSON.stringify(b)));else await ref(k).delete();erros=0}
-    catch(e){dirty.add(k);if(++erros>2){st('Não consegui salvar agora. Seu avanço está guardado neste navegador.');break}await new Promise(r=>setTimeout(r,1500))}}
-  busy=false;ls.set('v27-dirty',[...dirty]);if(!dirty.size)st('Progresso salvo na sua conta');
-}
+const flush=()=>flushNuvem();
 const junta=(a,b)=>{const m=new Map();for(const x of[...(b.h||[]),...(a.h||[])])m.set(x[0],x);return{...b,...a,h:[...m.values()].sort((x,y)=>x[0]-y[0])}};
 const clone=x=>JSON.parse(JSON.stringify(x));
-async function liga(){
-  st('Conectando…');
-  const t=setTimeout(()=>st('Por enquanto, salvo só neste navegador'),10000);
-  try{
-    const db=await window.claude?.use?.('db'),us=await window.claude?.use?.('user'),id=await us?.id?.();
-    if(!db||!id){clearTimeout(t);st('Avanço salvo neste navegador');return}
-    const base='data/users/'+id;col=db.collection(base);simCol=db.collection(base+'/lists/sims');lisCol=db.collection(base+'/lists/listas');
-    const v={};const ok=k=>{v[k]=1;if(v.a&&v.b&&v.c&&!pronto){pronto=true;clearTimeout(t);st('Progresso salvo na sua conta');flush()}};
-    const err=()=>{clearTimeout(t);pronto=false;st('Avanço salvo neste navegador')};
-    col.onSnapshot(s=>{
-      const conf=!s.metadata.fromCache,np={};
-      for(const d of s.docs){const v=clone(d.data());if(d.id==='cfg'){if(!dirty.has('cfg'))R.cfg={meta:20,...v}}else if(d.id.startsWith('q-')){const q=d.id.slice(2);np[q]=dirty.has('q:'+q)&&R.prog[q]?junta(R.prog[q],v):v}}
-      for(const q in R.prog)if(!np[q]&&(!conf||dirty.has('q:'+q)))np[q]=R.prog[q];
-      R.prog=np;ls.set('v27',R);suave();if(conf)ok('a')},err);
-    const outra=(c,campo,pre,k)=>c.onSnapshot(s=>{const conf=!s.metadata.fromCache,n={};
-      for(const d of s.docs)if(!dirty.has(pre+d.id))n[d.id]=clone(d.data());
-      for(const i in R[campo])if(!n[i]&&(!conf||dirty.has(pre+i)))n[i]=R[campo][i];
-      R[campo]=n;ls.set('v27',R);suave();if(conf)ok(k)},err);
-    outra(simCol,'sims','s:','b');outra(lisCol,'lists','l:','c');
-  }catch{clearTimeout(t);st('Avanço salvo neste navegador')}
-}
 // ---- cálculos
 const tent=()=>Object.entries(S.prog).flatMap(([id,x])=>(x.h||[]).map(h=>({id,t:h[0],ok:!!h[1],s:h[3]||0,m:h[4]||0}))).sort((a,b)=>a.t-b.t);
 const ult=id=>p(id).h?.at(-1);
@@ -375,8 +353,8 @@ const nomeLista=()=>{const b=U.b,a=b.ass.length?b.ass.map(x=>x.split('|')[1]):b.
 // ---- navegação
 let atual='',rev=null;
 const rota=()=>location.hash.slice(1)||'inicio';
-const pagina=r=>r.startsWith('q-')?V.q(r.slice(2)):r.startsWith('sim-')?V.sim(r.slice(4)):r.startsWith('lista-')?V.lista(r.slice(6)):r.startsWith('resumo-')?V.resumo(r.slice(7)):['raiox','geral','exercicios','listas','simulados','prova','erros','desempenho','resumos','redacao','provas'].includes(r)?V[r]():V.inicio();
-function draw(){const r=rota();main.innerHTML=pagina(r);main.querySelectorAll('.hm').forEach(e=>e.scrollLeft=9999);const s=r.startsWith('q-')?'exercicios':r.startsWith('sim')||r==='prova'?'simulados':r.startsWith('lista')?'listas':r.startsWith('resumo')?'resumos':r==='provas'?'inicio':r;
+const pagina=r=>r.startsWith('q-')?V.q(r.slice(2)):r.startsWith('sim-')?V.sim(r.slice(4)):r.startsWith('lista-')?V.lista(r.slice(6)):r.startsWith('resumo-')?V.resumo(r.slice(7)):['raiox','geral','exercicios','listas','simulados','prova','erros','desempenho','resumos','redacao','provas','conta'].includes(r)?V[r]():V.inicio();
+function draw(){if(!eu){entrada();return}$('#eu').textContent=iniciais(eu.nome);$('#eu').title=eu.nome;const r=rota();main.innerHTML=pagina(r);main.querySelectorAll('.hm').forEach(e=>e.scrollLeft=9999);const s=r.startsWith('q-')?'exercicios':r.startsWith('sim')||r==='prova'?'simulados':r.startsWith('lista')?'listas':r.startsWith('resumo')?'resumos':r==='provas'?'inicio':r;
   document.querySelectorAll('#top a').forEach(a=>a.hash==='#'+s?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('#demo').hidden=S===R;const at=$('#top [aria-current]');if(at){const n=at.parentNode,x=at.getBoundingClientRect(),y=n.getBoundingClientRect();n.scrollLeft+=x.left-y.left-(y.width-x.width)/2}tick()}
 function vai(){const r=rota();if(r!==atual){salvaNota();if(r.startsWith('q-')){U.seg=0;U.cut=[];U.ver=false;U.feito=rev!==null;U.sel=rev===null||rev===''?null:+rev}rev=null;atual=r;draw();scrollTo(0,0);if(document.activeElement===document.body)main.focus({preventScroll:true})}}
 function suave(){if(S!==R)return;const a=document.activeElement;if(/^(q-|prova)/.test(rota())||/INPUT|SELECT|TEXTAREA/.test(a?.tagName))return;const y=scrollY;draw();scrollTo(0,y)}
@@ -517,6 +495,75 @@ addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||/INPUT|SELECT|
   else if(e.key==='Enter'&&rota().startsWith('q-')&&U.sel!=null&&!U.feito&&!e.target.closest('a,.cut,[data-a]')){e.preventDefault();A.responder()}});
 addEventListener('pagehide',salvaNota);
 
+// ---- contas: cada pessoa tem o próprio avanço
+const iniciais=n=>(String(n||'?').trim()[0]||'?').toUpperCase();
+const vazio=()=>({prog:{},cfg:{meta:20},sims:{},lists:{}});
+const temAvanco=x=>!!x&&!!(Object.keys(x.prog||{}).length||Object.keys(x.sims||{}).length||Object.keys(x.lists||{}).length||x.cfg?.provas?.length||x.cfg?.reds?.length);
+const gente=()=>ls.get('v27-gente',[]);
+const antigo=()=>ls.get('v27-migrado',0)?null:(x=>temAvanco(x)?x:null)(ls.get('v27',null));
+const entraComo=x=>{salvaNota();ls.set('v27-ativo',x);history.replaceState(null,'','#inicio');location.reload()};
+const sai=()=>{salvaNota();localStorage.removeItem('v27-ativo');history.replaceState(null,'','#inicio');location.reload()};
+const guardados=()=>[...(antigo()?[{id:'',nome:'Avanço de antes das contas',x:antigo()}]:[]),...gente().map(g=>({...g,x:ls.get('v27:'+g.id,null)})).filter(g=>temAvanco(g.x))];
+function entrada(){
+  document.body.classList.add('fora');const G=gente(),a=antigo();
+  if(FB)main.innerHTML=`<form class="t ice entra" id="fnuvem"><div><h1>Entrar</h1><p style="margin-top:8px">Cada conta guarda o próprio avanço.</p></div>
+    <label class="fld" for="ce">E-mail<input type="email" id="ce" autocomplete="username" required></label><label class="fld" for="cs">Senha<input type="password" id="cs" autocomplete="current-password" required></label>
+    <p id="cinfo" role="status"></p><div class="row"><button class="btn" id="cgo">Entrar</button><button class="btn alt" type="button" data-a="esqueci">Criar ou trocar a senha</button></div></form>`;
+  else main.innerHTML=`<div class="entra2"><h1>${G.length?'Quem vai estudar?':'Vamos começar'}</h1>${G.length?`<div class="gente">${G.map((g,i)=>`<button class="t ${['yel','grn','ice','sl'][i%4]}" data-eu="${esc(g.id)}"><span class="ini">${esc(iniciais(g.nome))}</span><strong>${esc(g.nome)}</strong></button>`).join('')}</div>`:''}
+    <form class="t ${G.length?'':'yel'} entra" id="fgente"><div><h2 style="font-size:22px">${G.length?'Adicionar pessoa':'Qual é o seu nome?'}</h2>${a?'<p style="margin-top:8px">O avanço que já está neste navegador vai ficar com esta pessoa.</p>':'<p style="margin-top:8px">Cada pessoa tem o próprio avanço, separado das outras.</p>'}</div>
+    <label class="fld" for="gn">Nome<input type="text" id="gn" maxlength="24" autocomplete="off" required></label><p id="cinfo" role="status"></p><div class="row"><button class="btn">${G.length?'Adicionar':'Começar'}</button></div></form></div>`;
+}
+V.conta=()=>{const O=FB?guardados():[];return cab('Sua conta')+`<div class="mo"><section class="t yel w2"><h2>Você está como</h2><div><p class="mid">${esc(eu.nome)}</p>${eu.email&&eu.email!==eu.nome?`<p>${esc(eu.email)}</p>`:''}</div><div class="row"><button class="btn" data-a="trocar">${FB?'Sair da conta':'Trocar de pessoa'}</button></div></section>
+  <section class="t ice w2"><h2>Onde seu avanço fica</h2><p>${FB?'Na sua conta. Entre com ela em outro aparelho e continue de onde parou.':'Neste navegador, separado das outras pessoas. Ainda não há senha: quem abrir o site neste aparelho consegue escolher qualquer nome.'}</p><p class="mut">${FB?'':'Em outro aparelho, use Baixar e Restaurar cópia, no fim da página.'}</p></section>
+  ${O.length?`<section class="t w4"><h2>Avanço guardado neste aparelho</h2><p>Você pode somar um destes à sua conta. Traga só o que é seu.</p><div class="list">${O.map(o=>`<div class="mrow"><strong>${esc(o.nome)}</strong><span>${pl(Object.keys(o.x.prog||{}).length,'questão','questões')}</span><button class="btn alt" data-soma="${esc(o.id)}">Trazer</button></div>`).join('')}</div></section>`:''}
+  ${FB?'':`<section class="t w4"><h2>Apagar esta pessoa</h2><p>Remove ${esc(eu.nome)} e todo o avanço deste navegador. Baixe uma cópia antes, se quiser guardar.</p><div class="row"><button class="btn alt" data-a="apagaeu">Apagar</button></div></section>`}</div>`};
+Object.assign(A,{
+trocar(){if(dirty.size&&FB)pergunta('Ainda falta enviar respostas','Elas estão guardadas neste navegador e sobem quando você entrar de novo aqui.','Sair mesmo assim',sai);else sai()},
+apagaeu(){pergunta(`Apagar ${eu.nome}?`,'Todo o avanço desta pessoa neste navegador será perdido.','Apagar',()=>{ls.set('v27-gente',gente().filter(g=>g.id!==eu.id));const id=eu.id;eu=null;for(const k of['v27:','v27-run:','v27-dirty:'])localStorage.removeItem(k+id);localStorage.removeItem('v27-ativo');history.replaceState(null,'','#inicio');location.reload()})},
+async esqueci(){const e=$('#ce').value.trim(),i=$('#cinfo');if(!$('#ce').checkValidity()||!e){i.textContent='Escreva seu e-mail acima e toque de novo.';$('#ce').focus();return}
+  i.textContent='Enviando…';try{await auth('accounts:sendOobCode',{requestType:'PASSWORD_RESET',email:e});i.textContent='Se este e-mail tem conta aqui, a mensagem para criar a senha já foi enviada. Confira também o spam.'}catch(x){i.textContent=x.semrede?'Sem conexão. Tente de novo.':x.message.startsWith('EMAIL_NOT')?'Se este e-mail tem conta aqui, a mensagem para criar a senha já foi enviada. Confira também o spam.':'Não consegui enviar agora. Tente mais tarde.'}}});
+main.addEventListener('click',e=>{const b=e.target.closest('[data-eu],[data-soma]');if(!b)return;
+  if(b.dataset.eu!==undefined){const g=gente().find(g=>g.id===b.dataset.eu);if(g)entraComo(g)}
+  else{const o=guardados().find(o=>o.id===b.dataset.soma);if(o)pergunta('Trazer este avanço?',`As respostas de “${o.nome}” serão somadas às da sua conta.`,'Trazer',()=>{soma(o.x);if(o.id)ls.set('v27-gente',gente().filter(g=>g.id!==o.id));else ls.set('v27-migrado',1);naTela()})}});
+function soma(x){for(const k in x.prog||{}){R.prog[k]=junta(R.prog[k]||{},x.prog[k]);dirty.add('q:'+k)}for(const k in x.sims||{})if(!R.sims[k]){R.sims[k]=x.sims[k];dirty.add('s:'+k)}for(const k in x.lists||{})if(!R.lists[k]){R.lists[k]=x.lists[k];dirty.add('l:'+k)}
+  R.cfg=somaCfg(R.cfg,x.cfg||{});persist('cfg')}
+const somaCfg=(a,b)=>{const un=(p,q,k)=>[...new Map([...(q||[]),...(p||[])].map(x=>[k(x),x])).values()],c={...b,...a};if(a.provas||b.provas)c.provas=un(a.provas,b.provas,x=>x.n);if(a.reds||b.reds)c.reds=un(a.reds,b.reds,x=>x.t);return c};
+main.addEventListener('submit',async e=>{e.preventDefault();
+  if(e.target.id==='fgente'){const n=$('#gn').value.trim(),G=gente();if(!n)return;if(G.some(g=>sem(g.nome)===sem(n))){$('#cinfo').textContent='Já existe alguém com esse nome. Escolha outro.';return}
+    const g={id:Date.now().toString(36)+(Math.random()*1296|0).toString(36),nome:n},a=antigo();
+    if(a){ls.set('v27:'+g.id,a);const r=ls.get('v27-run',null);if(r)ls.set('v27-run:'+g.id,r);if(!temAvanco(ls.get('v27:'+g.id,null))){$('#cinfo').textContent='O navegador não deixou guardar. Libere espaço e tente de novo.';return}}
+    ls.set('v27-migrado',1);ls.set('v27-gente',[...G,g]);entraComo(g)}
+  else if(e.target.id==='fnuvem'){const i=$('#cinfo'),b=$('#cgo');b.disabled=true;i.textContent='Entrando…';
+    try{const r=await auth('accounts:signInWithPassword',{email:$('#ce').value.trim(),password:$('#cs').value,returnSecureToken:true});$('#cs').value='';entraComo({id:r.localId,nome:r.displayName||r.email,email:r.email,rt:r.refreshToken})}
+    catch(x){b.disabled=false;i.textContent=x.semrede?'Sem conexão. Tente de novo.':/^TOO_MANY/.test(x.message)?'Muitas tentativas. Espere alguns minutos.':/^(INVALID|EMAIL_NOT|MISSING|USER_DIS)/.test(x.message)?'E-mail ou senha incorretos.':'Não consegui entrar agora. Tente mais tarde.'}}});
+// ---- nuvem (Firebase, direto pela API): um documento por parte do avanço
+const URLA=FB?.auth||'https://identitytoolkit.googleapis.com/v1/',URLT=FB?.token||'https://securetoken.googleapis.com/v1/token',URLD=FB?.dados||'https://firestore.googleapis.com/v1/';
+async function manda(u,o){let r;try{r=await fetch(u,o)}catch{throw Object.assign(new Error('rede'),{semrede:true})}const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error(j.error?.message||String(r.status)),{cod:r.status,est:j.error?.status});return j}
+const auth=(c,b)=>manda(URLA+c+'?key='+FB.key,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});
+let tk=null,tkFim=0,visto={},indo=false,adia=0;
+async function token(){if(tk&&Date.now()<tkFim)return tk;const r=await manda(URLT+'?key='+FB.key,{method:'POST',body:new URLSearchParams({grant_type:'refresh_token',refresh_token:eu.rt})});tk=r.id_token;tkFim=Date.now()+(+r.expires_in-120)*1e3;if(r.refresh_token!==eu.rt){eu={...eu,rt:r.refresh_token};if(ls.get('v27-ativo',{})?.id===eu.id)ls.set('v27-ativo',eu)}return tk}
+const pasta=()=>`projects/${FB.proj}/databases/(default)/documents/users/${eu.id}/d`;
+const dados=async(c,o={})=>manda(URLD+c,{...o,headers:{Authorization:'Bearer '+await token(),'Content-Type':'application/json'}});
+const parteQ=id=>{let h=0;for(const c of id)h=(h*31+c.charCodeAt(0))>>>0;return'p'+(h%16).toString(16)};
+const parteDe=k=>k==='cfg'?'cfg':k[0]==='s'?'sims':k[0]==='l'?'lists':parteQ(k.slice(2));
+const corpo=s=>s==='cfg'?R.cfg:s==='sims'||s==='lists'?R[s]:Object.fromEntries(Object.entries(R.prog).filter(([id])=>parteQ(id)===s));
+function recebe(d){const s=d.name.split('/').pop();if(visto[s]===d.updateTime)return false;visto[s]=d.updateTime;let x;try{x=JSON.parse(d.fields.j.stringValue)}catch{return false}
+  if(s==='cfg')R.cfg=dirty.has('cfg')?somaCfg(R.cfg,x):{meta:20,...x};
+  else if(s==='sims'||s==='lists'){const pre=s==='sims'?'s:':'l:',n={...x};for(const k of dirty)if(k.startsWith(pre)){const i=k.slice(2);if(R[s][i])n[i]=R[s][i];else delete n[i]}R[s]=n}
+  else if(s[0]==='p')for(const id in x)R.prog[id]=!R.prog[id]?x[id]:dirty.has('q:'+id)?junta(R.prog[id],x[id]):junta(x[id],R.prog[id]);
+  return true}
+async function puxa(){const r=await dados(pasta()+'?pageSize=100');let m=false;for(const d of r.documents||[])m=recebe(d)||m;if(m){ls.set(K(''),R);suave()}}
+async function sobe(s){for(let n=0;n<4;n++){const ks=[...dirty].filter(k=>parteDe(k)===s),j=JSON.stringify(corpo(s));for(const k of ks)dirty.delete(k);
+  try{const d=await dados(`${pasta()}/${s}?`+(visto[s]?'currentDocument.updateTime='+encodeURIComponent(visto[s]):'currentDocument.exists=false'),{method:'PATCH',body:JSON.stringify({fields:{j:{stringValue:j}}})});visto[s]=d.updateTime;return}
+  catch(e){for(const k of ks)dirty.add(k);if(!(e.cod===409||e.cod===404||e.est==='FAILED_PRECONDITION'||e.est==='ALREADY_EXISTS'))throw e;if(e.cod===404)delete visto[s];else await puxa()}}throw new Error('conflito')}
+async function sincroniza(puxar){if(!FB||!eu||indo)return;indo=true;clearTimeout(adia);
+  try{if(puxar)await puxa();while(dirty.size)await sobe(parteDe([...dirty][0]));ls.set(K('-dirty'),[...dirty]);st('Avanço salvo na sua conta')}
+  catch(e){ls.set(K('-dirty'),[...dirty]);if(/^(TOKEN_EXPIRED|USER_|INVALID_REFRESH)/.test(e.message)){st('Entre de novo na sua conta para continuar salvando.')}else{st(e.semrede?'Sem conexão. Seu avanço está neste navegador e sobe quando a internet voltar.':'Não consegui salvar na conta agora. Seu avanço está guardado neste navegador.');adia=setTimeout(()=>sincroniza(true),30e3)}}
+  finally{indo=false}}
+function flushNuvem(){if(!FB)return;st('Salvando…');clearTimeout(adia);adia=setTimeout(()=>sincroniza(false),1200)}
+function liga(){if(!eu)return;if(!FB){st(`Avanço de ${eu.nome} salvo neste navegador`);return}st('Conectando…');sincroniza(true);
+  addEventListener('online',()=>sincroniza(true));document.addEventListener('visibilitychange',()=>{if(document.hidden){salvaNota();if(dirty.size)sincroniza(false)}else sincroniza(true)})}
+
 // ---- dados de exemplo: só na memória, nunca vão para o progresso real
 function exemplo(){let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;real={Q,AN,NU,run};run=null;Q=[];AN=[];NU=[];
   const o=Object.keys(MAT);['Fuvest','Unicamp','ENEM'].forEach((ban,bi)=>{const w={};for(const m of o)w[m]=MAT[m][1].map(()=>rnd()**4+.02);
@@ -534,7 +581,7 @@ $('#copia').onclick=()=>{salvaNota();const a=document.createElement('a'),d=new D
   a.download=`avanco-vestibular-2027-${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
 $('#volta').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let x;try{x=JSON.parse(await f.text())}catch{}
   if(x?.app!=='vestibular2027'||typeof x.prog!=='object')return pergunta('Arquivo não reconhecido','Escolha uma cópia baixada por este site.','Entendi',()=>{});
-  pergunta('Restaurar esta cópia?','O avanço que está neste navegador será trocado pelo do arquivo.','Restaurar',()=>{for(const k of['prog','cfg','sims','lists'])R[k]=x[k]||{};persist('cfg');ls.set('v27',R);draw()})};
+  pergunta('Restaurar esta cópia?','O avanço que está neste navegador será trocado pelo do arquivo.','Restaurar',()=>{for(const k of['prog','cfg','sims','lists'])R[k]=x[k]||{};for(const q in R.prog)dirty.add('q:'+q);for(const q in R.sims)dirty.add('s:'+q);for(const q in R.lists)dirty.add('l:'+q);persist('cfg');draw()})};
 
 const pega=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw 0;return r.json()};
 async function inicia(d){
