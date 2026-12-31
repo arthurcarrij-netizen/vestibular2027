@@ -32,7 +32,7 @@ r("// ---- dados de exemplo: só na memória",open('conta.js').read()+"\n// ----
 r("'redacao','provas'].includes(r)","'redacao','provas','conta'].includes(r)")
 r("</nav></div></header>",'</nav><a href="#conta" id="eu" aria-label="Sua conta"></a></div></header>')
 r("function draw(){","function draw(){if(!eu){entrada();return}$('#eu').textContent=iniciais(eu.nome);$('#eu').title=eu.nome;rota()==='conta'?$('#eu').setAttribute('aria-current','page'):$('#eu').removeAttribute('aria-current');")
-r(".mo{display:grid;","""#top #eu{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#3b4047;color:var(--gelo);font-weight:600;font-size:17px}#top #eu[aria-current]{background:var(--gelo);color:var(--esc)}@media(max-width:1000px){#top #eu{grid-column:3;grid-row:1}}
+r(".mo{display:grid;","""#top #eu{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:light-dark(#3b4047,#4a5058);color:var(--gelo);font-weight:600;font-size:17px}#top #eu[aria-current]{background:var(--gelo);color:var(--esc)}@media(max-width:1000px){#top #eu{grid-column:3;grid-row:1}}
 .fora #abas,.fora #eu,.fora #menu,.fora footer{display:none!important}.fora .marca b{display:block}.fora .ilha{width:auto;display:flex}.entra{display:grid;gap:18px;max-width:480px;width:100%}.fora main{display:grid;justify-items:center;padding-top:6vh}.entra2{display:grid;gap:22px;width:min(640px,100%)}.entra2 .entra{max-width:none}
 .gente{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}.gente .t{min-height:170px;font-size:20px;cursor:pointer}.ini{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff8;font-weight:700;font-size:22px}
 .mo{display:grid;""")
